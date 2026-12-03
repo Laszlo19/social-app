@@ -107,14 +107,6 @@ msgstr "(nincs szöveg)"
 msgid "(quoted post)"
 msgstr "(idézett bejegyzés)"
 
-#. Number of people subscribed to a publication.
-#. placeholder {0}: view.subscriptionCount
-#. placeholder {1}: formatCount(i18n, view.subscriptionCount)
-#. placeholder {2}: formatCount(i18n, view.subscriptionCount)
-#: src/components/atmosphere/SiteStandard/Publication.tsx:200
-msgid "{0, plural, one {{1} subscriber} other {{2} subscribers}}"
-msgstr "{0, plural, other {{2} feliratkozó}}"
-
 #. placeholder {0}: labels.length
 #: src/components/moderation/LabelsOnMe.tsx:57
 msgid "{0, plural, one {# account label} other {# account labels}}"
@@ -225,16 +217,14 @@ msgid "{0, plural, one {# second} other {# seconds}}"
 msgstr "{0, plural, one {# másodperce} other {# másodperce}}"
 
 #. placeholder {0}: numUnreadNotifications ?? 0
-#: src/view/shell/bottom-bar/BottomBar.tsx:255
-#: src/view/shell/bottom-bar/BottomBar.tsx:287
+#. placeholder {0}: parseInt(notificationCount, 10) || 0
+#: src/view/shell/bottom-bar/BottomBar.tsx:233
 #: src/view/shell/Drawer.tsx:624
 msgid "{0, plural, one {# unread item} other {# unread items}}"
 msgstr "{0, plural, one {# olvasatlan} other {# olvasatlan}}"
 
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
-#. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
 #. placeholder {0}: view.readingTime
-#: src/components/atmosphere/SiteStandard/DocumentStats.tsx:45
 #: src/components/Post/Embed/StandardSiteEmbed/index.tsx:250
 msgid "{0, plural, one {#m} other {#m}}"
 msgstr "{0, plural, one {#} other {#}} perc"
@@ -257,13 +247,13 @@ msgstr "{0, plural, other {A folytatáshoz még # szükséges}}"
 
 #. placeholder {0}: profile.followersCount || 0
 #: src/components/ProfileHoverCard/index.web.tsx:478
-#: src/screens/Profile/Header/Metrics.tsx:22
+#: src/screens/Profile/Header/Metrics.tsx:25
 msgid "{0, plural, one {follower} other {followers}}"
 msgstr "{0, plural, one {követő} other {követő}}"
 
 #. placeholder {0}: profile.followsCount || 0
 #: src/components/ProfileHoverCard/index.web.tsx:482
-#: src/screens/Profile/Header/Metrics.tsx:26
+#: src/screens/Profile/Header/Metrics.tsx:29
 msgid "{0, plural, one {following} other {following}}"
 msgstr "{0, plural, one {követett} other {követett}}"
 
@@ -273,7 +263,7 @@ msgid "{0, plural, one {Load # new post} other {Load # new posts}}"
 msgstr "{0, plural, other {#}} új bejegyzés betöltése"
 
 #. placeholder {0}: profile.postsCount || 0
-#: src/screens/Profile/Header/Metrics.tsx:59
+#: src/screens/Profile/Header/Metrics.tsx:67
 msgid "{0, plural, one {post} other {posts}}"
 msgstr "{0, plural, one {bejegyzés} other {bejegyzés}}"
 
@@ -339,7 +329,7 @@ msgid "{0} details"
 msgstr "A(z) {0} részletei"
 
 #. placeholder {0}: profile.followsCount || 0
-#: src/screens/Profile/Header/Metrics.tsx:50
+#: src/screens/Profile/Header/Metrics.tsx:55
 msgid "{0} following"
 msgstr "{0} követett"
 
@@ -503,13 +493,11 @@ msgstr "{imageCount}/{0}"
 
 #. Displayed when the number of notifications exceeds the cap – for example, 99+
 #. Displayed when the number of notifications exceeds the cap – for example, 99+
-#. Displayed when the number of notifications exceeds the cap – for example, 99+
 #. Displayed when the number of requests exceeds the cap – for example, 99+ requests
 #. placeholder {0}: UNREAD_REQUEST_CAP - 1
 #. placeholder {0}: i18n.number(UNREAD_NOTIFICATION_CAP - 1)
 #: src/screens/Messages/components/InboxRequests.tsx:55
 #: src/screens/Settings/components/SettingsList.tsx:328
-#: src/view/shell/desktop/LeftNav.tsx:698
 #: src/view/shell/Drawer.tsx:756
 msgid "{0}+"
 msgstr "Több, mint {0}"
@@ -680,7 +668,7 @@ msgstr "{count, plural, one {#} other {#}} új csatlakozási kérelem"
 msgid "{count, plural, one {# request} other {# requests}}"
 msgstr "{count, plural, one {#} other {#}} kérelem"
 
-#: src/view/shell/desktop/LeftNav.tsx:546
+#: src/view/shell/desktop/LeftNav.tsx:513
 msgid "{count, plural, one {# unread item} other {# unread items}}"
 msgstr "{count, plural, one {# olvasatlan} other {# olvasatlan}}"
 
@@ -688,6 +676,10 @@ msgstr "{count, plural, one {# olvasatlan} other {# olvasatlan}}"
 #: src/screens/PostThread/components/PostViewCount.tsx:45
 msgid "{count, plural, one {# view} other {# views}}"
 msgstr "{count, plural, other {# megtekintés}}"
+
+#: src/components/Post/Embed/GalleryFallbackEmbed.tsx:67
+msgid "{count, plural, one {Refresh the page to see it.} other {Refresh the page to see them all.}}"
+msgstr ""
 
 #: src/features/profileLinks/components/ProfileLinks.tsx:363
 msgid "{count, plural, one {Show # more link} other {Show # more links}}"
@@ -827,7 +819,7 @@ msgstr "{joinedAllTimeCount, plural, other {#}} felhasználó csatlakozott ezzel
 msgid "{knownCount, plural, one {{0} you follow} other {{1} you follow}}"
 msgstr ""
 
-#: src/view/shell/desktop/LeftNav.tsx:454
+#: src/view/shell/desktop/LeftNav.tsx:419
 #: src/view/shell/Drawer.tsx:794
 msgid "{label}, Beta"
 msgstr "{label}, kísérleti"
@@ -872,7 +864,7 @@ msgstr "{MAX_DESCRIPTION, plural, other {A névjegy túl hosszú. A korlát # ka
 msgid "{MAX_DISPLAY_NAME, plural, other {Name is too long. The maximum number of characters is #.}}"
 msgstr "{MAX_DISPLAY_NAME, plural, other {A megjelenítendő név túl hosszú. A korlát # karakter.}}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:389
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:401
 msgid "{MAX_HIDDEN_REPLIES, plural, other {You can hide a maximum of # replies.}}"
 msgstr "{MAX_HIDDEN_REPLIES, plural, other {Legfeljebb # választ lehet elrejteni.}}"
 
@@ -1091,6 +1083,10 @@ msgstr "{requestCount, plural, other {# felkérés}}"
 msgid "{requestCount}+ requests"
 msgstr "Több, mint {requestCount} kérelem"
 
+#: src/components/TranslatorBadge.tsx:50
+msgid "{rolePhrase} for {name}"
+msgstr ""
+
 #: src/screens/ModerationInbox/Notice.tsx:232
 msgid "{serviceName} removed your content for violating our <0>Community Guidelines</0>."
 msgstr "A(z) {serviceName} eltávolította ezt a tartalmat a <0>közösségi irányelveink</0> megsértése miatt."
@@ -1104,7 +1100,7 @@ msgstr "{timeElapsed} a(z) <0>{appName}</0> alkalmazásban"
 msgid "{title}. {description}"
 msgstr "{title}. {description}"
 
-#: src/screens/Settings/Settings.tsx:205
+#: src/screens/Settings/Settings.tsx:210
 #: src/view/shell/Drawer.tsx:771
 msgid "{unreadCount, plural, one {# unread update} other {# unread updates}}"
 msgstr "{unreadCount, plural, other {#}} új esemény"
@@ -1348,7 +1344,7 @@ msgid "<0>You</0> and<1> </1><2>{0} </2>are included in your Starter Pack"
 msgstr "<0>Te</0> és<1> </1><2>{0} </2>szerepeltek a kezdőcsomagodban"
 
 #: src/lib/strings/handles.ts:38
-#: src/screens/Profile/Header/Handle.tsx:70
+#: src/screens/Profile/Header/Handle.tsx:72
 msgid "⚠Invalid Handle"
 msgstr "⚠Érvénytelen felhasználónév"
 
@@ -1488,10 +1484,11 @@ msgstr "Az egyik címzettet nem követi a feladó."
 msgid "A small kawaii scene with no ratio on record"
 msgstr "Képarány nélküli cukimuki jelenet"
 
-#: src/Navigation.tsx:555
-#: src/screens/Settings/AboutSettings.tsx:86
-#: src/screens/Settings/Settings.tsx:285
-#: src/screens/Settings/Settings.tsx:288
+#: src/features/customNav/settingsCatalog.tsx:302
+#: src/Navigation.tsx:583
+#: src/screens/Settings/AboutSettings.tsx:89
+#: src/screens/Settings/Settings.tsx:300
+#: src/screens/Settings/Settings.tsx:303
 msgid "About"
 msgstr "Névjegy"
 
@@ -1541,22 +1538,23 @@ msgstr "Kérelem elküldve. Az elfogadást csoport tulajdonosa fogja bírálni."
 
 #: src/features/customNav/settingsCatalog.tsx:281
 #: src/screens/Settings/AccessibilitySettings.tsx:45
-#: src/screens/Settings/Settings.tsx:255
-#: src/screens/Settings/Settings.tsx:258
+#: src/screens/Settings/Settings.tsx:270
+#: src/screens/Settings/Settings.tsx:273
 msgid "Accessibility"
 msgstr "Akadálymentesítés"
 
-#: src/Navigation.tsx:462
+#: src/Navigation.tsx:474
 msgid "Accessibility Settings"
 msgstr "Akadálymentesítés"
 
-#: src/Navigation.tsx:478
+#: src/features/customNav/settingsCatalog.tsx:80
+#: src/Navigation.tsx:506
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:22
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:23
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:74
 #: src/screens/Settings/AccountSettings.tsx:54
-#: src/screens/Settings/Settings.tsx:186
-#: src/screens/Settings/Settings.tsx:189
+#: src/screens/Settings/Settings.tsx:191
+#: src/screens/Settings/Settings.tsx:194
 msgid "Account"
 msgstr "Fiók"
 
@@ -1564,7 +1562,7 @@ msgstr "Fiók"
 msgid "Account {authorName}"
 msgstr "{authorName} fiókja"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:422
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:434
 #: src/screens/Messages/components/RequestButtons.tsx:104
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:122
 #: src/view/com/profile/ProfileMenu.tsx:219
@@ -1598,7 +1596,7 @@ msgctxt "moderation-inbox-setting"
 msgid "Account labeling notifications"
 msgstr "Fiókfeljegyzési értesítések"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:465
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:477
 #: src/view/com/profile/ProfileMenu.tsx:155
 msgctxt "toast"
 msgid "Account muted"
@@ -1613,17 +1611,25 @@ msgstr "Elnémított fiók"
 msgid "Account Muted by List"
 msgstr "Elnémított fiók (lista által)"
 
-#: src/screens/Settings/Settings.tsx:669
+#: src/screens/Settings/Settings.tsx:741
 msgid "Account options"
 msgstr "Fióklehetőségek"
 
-#: src/screens/Settings/Settings.tsx:704
+#: src/screens/Settings/Settings.tsx:776
 msgid "Account removed from quick access"
 msgstr "Fiók levéve a listáról"
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:34
 msgid "Account restored"
 msgstr "Fiók visszaállítva"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:395
+msgid "Account standing banner"
+msgstr ""
+
+#: src/lib/hooks/useUpdateWidgets.ts:68
+msgid "Account statistics"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StatusSubjectPreview.tsx:56
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StatusSubjectPreview.tsx:81
@@ -1650,8 +1656,8 @@ msgid "Account unavailable"
 msgstr "A fiók nem elérhető"
 
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:109
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:88
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:316
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:95
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:335
 #: src/view/com/profile/ProfileMenu.tsx:206
 msgctxt "toast"
 msgid "Account unblocked"
@@ -1666,7 +1672,7 @@ msgstr "Fiók követése megszakítva"
 msgid "Account unknown"
 msgstr "Ismeretlen fiók"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:445
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:457
 #: src/view/com/profile/ProfileMenu.tsx:142
 msgctxt "toast"
 msgid "Account unmuted"
@@ -1692,7 +1698,7 @@ msgstr "Megtettük a szükséges lépéseket"
 msgid "Active index {0} (from {1}), {2} user navigation events"
 msgstr "Aktív index: {0}; előző: {1}; {2} navigációs művelet"
 
-#: src/Navigation.tsx:206
+#: src/Navigation.tsx:213
 #: src/screens/Atmosphere/ActivityList/index.tsx:55
 #: src/screens/Atmosphere/index.tsx:53
 msgid "Activity"
@@ -1704,7 +1710,8 @@ msgstr "Tevékenységek"
 msgid "Activity from others"
 msgstr "Mások tevékenységei"
 
-#: src/Navigation.tsx:531
+#: src/features/customNav/settingsCatalog.tsx:188
+#: src/Navigation.tsx:559
 msgid "Activity notifications"
 msgstr "Tevékenységértesítések"
 
@@ -1726,6 +1733,10 @@ msgstr "Felvesz"
 #: src/components/StarterPack/Wizard/WizardListCard.tsx:62
 msgid "Add {displayName} to Starter Pack"
 msgstr "{displayName} felvétele egy kezdőcsomagba"
+
+#: src/screens/Settings/NavigationBarSettings.tsx:302
+msgid "Add {label} to the bar"
+msgstr ""
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:98
 #: src/view/com/composer/labels/LabelsBtn.tsx:103
@@ -1766,18 +1777,18 @@ msgstr "Helyettesítő szöveg hozzáadása"
 msgid "Add alt text (optional)"
 msgstr "Helyettesítő szöveg hozzáadása (nem kötelező)"
 
-#: src/screens/Settings/Settings.tsx:607
-#: src/screens/Settings/Settings.tsx:610
-#: src/view/shell/desktop/LeftNav.tsx:388
-#: src/view/shell/desktop/LeftNav.tsx:391
+#: src/screens/Settings/Settings.tsx:679
+#: src/screens/Settings/Settings.tsx:682
+#: src/view/shell/desktop/LeftNav.tsx:353
+#: src/view/shell/desktop/LeftNav.tsx:356
 msgid "Add another account"
 msgstr "Fiók felvétele a listára"
 
-#: src/view/com/composer/Composer.tsx:1681
+#: src/view/com/composer/Composer.tsx:1682
 msgid "Add another post"
 msgstr "Válaszlánc folytatása"
 
-#: src/view/com/composer/Composer.tsx:2354
+#: src/view/com/composer/Composer.tsx:2358
 msgid "Add another post to thread"
 msgstr "Válaszlánc bővítése"
 
@@ -1959,6 +1970,10 @@ msgstr "További részletek (legfeljebb 1000 karakter)"
 #: src/components/moderation/ReportDialog/index.tsx:635
 msgid "Additional details (limit 300 characters)"
 msgstr "További részletek (legfeljebb 300 karakter)"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:221
+msgid "Adds “Share as image” to the share menu, which turns a post into a picture you can save or post to an Instagram Story. Android and iOS only."
+msgstr ""
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:216
 msgid "Adds Atmosphere to the side menu, and lets you add it to your bottom bar and sidebar in Settings → Appearance → Navigation."
@@ -2405,7 +2420,8 @@ msgstr "Bármelyik követőtől"
 msgid "Anyone who has it will no longer be able to join or request to join. You can always create a new one."
 msgstr "A jelenlegi meghívó érvényét veszti és a jövőben már nem használhatják a csatlakozáshoz. Új meghívót bármikor létrehozhatsz."
 
-#: src/Navigation.tsx:563
+#: src/features/customNav/settingsCatalog.tsx:265
+#: src/Navigation.tsx:591
 #: src/screens/Settings/AppIconSettings/index.tsx:65
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:19
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:24
@@ -2444,7 +2460,7 @@ msgstr "Egy alkalmazásjelszónak legalább 4 karakter hosszúnak kell lennie"
 msgid "App passwords"
 msgstr "Alkalmazásjelszók"
 
-#: src/Navigation.tsx:430
+#: src/Navigation.tsx:442
 #: src/screens/Settings/AppPasswords.tsx:52
 msgid "App Passwords"
 msgstr "Alkalmazásjelszók"
@@ -2525,10 +2541,11 @@ msgstr "Feljegyzés fellebbezése"
 msgid "Appeal under review"
 msgstr "Átvizsgálás alatt"
 
-#: src/Navigation.tsx:470
-#: src/screens/Settings/AppearanceSettings.tsx:71
-#: src/screens/Settings/Settings.tsx:247
-#: src/screens/Settings/Settings.tsx:250
+#: src/features/customNav/settingsCatalog.tsx:258
+#: src/Navigation.tsx:482
+#: src/screens/Settings/AppearanceSettings.tsx:91
+#: src/screens/Settings/Settings.tsx:262
+#: src/screens/Settings/Settings.tsx:265
 msgid "Appearance"
 msgstr "Megjelenés"
 
@@ -2541,8 +2558,8 @@ msgstr "Alkalmaz"
 msgid "Apply default recommended feeds"
 msgstr "Ajánlott hírfolyamok elfogadása"
 
-#: src/screens/Settings/Settings.tsx:538
-#: src/screens/Settings/Settings.tsx:540
+#: src/screens/Settings/Settings.tsx:557
+#: src/screens/Settings/Settings.tsx:559
 msgid "Apply Pull Request"
 msgstr "Lekéréses kérelem alkalmazása"
 
@@ -2553,6 +2570,10 @@ msgstr "Frissítés alkalmazása erről a csatornáról"
 #: src/screens/Atmosphere/index.tsx:63
 msgid "Apps"
 msgstr "Alkalmazások"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:567
+msgid "AppView DID override"
+msgstr ""
 
 #. placeholder {0}: niceDate(i18n, createdAt, 'medium')
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:659
@@ -2626,7 +2647,7 @@ msgstr "Biztosan el akarod távolítani ezt a hírfolyamgyűjteményedből?"
 msgid "Are you sure you want to rescind your request to join {0}?"
 msgstr "Biztosan vissza akarod vonni a(z) „{0}” csoportbeszélgetéshez intézett csatlakozási kérelmedet?"
 
-#: src/view/com/composer/Composer.tsx:1819
+#: src/view/com/composer/Composer.tsx:1820
 msgid "Are you sure you'd like to discard this post?"
 msgstr "Biztosan el akarod vetni ezt a bejegyzést?"
 
@@ -2678,8 +2699,8 @@ msgstr "A fiók kijelentkezett felhasználók elől történő elrejtésének k�
 msgid "Ask apps to hide my posts from algorithmic recommendations"
 msgstr "A fiók bejegyzései algoritmusok elől történő elrejtésének kérelmezése más alkalmazásokban"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:621
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:623
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:796
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:798
 msgid "Assign topic for algo"
 msgstr "Témakör hozzárendelése"
 
@@ -2691,12 +2712,20 @@ msgstr "Adj meg legalább 8 karaktert"
 msgid "AT Protocol FAQ"
 msgstr "AT Protokoll-GYIK"
 
-#: src/Navigation.tsx:201
+#: src/screens/Settings/BetaFeaturesSettings.tsx:402
+msgid "At-risk banner"
+msgstr ""
+
+#: src/features/customNav/catalog.tsx:230
+#: src/Navigation.tsx:208
 #: src/screens/Atmosphere/index.tsx:81
-#: src/view/shell/desktop/LeftNav.tsx:774
 #: src/view/shell/Drawer.tsx:649
 msgid "Atmosphere"
 msgstr "Atmosphere"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:215
+msgid "Atmosphere tab"
+msgstr ""
 
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:16
 msgid "Audio"
@@ -2728,7 +2757,7 @@ msgstr "Automatikus"
 msgid "Automation label"
 msgstr "Automatizálási feljegyzés"
 
-#: src/Navigation.tsx:494
+#: src/Navigation.tsx:522
 #: src/screens/Settings/AutomationLabelSettings.tsx:104
 msgid "Automation Label"
 msgstr "Automatizálási feljegyzés"
@@ -2849,7 +2878,7 @@ msgstr "A bejegyzés- vagy válaszírás előtt ellenőriznünk kell az e-mail-c
 #: src/components/dialogs/StarterPackDialog.tsx:67
 #: src/components/StarterPack/ProfileStarterPacks.tsx:263
 #: src/components/StarterPack/ProfileStarterPacks.tsx:273
-#: src/view/screens/Profile.tsx:403
+#: src/view/screens/Profile.tsx:405
 msgid "Before creating a Starter Pack, you must first verify your email."
 msgstr "A kezdőcsomag létrehozása előtt ellenőriznünk kell az e-mail-címedet."
 
@@ -2894,10 +2923,11 @@ msgstr "Kísérleti"
 msgid "Beta Feature"
 msgstr "Kísérleti funkció"
 
-#: src/Navigation.tsx:486
-#: src/screens/Settings/BetaFeaturesSettings.tsx:118
-#: src/screens/Settings/Settings.tsx:269
-#: src/screens/Settings/Settings.tsx:272
+#: src/features/customNav/settingsCatalog.tsx:295
+#: src/Navigation.tsx:514
+#: src/screens/Settings/BetaFeaturesSettings.tsx:234
+#: src/screens/Settings/Settings.tsx:284
+#: src/screens/Settings/Settings.tsx:287
 msgid "Beta features"
 msgstr "Kísérleti funkciók"
 
@@ -2907,12 +2937,12 @@ msgstr "Kísérleti funkciók"
 msgid "Beta features enabled"
 msgstr "Kísérleti funkciók bekapcsolva"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:154
+#: src/screens/Settings/BetaFeaturesSettings.tsx:271
 msgctxt "web"
 msgid "Beta features may be unstable. Some changes may require reloading the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr "Az alábbi kísérleti funkciók csiszolatlanok lehetnek. Bizonyos változtatások érvénybeléptetéséhez az oldal újratöltése szükséges. A reklámszűrők és VPN-ek akadályozhatják egyes funkciók működését."
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:159
+#: src/screens/Settings/BetaFeaturesSettings.tsx:276
 msgctxt "native"
 msgid "Beta features may be unstable. Some changes may require restarting the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr "Az alábbi kísérleti funkciók csiszolatlanok lehetnek. Bizonyos változtatások érvénybeléptetéséhez az alkalmazás újramegnyitása szükséges. A reklámszűrők és VPN-ek akadályozhatják egyes funkciók működését."
@@ -2944,8 +2974,8 @@ msgstr "{displayName} letiltása"
 
 #: src/components/dms/ConvoMenu.tsx:284
 #: src/components/dms/ConvoMenu.tsx:288
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:770
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:772
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:947
 #: src/screens/Messages/components/RequestButtons.tsx:154
 #: src/screens/Messages/components/RequestButtons.tsx:156
 #: src/view/com/profile/ProfileMenu.tsx:506
@@ -3011,11 +3041,12 @@ msgstr "A másik fél letiltása és/vagy a beszélgetés elhagyása"
 msgid "Blocked"
 msgstr "Letiltva"
 
+#: src/features/customNav/settingsCatalog.tsx:165
 #: src/screens/Moderation/index.tsx:383
 msgid "Blocked accounts"
 msgstr "Letiltott fiókok"
 
-#: src/Navigation.tsx:251
+#: src/Navigation.tsx:258
 #: src/view/screens/ModerationBlockedAccounts.tsx:94
 msgid "Blocked Accounts"
 msgstr "Letiltott fiókok"
@@ -3131,10 +3162,6 @@ msgstr "A Bluesky nem fogja megjeleníteni a fiókod tartalmat kijelentkezett fe
 msgid "Bluesky will proactively verify notable and authentic accounts."
 msgstr "A Bluesky mostantól hitelesíti a jelentős és megbízható fiókokat."
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:221
-msgid "Bluesky’s in-development share menu for posts, with recent chats and buttons for other apps installed on your device."
-msgstr ""
-
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
 msgstr "Bluesky+"
@@ -3162,6 +3189,11 @@ msgstr ""
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:214
 msgid "Breaking site rules"
 msgstr "A Bluesky szabályzatának megszegése"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:510
+#: src/screens/Settings/BetaFeaturesSettings.tsx:511
+msgid "Bridged fediverse links"
+msgstr ""
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:194
 msgid "Bring up to 50 friends together in one chat."
@@ -3312,6 +3344,7 @@ msgstr "A fiók létrehozásával elfogadod a <0>felhasználási feltételeket</
 msgid "By you"
 msgstr "Saját"
 
+#: src/lib/hooks/useUpdateWidgets.ts:71
 #: src/view/com/composer/photos/OpenCameraBtn.tsx:80
 msgid "Camera"
 msgstr "Kamera"
@@ -3369,14 +3402,14 @@ msgstr "Kamera-hozzáférés szükséges"
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:87
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:242
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:248
-#: src/screens/Settings/Settings.tsx:330
+#: src/screens/Settings/Settings.tsx:345
 #: src/screens/Takendown.tsx:103
 #: src/screens/Takendown.tsx:106
-#: src/view/com/composer/Composer.tsx:1897
-#: src/view/com/composer/Composer.tsx:1908
+#: src/view/com/composer/Composer.tsx:1899
+#: src/view/com/composer/Composer.tsx:1910
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:44
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:53
-#: src/view/shell/desktop/LeftNav.tsx:267
+#: src/view/shell/desktop/LeftNav.tsx:232
 msgid "Cancel"
 msgstr "Mégse"
 
@@ -3396,7 +3429,7 @@ msgstr "Újraaktiválás megszakítása és kilépés"
 msgid "Cancel reply"
 msgstr "Válaszolás megszakítása"
 
-#: src/screens/Search/Shell.tsx:616
+#: src/screens/Search/Shell.tsx:620
 msgid "Cancel search"
 msgstr "Keresés megszakítása"
 
@@ -3404,12 +3437,12 @@ msgstr "Keresés megszakítása"
 msgid "Cancels signing in so you can check your username"
 msgstr "Bejelentkezés megszakítása a felhasználónév ellenőrzése érdekében"
 
-#: src/components/PostControls/index.tsx:102
-#: src/components/PostControls/index.tsx:128
-#: src/components/PostControls/index.tsx:152
+#: src/components/PostControls/index.tsx:104
+#: src/components/PostControls/index.tsx:130
+#: src/components/PostControls/index.tsx:154
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:69
 #: src/state/shell/composer/index.tsx:134
-#: src/view/com/composer/Composer.tsx:408
+#: src/view/com/composer/Composer.tsx:409
 msgid "Cannot interact with a blocked user"
 msgstr "Egy letiltott felhasználóval nem léphetsz kapcsolatba"
 
@@ -3561,10 +3594,9 @@ msgstr "Jelszóváltoztatás után ki kell jelentkezni. Ezután bejelentkezni m�
 msgid "Channel"
 msgstr "Csatorna"
 
+#: src/features/customNav/catalog.tsx:155
 #: src/lib/hooks/useNotificationHandler.ts:157
-#: src/Navigation.tsx:581
-#: src/view/shell/bottom-bar/BottomBar.tsx:246
-#: src/view/shell/desktop/LeftNav.tsx:761
+#: src/Navigation.tsx:609
 #: src/view/shell/Drawer.tsx:593
 msgid "Chat"
 msgstr "Csevegés"
@@ -3622,7 +3654,7 @@ msgstr "A csoport tulajdonosa nem hagyhatja el azt."
 msgid "Chat recipient is not followed by the sender."
 msgstr "A címzettet nem követi a feladó."
 
-#: src/Navigation.tsx:601
+#: src/Navigation.tsx:629
 msgid "Chat request inbox"
 msgstr "Csevegési kérelmek"
 
@@ -3632,7 +3664,7 @@ msgid "Chat requests"
 msgstr "Csevegési kérelmek"
 
 #: src/components/dms/ConvoMenu.tsx:88
-#: src/Navigation.tsx:596
+#: src/Navigation.tsx:624
 #: src/screens/Messages/ChatList.tsx:97
 #: src/screens/Messages/ChatList.tsx:101
 #: src/screens/Messages/ChatList.tsx:671
@@ -3673,10 +3705,6 @@ msgstr "Csevegések"
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:241
 msgid "Check <0>{currentEmail}</0> for an email with the confirmation code to enter below:"
 msgstr "Küldtünk egy levelet a(z) <0>{currentEmail}</0> e-mail-címre. Add meg a benne található ellenőrzőkódot:"
-
-#: src/screens/Settings/BetaFeaturesSettings.tsx:192
-msgid "Check back later!"
-msgstr "Talán majd legközelebb."
 
 #: src/components/OTAChannelNotice.tsx:120
 msgid "Check for OTA updates"
@@ -3800,11 +3828,11 @@ msgstr "Legutóbbi keresések törlése"
 msgid "Clear all recent searches?"
 msgstr "Legutóbbi keresések törlése"
 
-#: src/screens/Settings/Settings.tsx:530
+#: src/screens/Settings/Settings.tsx:549
 msgid "Clear all storage data"
 msgstr "Összes adat törlése"
 
-#: src/screens/Settings/Settings.tsx:532
+#: src/screens/Settings/Settings.tsx:551
 msgid "Clear all storage data (restart after this)"
 msgstr "Összes adat törlése (A program újra fog indulni)"
 
@@ -3817,8 +3845,8 @@ msgstr "Dátum törlése"
 msgid "Clear GIF search"
 msgstr "GIF-keresőmező törlése"
 
-#: src/screens/Settings/AboutSettings.tsx:135
-#: src/screens/Settings/AboutSettings.tsx:139
+#: src/screens/Settings/AboutSettings.tsx:146
+#: src/screens/Settings/AboutSettings.tsx:150
 msgid "Clear image cache"
 msgstr "Képgyorsítótár ürítése"
 
@@ -3933,8 +3961,6 @@ msgstr "Üzenetküldés megkísérlése ismét"
 #: src/features/liveNow/components/EditLiveDialog.tsx:212
 #: src/features/liveNow/components/EditLiveDialog.tsx:218
 #: src/features/whatsNew/index.tsx:117
-#: src/screens/Atmosphere/components/PhotoDialog/index.tsx:232
-#: src/screens/Atmosphere/components/PhotoDialog/index.tsx:238
 #: src/screens/Messages/components/InviteLinkDialog.tsx:522
 #: src/screens/Messages/components/InviteLinkDialog.tsx:527
 #: src/screens/Profile/Header/PronounsDialog.tsx:104
@@ -4014,7 +4040,7 @@ msgstr "Köszöntő-párbeszédablak bezárása"
 msgid "Closes password update alert"
 msgstr "Jelszófrissítési figyelmeztetés bezárása"
 
-#: src/view/com/composer/Composer.tsx:1906
+#: src/view/com/composer/Composer.tsx:1908
 msgid "Closes post composer and discards post draft"
 msgstr "A bejegyzésíró bezárása és a piszkozat elvetése"
 
@@ -4053,7 +4079,7 @@ msgid "Communication sent"
 msgstr "A kapcsolatfelvétel megtörtént"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
-#: src/Navigation.tsx:420
+#: src/Navigation.tsx:432
 #: src/view/screens/CommunityGuidelines.tsx:28
 msgid "Community Guidelines"
 msgstr "Közösségi irányelvek"
@@ -4068,12 +4094,12 @@ msgstr "Biztonsági kihívás"
 
 #: src/lib/hotkeys/index.tsx:66
 #: src/view/com/feeds/ComposerPrompt.tsx:161
-#: src/view/shell/desktop/LeftNav.tsx:653
+#: src/view/shell/desktop/LeftNav.tsx:620
 msgid "Compose new post"
 msgstr "Új bejegyzés írása"
 
 #. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
-#: src/view/com/composer/Composer.tsx:1781
+#: src/view/com/composer/Composer.tsx:1782
 msgid "Compose posts up to {0, plural, other {# characters}} in length"
 msgstr "Egy bejegyzés legfeljebb {0, plural, other{#}} karakter hosszú lehet"
 
@@ -4081,11 +4107,11 @@ msgstr "Egy bejegyzés legfeljebb {0, plural, other{#}} karakter hosszú lehet"
 msgid "Compose reply"
 msgstr "Válaszírás"
 
-#: src/view/com/composer/Composer.tsx:2743
+#: src/view/com/composer/Composer.tsx:2747
 msgid "Compressing GIF..."
 msgstr "GIF tömörítése folyamatban…"
 
-#: src/view/com/composer/Composer.tsx:2745
+#: src/view/com/composer/Composer.tsx:2749
 msgid "Compressing video..."
 msgstr "Videó tömörítése folyamatban…"
 
@@ -4175,12 +4201,13 @@ msgstr "Egyéb tartalom"
 msgid "Content & Media"
 msgstr "Tartalom és mellékletek"
 
-#: src/screens/Settings/Settings.tsx:227
-#: src/screens/Settings/Settings.tsx:230
+#: src/features/customNav/settingsCatalog.tsx:196
+#: src/screens/Settings/Settings.tsx:232
+#: src/screens/Settings/Settings.tsx:235
 msgid "Content and media"
 msgstr "Tartalom és mellékletek"
 
-#: src/Navigation.tsx:539
+#: src/Navigation.tsx:567
 msgid "Content and Media"
 msgstr "Tartalom és mellékletek"
 
@@ -4286,6 +4313,11 @@ msgstr "Csoportnév megadása"
 msgid "Continue to next step"
 msgstr "Következő lépés"
 
+#: src/components/contacts/screens/GetContacts.tsx:306
+#: src/components/contacts/screens/GetContacts.tsx:316
+msgid "Continue without contacts"
+msgstr ""
+
 #: src/screens/Messages/Conversation.tsx:66
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:26
 msgid "Conversation"
@@ -4317,11 +4349,11 @@ msgstr "A csoportbeszélgetés nem található."
 msgid "Conversation with {authorName}"
 msgstr "Beszélgetés – Másik fél: {authorName}"
 
-#: src/screens/Settings/AboutSettings.tsx:170
+#: src/screens/Settings/AboutSettings.tsx:181
 msgid "Copied build version to clipboard"
 msgstr "Buildszám a vágólapra helyezve"
 
-#: src/screens/Search/Shell.tsx:536
+#: src/screens/Search/Shell.tsx:540
 msgid "Copied link to clipboard"
 msgstr "Hivatkozás vágólapra helyezve"
 
@@ -4329,11 +4361,10 @@ msgstr "Hivatkozás vágólapra helyezve"
 #: src/components/dms/ChatInvite/Root.tsx:100
 #: src/components/dms/MessageContextMenu.tsx:96
 #: src/components/PostControls/DiscoverDebug.tsx:36
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:276
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:288
 #: src/components/ShareDialog/ShareSheet.tsx:123
 #: src/lib/sharing.ts:42
 #: src/lib/sharing.ts:74
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:410
 #: src/view/com/util/error/ErrorScreen.tsx:91
 msgid "Copied to clipboard"
 msgstr "Vágólapra helyezve"
@@ -4344,7 +4375,7 @@ msgstr "Vágólapra helyezve"
 msgid "Copied!"
 msgstr "Vágólapra helyezve."
 
-#: src/screens/Settings/AboutSettings.tsx:146
+#: src/screens/Settings/AboutSettings.tsx:157
 msgid "Copies build version to clipboard"
 msgstr "Buildszám másolása a vágólapra"
 
@@ -4389,6 +4420,10 @@ msgstr ""
 #: src/view/com/profile/ProfileMenu.tsx:568
 msgid "Copy DID"
 msgstr "DID másolása"
+
+#: src/view/com/util/error/ErrorScreen.tsx:99
+msgid "Copy error details"
+msgstr ""
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:200
 msgid "Copy gallery AT URI"
@@ -4450,8 +4485,8 @@ msgstr "Üzenet szövegének másolása"
 msgid "Copy post at:// URI"
 msgstr "Bejegyzés „at://” URI-jének másolása"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:685
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:687
 msgid "Copy post text"
 msgstr "Bejegyzés szövegének másolása"
 
@@ -4469,7 +4504,7 @@ msgstr "TXT-rekord értékének másolása"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
-#: src/Navigation.tsx:425
+#: src/Navigation.tsx:437
 #: src/view/screens/CopyrightPolicy.tsx:25
 msgid "Copyright Policy"
 msgstr "Jogi irányelvek"
@@ -4551,10 +4586,6 @@ msgstr "A lista betöltése meghiúsult"
 msgid "Could not load profile"
 msgstr "A profil betöltése meghiúsult"
 
-#: src/screens/Atmosphere/DiscoverTab/index.tsx:74
-msgid "Could not load recommendations. Please try again."
-msgstr "A javaslatok betöltése meghiúsult. Próbáld újra."
-
 #: src/components/dms/ConvoMenu.tsx:212
 msgid "Could not mute chat"
 msgstr "A csevegés elnémítása meghiúsult"
@@ -4576,7 +4607,7 @@ msgstr "A mentés meghiúsult. Indoklás: {0}"
 msgid "Could not share – please try again"
 msgstr "A továbbítás meghiúsult. Próbáld újra."
 
-#: src/state/queries/moderation-inbox.ts:313
+#: src/state/queries/moderation-inbox.ts:382
 #: src/state/queries/notifications/settings.ts:123
 msgid "Could not update notification settings"
 msgstr "Az értesítési beállítások frissítése meghiúsult"
@@ -4604,7 +4635,7 @@ msgstr "A további fiókok betöltése meghiúsult. Próbáld újra."
 msgid "Couldn’t load more posts. Try again"
 msgstr "A további bejegyzések betöltése meghiúsult. Próbáld újra."
 
-#: src/view/com/composer/Composer.tsx:400
+#: src/view/com/composer/Composer.tsx:401
 msgid "Couldn’t load the post to quote"
 msgstr "Az idézni kívánt bejegyzés betöltése meghiúsult"
 
@@ -4643,6 +4674,11 @@ msgctxt "toast"
 msgid "Couldn’t update your subscription"
 msgstr ""
 
+#: src/screens/Settings/CountsMetricsSettings.tsx:107
+#: src/screens/Settings/CountsMetricsSettings.tsx:111
+msgid "Count format"
+msgstr ""
+
 #: src/components/Gallery/Storybook.tsx:469
 msgid "Counter"
 msgstr "Számláló"
@@ -4650,6 +4686,14 @@ msgstr "Számláló"
 #: src/components/InternationalPhoneCodeSelect.tsx:80
 msgid "Country code"
 msgstr "Országhívószám"
+
+#: src/features/customNav/settingsCatalog.tsx:227
+#: src/Navigation.tsx:498
+#: src/screens/Settings/ContentAndMediaSettings.tsx:87
+#: src/screens/Settings/ContentAndMediaSettings.tsx:90
+#: src/screens/Settings/CountsMetricsSettings.tsx:45
+msgid "Counts & metrics"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:502
 msgid "Counts how many times it was focused and pressed"
@@ -4684,9 +4728,9 @@ msgstr "QR-kód létrehozása egy kezdőcsomaghoz"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:206
 #: src/components/StarterPack/ProfileStarterPacks.tsx:315
-#: src/Navigation.tsx:632
-#: src/view/screens/Profile.tsx:629
-#: src/view/screens/Profile.tsx:630
+#: src/Navigation.tsx:670
+#: src/view/screens/Profile.tsx:631
+#: src/view/screens/Profile.tsx:632
 msgid "Create a Starter Pack"
 msgstr "Kezdőcsomag létrehozása"
 
@@ -4812,7 +4856,7 @@ msgstr "Hitelesítési adatok visszavonva"
 msgid "Culture"
 msgstr "Kultúra"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:198
+#: src/screens/Settings/BetaFeaturesSettings.tsx:611
 msgid "Current beta features"
 msgstr "Jelenleg elérhető kísérleti funkciók"
 
@@ -4891,7 +4935,8 @@ msgstr "Dél"
 msgid "Deactivate account"
 msgstr "Fiók deaktiválása"
 
-#: src/screens/Settings/Settings.tsx:495
+#: src/features/customNav/settingsCatalog.tsx:324
+#: src/screens/Settings/Settings.tsx:514
 msgid "Debug Moderation"
 msgstr "Moderálási hibakeresés"
 
@@ -4914,7 +4959,7 @@ msgid "Default icons"
 msgstr "Alapértelmezett ikonok"
 
 #: src/components/dms/MessageOverlays.tsx:184
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:826
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1008
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:331
 #: src/screens/Settings/AppPasswords.tsx:214
 #: src/screens/StarterPack/StarterPackScreen.tsx:632
@@ -4930,8 +4975,18 @@ msgstr "Fiók törlése"
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:191
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:238
-msgid "Delete account “{currentHandle}”"
-msgstr "A(z) „{currentHandle}” fiók törlése"
+msgid "Delete account \"{currentHandle}\""
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:985
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:987
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1016
+msgid "Delete and redraft"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1013
+msgid "Delete and redraft?"
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:188
 msgid "Delete app password"
@@ -4946,8 +5001,8 @@ msgstr "Alkalmazásjelszó törlése"
 msgid "Delete chat"
 msgstr "Csevegés törlése"
 
-#: src/screens/Settings/Settings.tsx:500
-#: src/screens/Settings/Settings.tsx:502
+#: src/screens/Settings/Settings.tsx:519
+#: src/screens/Settings/Settings.tsx:521
 msgid "Delete chat declaration record"
 msgstr "Csevegéskijelentési jegyzőkönyv ürítése"
 
@@ -4984,9 +5039,9 @@ msgstr "Üzenet törlése helyileg"
 msgid "Delete my account"
 msgstr "Fiók törlése"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:810
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
-#: src/view/com/composer/Composer.tsx:1793
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:992
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:994
+#: src/view/com/composer/Composer.tsx:1794
 msgid "Delete post"
 msgstr "Bejegyzés törlése"
 
@@ -5003,7 +5058,7 @@ msgstr "Kezdőcsomag törlése"
 msgid "Delete this list?"
 msgstr "Lista törlése"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:823
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
 msgid "Delete this post?"
 msgstr "Bejegyzés törlése"
 
@@ -5055,12 +5110,12 @@ msgstr "Leírás: „{description}”"
 msgid "Descriptive alt text"
 msgstr "Helyettesítő szöveg"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:714
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:724
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:889
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:899
 msgid "Detach quote"
 msgstr "Idézet leválasztása"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:860
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1050
 msgid "Detach quote post?"
 msgstr "Idézet leválasztása"
 
@@ -5068,18 +5123,18 @@ msgstr "Idézet leválasztása"
 msgid "Dev"
 msgstr "Fejlesztés"
 
-#: src/screens/Settings/AboutSettings.tsx:159
+#: src/screens/Settings/AboutSettings.tsx:170
 msgctxt "toast"
 msgid "Developer mode disabled"
 msgstr "Fejlesztői mód letiltva"
 
-#: src/screens/Settings/AboutSettings.tsx:153
+#: src/screens/Settings/AboutSettings.tsx:164
 msgctxt "toast"
 msgid "Developer mode enabled"
 msgstr "Fejlesztői mód engedélyezve"
 
-#: src/screens/Settings/Settings.tsx:312
-#: src/screens/Settings/Settings.tsx:315
+#: src/screens/Settings/Settings.tsx:327
+#: src/screens/Settings/Settings.tsx:330
 msgid "Developer options"
 msgstr "Fejlesztői beállítások"
 
@@ -5160,9 +5215,9 @@ msgstr "Letiltva"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:102
 #: src/screens/Profile/Header/EditProfileDialog.tsx:102
-#: src/view/com/composer/Composer.tsx:1571
-#: src/view/com/composer/Composer.tsx:1616
-#: src/view/com/composer/Composer.tsx:1826
+#: src/view/com/composer/Composer.tsx:1572
+#: src/view/com/composer/Composer.tsx:1617
+#: src/view/com/composer/Composer.tsx:1827
 #: src/view/com/composer/drafts/DraftItem.tsx:243
 #: src/view/com/composer/drafts/DraftsButton.tsx:128
 msgid "Discard"
@@ -5173,14 +5228,14 @@ msgstr "Elvetés"
 msgid "Discard changes?"
 msgstr "Változtatások elvetése"
 
-#: src/view/com/composer/Composer.tsx:1569
+#: src/view/com/composer/Composer.tsx:1570
 #: src/view/com/composer/drafts/DraftItem.tsx:240
 #: src/view/com/composer/drafts/DraftsButton.tsx:94
 msgid "Discard draft?"
 msgstr "Piszkozat elvetése"
 
-#: src/view/com/composer/Composer.tsx:1586
-#: src/view/com/composer/Composer.tsx:1818
+#: src/view/com/composer/Composer.tsx:1587
+#: src/view/com/composer/Composer.tsx:1819
 msgid "Discard post?"
 msgstr "Bejegyzés elvetése"
 
@@ -5188,10 +5243,6 @@ msgstr "Bejegyzés elvetése"
 #: src/screens/Profile/components/GermButton.tsx:309
 msgid "Disconnect Germ DM"
 msgstr "A Germ DM szétkapcsolása"
-
-#: src/screens/Atmosphere/index.tsx:47
-msgid "Discover"
-msgstr "Felfedezés"
 
 #: src/lib/strings/feed-names.ts:16
 msgctxt "feed-name"
@@ -5226,17 +5277,13 @@ msgstr "Bezárás"
 msgid "Dismiss banner"
 msgstr "Reklámcsík bezárása"
 
-#: src/view/com/composer/Composer.tsx:2685
+#: src/view/com/composer/Composer.tsx:2689
 msgid "Dismiss error"
 msgstr "Hiba bezárása"
 
 #: src/components/ProgressGuide/List.tsx:80
 msgid "Dismiss getting started guide"
 msgstr "Gyorstalpaló bezárása"
-
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:129
-msgid "Dismiss info banner"
-msgstr "Információs csík bezárása"
 
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:42
 msgid "Dismiss interests"
@@ -5290,8 +5337,8 @@ msgid "Don't have a code or need a new one? <0>Click here.</0>"
 msgstr "Ha nem rendelkezel kóddal vagy újra van szükséged, <0>kattints ide</0>."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:277
-msgid "Don’t see a code? <0>Click here to resend.</0>"
-msgstr "Ha nem kaptad meg, <0>kattints ide</0> egy új kód küldéséhez."
+msgid "Don't see a code? <0>Click here to resend.</0>"
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/components/ResendEmailText.tsx:36
 msgid "Don't see an email? <0>Click here to resend.</0>"
@@ -5511,8 +5558,8 @@ msgstr "Csoport átnevezése"
 msgid "Edit image"
 msgstr "Kép szerkesztése"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:791
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:804
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:966
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:979
 msgid "Edit interaction settings"
 msgstr "Kapcsolatbalépési beállítások szerkesztése"
 
@@ -5553,7 +5600,7 @@ msgstr "Élőadásos állapot szerkesztése"
 msgid "Edit moderation list"
 msgstr "Moderálólista szerkesztése"
 
-#: src/Navigation.tsx:435
+#: src/Navigation.tsx:447
 #: src/view/screens/Feeds.tsx:512
 msgid "Edit My Feeds"
 msgstr "Hírfolyamgyűjtemény szerkesztése"
@@ -5579,12 +5626,12 @@ msgstr "A bejegyzés kapcsolatbalépési beállításainak szerkesztése"
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:323
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:351
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:370
 msgid "Edit profile"
 msgstr "Profil szerkesztése"
 
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:326
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:353
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:372
 msgid "Edit Profile"
 msgstr "Profil szerkesztése"
 
@@ -5614,7 +5661,7 @@ msgstr "Felhasználólista szerkesztése"
 msgid "Edit who can reply"
 msgstr "Válaszjogosultsági beállítások szerkesztése"
 
-#: src/Navigation.tsx:637
+#: src/Navigation.tsx:675
 msgid "Edit your Starter Pack"
 msgstr "Kezdőcsomag szerkesztése"
 
@@ -5708,8 +5755,16 @@ msgstr "Csak a(z) {0} engedélyezése"
 msgid "Enable adult content"
 msgstr "Felnőtt tartalmak megjelenítése"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:127
-#: src/screens/Settings/BetaFeaturesSettings.tsx:134
+#: src/screens/Settings/BetaFeaturesSettings.tsx:483
+msgid "Enable all Witchsky features - accent colors, square avatars, counts controls, PDSls links, and more. Disabling turns everything off and hides the controls."
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:480
+msgid "Enable all Witchsky fork features"
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:243
+#: src/screens/Settings/BetaFeaturesSettings.tsx:250
 msgid "Enable beta features"
 msgstr "Kísérleti funkciók engedélyezése"
 
@@ -5860,8 +5915,8 @@ msgstr "Szórakozás"
 msgid "Equal-height cards"
 msgstr "Egyenlő magasságú kártyák"
 
-#: src/view/com/composer/Composer.tsx:2763
-#: src/view/com/util/error/ErrorScreen.tsx:40
+#: src/view/com/composer/Composer.tsx:2767
+#: src/view/com/util/error/ErrorScreen.tsx:43
 msgid "Error"
 msgstr "Hiba"
 
@@ -6022,9 +6077,9 @@ msgstr "A nyugalom megzavarására alkalmas képek és videók."
 msgid "Explicit sexual images."
 msgstr "Szexuális tartalmakat ábrázoló képek."
 
-#: src/Navigation.tsx:956
-#: src/screens/Search/Shell.tsx:573
-#: src/view/shell/desktop/LeftNav.tsx:741
+#: src/features/customNav/catalog.tsx:145
+#: src/Navigation.tsx:994
+#: src/screens/Search/Shell.tsx:577
 #: src/view/shell/Drawer.tsx:541
 msgid "Explore"
 msgstr "Felfedezés"
@@ -6065,7 +6120,7 @@ msgstr "Külső videólejátszó"
 msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
 msgstr "A külső videólejátszók beágyazásának engedélyezése lehetővé teszi más honlapok számára az adatgyűjtést Rólad vagy az eszközödről. A Lejátszás gomb megnyomásáig semmilyen adatot sem küldünk vagy kérünk le."
 
-#: src/Navigation.tsx:454
+#: src/Navigation.tsx:466
 #: src/screens/Settings/ExternalMediaPreferences.tsx:35
 msgid "External Media Preferences"
 msgstr "Külső videólejátszók"
@@ -6110,7 +6165,7 @@ msgstr ""
 
 #: src/components/Lightbox/Lightbox.web.tsx:308
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:126
-#: src/screens/Search/Shell.tsx:537
+#: src/screens/Search/Shell.tsx:541
 msgid "Failed to copy link"
 msgstr "A hivatkozás másolása meghiúsult"
 
@@ -6267,11 +6322,11 @@ msgstr "A csevegések megjelölése olvasottként meghiúsult"
 
 #: src/screens/Messages/ChatList.tsx:645
 #: src/screens/Messages/Inbox.tsx:310
-#: src/view/shell/bottom-bar/BottomBar.tsx:460
+#: src/view/shell/bottom-bar/BottomBar.tsx:407
 msgid "Failed to mark all requests as read"
 msgstr "A kérelmek megjelölése olvasottként meghiúsult"
 
-#: src/state/queries/moderation-inbox.ts:339
+#: src/state/queries/moderation-inbox.ts:412
 msgid "Failed to mark as read. Please try again."
 msgstr "Az olvasottnak jelölés meghiúsult. Próbáld újra."
 
@@ -6338,7 +6393,7 @@ msgstr "A kérelem visszavonása meghiúsult. Próbáld újra később."
 msgid "Failed to resolve location. Please try again."
 msgstr "A tartózkodási hely megállapítása meghiúsult. Próbáld újra."
 
-#: src/view/com/composer/Composer.tsx:791
+#: src/view/com/composer/Composer.tsx:792
 msgid "Failed to save draft"
 msgstr "A piszkozat mentése meghiúsult"
 
@@ -6464,7 +6519,17 @@ msgstr ""
 msgid "Featured apps"
 msgstr "Kiemelt alkalmazások"
 
-#: src/Navigation.tsx:365
+#: src/screens/Settings/BetaFeaturesSettings.tsx:457
+msgid "Features Bluesky is still building. They may be unfinished or change between updates."
+msgstr ""
+
+#: src/features/customNav/catalog.tsx:241
+#: src/Navigation.tsx:650
+#: src/screens/PlaceholderTimelines.tsx:61
+msgid "Federated"
+msgstr ""
+
+#: src/Navigation.tsx:372
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:86
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:52
@@ -6533,21 +6598,21 @@ msgstr "Visszajelzés"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:311
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:326
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:307
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:325
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:319
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:337
 msgctxt "toast"
 msgid "Feedback sent to feed operator"
 msgstr "Visszajelzés elküldve az üzemeltetőnek"
 
-#: src/Navigation.tsx:617
+#: src/features/customNav/catalog.tsx:188
+#: src/Navigation.tsx:645
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:13
 #: src/screens/SavedFeeds.tsx:116
 #: src/screens/SavedFeeds.tsx:314
-#: src/screens/Search/SearchResults.tsx:108
+#: src/screens/Search/SearchResults.tsx:126
 #: src/screens/StarterPack/StarterPackScreen.tsx:194
 #: src/view/screens/Feeds.tsx:505
-#: src/view/screens/Profile.tsx:274
-#: src/view/shell/desktop/LeftNav.tsx:788
+#: src/view/screens/Profile.tsx:276
 #: src/view/shell/Drawer.tsx:675
 msgid "Feeds"
 msgstr "Hírfolyamok"
@@ -6652,13 +6717,13 @@ msgstr "Követendő fiókok felfedezése"
 
 #: src/features/inviteFriends/components/FollowersPromoBanner.tsx:52
 #: src/screens/Settings/FindContactsSettings.tsx:87
-#: src/screens/Settings/Settings.tsx:238
-#: src/screens/Settings/Settings.tsx:241
+#: src/screens/Settings/Settings.tsx:252
+#: src/screens/Settings/Settings.tsx:256
 msgid "Find and invite friends"
 msgstr "Barátok meghívása"
 
-#: src/Navigation.tsx:518
-#: src/Navigation.tsx:659
+#: src/Navigation.tsx:546
+#: src/Navigation.tsx:697
 msgid "Find Contacts"
 msgstr "Ismerősök felkutatása"
 
@@ -6695,7 +6760,7 @@ msgstr "Követendő személyek felfedezése"
 msgid "Find people you know"
 msgstr "Ismerősök felkutatása"
 
-#: src/screens/Search/Shell.tsx:790
+#: src/screens/Search/Shell.tsx:794
 msgid "Find posts, users, and feeds on Bluesky"
 msgstr "Bejegyzések, felhasználók és hírfolyamok felfedezése a Blueskyon"
 
@@ -6765,14 +6830,14 @@ msgstr "{focusCount}× fókuszba helyezve"
 #: src/screens/Messages/ConversationSettings/Member.tsx:170
 #: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:233
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:170
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:430
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:453
 #: src/screens/VideoFeed/index.tsx:1062
 msgid "Follow"
 msgstr "Követés"
 
 #. placeholder {0}: profile.handle
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:157
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:418
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:437
 msgid "Follow {0}"
 msgstr "{0} követése"
 
@@ -6822,7 +6887,7 @@ msgstr "Összes fiók követése"
 #: src/components/ProfileCard.tsx:547
 #: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:229
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:168
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:428
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:451
 msgid "Follow back"
 msgstr "Követés kölcsönzése"
 
@@ -6873,7 +6938,7 @@ msgid "Followers can join"
 msgstr "Csak követők csatlakozhatnak"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:304
+#: src/Navigation.tsx:311
 msgid "Followers of @{0} that you know"
 msgstr "@{0} Általad ismert követői"
 
@@ -6887,9 +6952,10 @@ msgstr "Ismert követők"
 #: src/components/ProfileCard.tsx:542
 #: src/components/ProfileHoverCard/index.web.tsx:528
 #: src/components/ProfileHoverCard/index.web.tsx:539
+#: src/lib/hooks/useUpdateWidgets.ts:59
 #: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:224
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:173
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:426
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:448
 #: src/screens/VideoFeed/index.tsx:1060
 msgid "Following"
 msgstr "Követett"
@@ -6904,7 +6970,7 @@ msgstr "Követett"
 #. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
 #. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
 #: src/components/ProfileCard.tsx:496
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:265
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:284
 msgid "Following {0}"
 msgstr "Mostantól követed: {0}"
 
@@ -6926,8 +6992,8 @@ msgstr "Mostantól követed: {name}"
 msgid "Following feed preferences"
 msgstr "Követett hírfolyam"
 
-#: src/Navigation.tsx:441
-#: src/screens/Settings/FollowingFeedPreferences.tsx:57
+#: src/Navigation.tsx:453
+#: src/screens/Settings/FollowingFeedPreferences.tsx:72
 msgid "Following Feed Preferences"
 msgstr "Követett hírfolyam"
 
@@ -6938,7 +7004,7 @@ msgid "Follows"
 msgstr "Követők"
 
 #: src/components/Pills.tsx:215
-#: src/screens/Profile/Header/Handle.tsx:39
+#: src/screens/Profile/Header/Handle.tsx:41
 msgid "Follows you"
 msgstr "Követ Téged"
 
@@ -6963,8 +7029,8 @@ msgid "For organizational accounts, use the birthdate of the person who is respo
 msgstr "Vállalati fiók esetén a felelős személy születési dátumát add meg."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:194
-msgid "For security reasons, we’ll need to send a confirmation code to your email address <0>{currentEmail}</0>."
-msgstr "Biztonsági okokból egy ellenőrzőkódot fogunk küldeni a(z) <0>{currentEmail}</0> e-mail-címre."
+msgid "For security reasons, we'll need to send a confirmation code to your email address <0>{currentEmail}</0>."
+msgstr ""
 
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:209
 msgid "For security reasons, you won't be able to view this again. If you lose this app password, you'll need to generate a new one."
@@ -7055,6 +7121,11 @@ msgstr "Galéria"
 msgid "Gallery by {authorName}"
 msgstr "{authorName} galériája"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:289
+#: src/screens/Settings/BetaFeaturesSettings.tsx:290
+msgid "Gallery fallback"
+msgstr ""
+
 #: src/components/Gallery/Storybook.tsx:487
 msgid "Gallery text field"
 msgstr "Galériás szövegmező"
@@ -7109,9 +7180,9 @@ msgstr "Germ DM-hivatkozás"
 msgid "Germ DM reconnected"
 msgstr "A Germ DM újra összekapcsolva"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:142
-msgid "Get early access to experimental features we’re testing."
-msgstr "Korai hozzáférést szerezhetsz bizonyos próba alatt álló újabb funkciókhoz."
+#: src/screens/Settings/BetaFeaturesSettings.tsx:258
+msgid "Get early access to experimental features we're testing. Controls the fork toggles below."
+msgstr ""
 
 #: src/view/shell/Drawer.tsx:498
 msgid "Get help"
@@ -7211,10 +7282,11 @@ msgstr "Rendben"
 #: src/components/MediaPreview.tsx:188
 #: src/components/Post/Embed/VideoEmbed/GifPresentationControls.tsx:93
 #: src/features/postImage/components/StoryImage.tsx:881
+#: src/lib/hooks/useUpdateWidgets.ts:73
 msgid "GIF"
 msgstr "GIF"
 
-#: src/view/com/composer/Composer.tsx:2768
+#: src/view/com/composer/Composer.tsx:2772
 msgid "GIF uploaded"
 msgstr "GIF sikeresen feltöltve"
 
@@ -7335,8 +7407,8 @@ msgstr "Tovább"
 #: src/components/dms/ConvoMenu.tsx:262
 #: src/screens/Messages/components/MessagesListInfoPanel.tsx:102
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:194
-#: src/view/shell/desktop/LeftNav.tsx:379
-#: src/view/shell/desktop/LeftNav.tsx:385
+#: src/view/shell/desktop/LeftNav.tsx:344
+#: src/view/shell/desktop/LeftNav.tsx:350
 msgid "Go to profile"
 msgstr "Profil megnyitása"
 
@@ -7360,6 +7432,7 @@ msgstr "A fiókodról jelenleg nem képes élő adást indítani"
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:86
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:115
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:120
+#: src/components/dialogs/nuxs/IosVersionSunsetAnnouncement.tsx:88
 #: src/screens/Profile/components/GermButton.tsx:293
 #: src/screens/Profile/components/GermButton.tsx:298
 msgid "Got it"
@@ -7410,7 +7483,7 @@ msgctxt "toast"
 msgid "Group chat name updated"
 msgstr "Csoportbeszélgetés átnevezve"
 
-#: src/Navigation.tsx:586
+#: src/Navigation.tsx:614
 #: src/screens/Messages/ConversationSettings/index.tsx:111
 msgid "Group chat settings"
 msgstr "Csoportbeszélgetés beállításai"
@@ -7455,7 +7528,7 @@ msgstr "Csoportnév"
 msgid "Group name is too long. {MAX_GROUP_NAME_GRAPHEME_LENGTH, plural, other {The maximum number of characters is #.}}"
 msgstr "A csoportbeszélgetés címe túl hosszú. {MAX_GROUP_NAME_GRAPHEME_LENGTH, plural, other {Korlát: # karakter.}}"
 
-#: src/screens/Settings/Settings.tsx:480
+#: src/screens/Settings/Settings.tsx:499
 msgid "GrowthBook"
 msgstr "GrowthBook"
 
@@ -7512,7 +7585,7 @@ msgstr "Veszélyes vagy káros tevékenységek"
 msgid "Harming or endangering minors"
 msgstr "Kiskorúak veszélyeztetése vagy károsítása"
 
-#: src/Navigation.tsx:570
+#: src/Navigation.tsx:598
 msgid "Hashtag"
 msgstr "Címke"
 
@@ -7542,12 +7615,12 @@ msgstr "Problémába ütköztél?"
 msgid "he/him"
 msgstr "he/him"
 
-#: src/components/contacts/screens/PhoneInput.tsx:290
+#: src/components/contacts/screens/PhoneInput.tsx:301
 msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
 msgstr "A visszaélések elkerülése érdekében a Bluesky 7 napig megtartja, majd törli ezeket az adatokat"
 
-#: src/screens/Settings/Settings.tsx:277
-#: src/screens/Settings/Settings.tsx:281
+#: src/screens/Settings/Settings.tsx:292
+#: src/screens/Settings/Settings.tsx:296
 #: src/view/shell/desktop/RightNav.tsx:130
 #: src/view/shell/desktop/RightNav.tsx:133
 #: src/view/shell/Drawer.tsx:507
@@ -7608,13 +7681,17 @@ msgstr "Rejtett bejegyzés"
 #: src/components/moderation/ContentHider.tsx:208
 #: src/components/moderation/LabelPreference.tsx:141
 #: src/components/moderation/PostHider.tsx:137
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:834
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
 #: src/lib/moderation/useLabelBehaviorDescription.ts:18
 #: src/lib/moderation/useLabelBehaviorDescription.ts:23
 #: src/lib/moderation/useLabelBehaviorDescription.ts:28
 #: src/lib/moderation/useLabelBehaviorDescription.ts:33
 msgid "Hide"
 msgstr "Elrejtés"
+
+#: src/screens/Settings/CountsMetricsSettings.tsx:62
+msgid "Hide counts"
+msgstr ""
 
 #: src/components/dialogs/Embed.tsx:125
 msgid "Hide customization options"
@@ -7644,18 +7721,26 @@ msgstr "Listák elrejtése"
 msgid "Hide password"
 msgstr "Jelszó elrejtése"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+#: src/screens/Settings/CountsMetricsSettings.tsx:67
+msgid "Hide post engagement counts"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
 msgid "Hide post for me"
 msgstr "Bejegyzés elrejtése helyileg"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:698
+#: src/screens/Settings/CountsMetricsSettings.tsx:79
+msgid "Hide profile counts"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:863
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:873
 msgid "Hide reply for everyone"
 msgstr "Válasz elrejtése mindenkinek"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
 msgid "Hide reply for me"
 msgstr "Válasz elrejtése helyileg"
 
@@ -7686,19 +7771,19 @@ msgstr ""
 msgid "Hide this card"
 msgstr "Kártya elrejtése"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
 msgid "Hide this post?"
 msgstr "Bejegyzés elrejtése"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1057
 msgid "Hide this reply?"
 msgstr "Válasz elrejtése"
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:551
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:553
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:660
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:662
 msgid "Hide translation"
 msgstr "Fordítás elrejtése"
 
@@ -7723,10 +7808,6 @@ msgstr "Tartalom elrejtése"
 #: src/features/inviteFriends/components/FollowersPromoBanner.tsx:87
 msgid "Hides the invite friends promo banner"
 msgstr "Az ismerős-felkutatási reklámcsík bezárása"
-
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:130
-msgid "Hides this banner permanently"
-msgstr "Információs csík végleges eltüntetése"
 
 #: src/components/dialogs/BirthDateSettings.tsx:76
 msgid "Hmm, it looks like you're signed in with an <0>App Password</0>. To set your birthdate, you'll need to sign in with your main account password, or ask whomever controls this account to do so."
@@ -7772,10 +7853,9 @@ msgstr "Hmmmm… Ez a moderálási szolgáltatás nem található."
 msgid "Hold up! We’re gradually giving access to video, and you’re still waiting in line. Check back soon!"
 msgstr "Egy pillanat! A videófeltöltés lehetősége még nem mindenki számára elérhető. Próbáld újra később."
 
-#: src/Navigation.tsx:951
-#: src/Navigation.tsx:972
-#: src/view/shell/bottom-bar/BottomBar.tsx:200
-#: src/view/shell/desktop/LeftNav.tsx:729
+#: src/features/customNav/catalog.tsx:134
+#: src/Navigation.tsx:989
+#: src/Navigation.tsx:1010
 #: src/view/shell/Drawer.tsx:567
 msgid "Home"
 msgstr "Kezdőoldal"
@@ -7876,7 +7956,7 @@ msgstr "Ha rendelkezel saját tartománnyal, akkor az is lehet a felhasználóne
 msgid "If you need to update your email, <0>click here</0>."
 msgstr "Ha frissítened kell az e-mail-címedet, <0>kattints ide</0>."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1006
 msgid "If you remove this post, you won't be able to recover it."
 msgstr "A bejegyzés törlése nem vonható vissza."
 
@@ -7921,13 +8001,13 @@ msgstr "{0}. kép"
 msgid "Image {0} of {1}"
 msgstr "{1}/{0}. kép"
 
-#: src/screens/Settings/AboutSettings.tsx:75
+#: src/screens/Settings/AboutSettings.tsx:78
 msgid "Image cache cleared"
 msgstr "Képgyorsítótár kiürítve"
 
 #. Android-only toast message which includes amount of space freed using localized number formatting
 #. placeholder {0}: i18n.number( Math.abs(sizeDiffBytes / 1024 / 1024), { notation: 'compact', style: 'unit', unit: 'megabyte', }, )
-#: src/screens/Settings/AboutSettings.tsx:61
+#: src/screens/Settings/AboutSettings.tsx:64
 msgid "Image cache cleared, freed {0}"
 msgstr "Képgyorsítótár kiürítve. {0} hely felszabadult."
 
@@ -8130,9 +8210,14 @@ msgstr ""
 msgid "Interaction limited"
 msgstr "A kapcsolatbalépés korlátozott"
 
+#: src/features/customNav/settingsCatalog.tsx:141
 #: src/screens/Moderation/index.tsx:323
 msgid "Interaction settings"
 msgstr "Kapcsolatbalépési beállítások"
+
+#: src/lib/hooks/useUpdateWidgets.ts:75
+msgid "Interactions"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:457
 msgid "Interactive children"
@@ -8183,7 +8268,7 @@ msgstr "Érvénytelen meghívó."
 msgid "Invalid handle. Please try a different one."
 msgstr "Érvénytelen felhasználónév. Adj meg egy másikat."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:395
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:407
 msgctxt "toast"
 msgid "Invalid interaction settings."
 msgstr "Érvénytelen kapcsolatbalépési beállítások."
@@ -8231,7 +8316,7 @@ msgid "Invite code not accepted. Check that you input it correctly and try again
 msgstr "Érvénytelen meghívókód. Ellenőrizd a helyességét, majd próbáld újra."
 
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:346
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:373
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:392
 #: src/view/shell/Drawer.tsx:150
 msgid "Invite friends"
 msgstr "Ismerősök meghívása"
@@ -8298,6 +8383,11 @@ msgstr "Meghívás elküldve"
 msgid "Invites, but personal"
 msgstr "Olyan, mint egy meghívó, csak személyesebb"
 
+#. Shown to users on iOS 16.0-16.3, who can update to a supported version.
+#: src/components/dialogs/nuxs/IosVersionSunsetAnnouncement.tsx:60
+msgid "iOS update needed to keep receiving app updates"
+msgstr ""
+
 #: src/components/contacts/components/InviteInfo.tsx:47
 msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
 msgstr "Úgy tűnik, hogy még nem minden névjegyed regisztrált a Blueskyra vagy ily módon nem próbálták megkeresni az ismerőseiket. Ha szeretnéd, akkor meghívhatod őket egy személyre szabható üzenettel."
@@ -8316,7 +8406,7 @@ msgid "It's just you right now! Add more people to your starter pack by searchin
 msgstr "Még csak Te szerepelsz a kezdőcsomagban. A fenti keresővel másokat is hozzáadhatsz."
 
 #. placeholder {0}: videoState.jobId
-#: src/view/com/composer/Composer.tsx:2704
+#: src/view/com/composer/Composer.tsx:2708
 msgid "Job ID: {0}"
 msgstr "Állásazonosító: {0}"
 
@@ -8352,6 +8442,10 @@ msgstr "Csatlakozási kérelem visszavonva."
 msgid "Join the conversation"
 msgstr "Csatlakozz hozzánk!"
 
+#: src/components/localization/LocalizationHelpDialog.tsx:60
+msgid "Join the Discord"
+msgstr ""
+
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:61
 msgid "Joined {createdAt}"
 msgstr "Regisztráció dátuma: {createdAt}"
@@ -8360,8 +8454,8 @@ msgstr "Regisztráció dátuma: {createdAt}"
 msgid "Journalism"
 msgstr "Sajtó"
 
-#: src/view/com/composer/Composer.tsx:1614
-#: src/view/com/composer/Composer.tsx:1629
+#: src/view/com/composer/Composer.tsx:1615
+#: src/view/com/composer/Composer.tsx:1630
 #: src/view/com/composer/drafts/DraftsButton.tsx:126
 msgid "Keep editing"
 msgstr "Szerkesztés folytatása"
@@ -8391,8 +8485,8 @@ msgstr "Feljegyzés alkalmazva"
 msgid "Label removed"
 msgstr "Feljegyzés eltávolítva"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:631
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:804
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:806
 msgid "Label reply for algo"
 msgstr "Feljegyzés hozzárendelése"
 
@@ -8411,7 +8505,7 @@ msgid "Labeled by the author."
 msgstr "Feljegyezte a szerző."
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:65
-#: src/view/screens/Profile.tsx:267
+#: src/view/screens/Profile.tsx:269
 msgid "Labels"
 msgstr "Feljegyzések"
 
@@ -8439,19 +8533,28 @@ msgstr "Vízszintes keret"
 msgid "Language"
 msgstr "Nyelv"
 
-#: src/Navigation.tsx:277
+#: src/Navigation.tsx:284
 msgid "Language Settings"
 msgstr "Nyelvi beállítások"
 
-#: src/screens/Settings/LanguageSettings.tsx:98
-#: src/screens/Settings/Settings.tsx:261
-#: src/screens/Settings/Settings.tsx:264
+#: src/features/customNav/settingsCatalog.tsx:288
+#: src/screens/Settings/LanguageSettings.tsx:101
+#: src/screens/Settings/Settings.tsx:276
+#: src/screens/Settings/Settings.tsx:279
 msgid "Languages"
 msgstr "Nyelvek"
 
 #: src/screens/Settings/AppearanceSettings.tsx:231
 msgid "Larger"
 msgstr "Nagyobb"
+
+#: src/lib/hooks/useUpdateWidgets.ts:69
+msgid "Last 30 days"
+msgstr ""
+
+#: src/lib/hooks/useUpdateWidgets.ts:78
+msgid "Last 7 days"
+msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:447
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:180
@@ -8473,11 +8576,6 @@ msgstr "Legújabb"
 #: src/screens/Settings/NavigationBarSettings.tsx:86
 msgid "Launcher shortcuts"
 msgstr ""
-
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:112
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:124
-msgid "Learn more"
-msgstr "További információ"
 
 #: src/components/verification/VerificationsDialog.tsx:169
 #: src/components/verification/VerifierDialog.tsx:137
@@ -8657,7 +8755,7 @@ msgstr "Tetszik"
 
 #. Accessibility label for the like button when the post has not been liked, verb form followed by number of likes and noun form
 #. placeholder {0}: post.likeCount || 0
-#: src/components/PostControls/index.tsx:260
+#: src/components/PostControls/index.tsx:268
 msgid "Like ({0, plural, one {# like} other {# likes}})"
 msgstr "Tetszik ({0, plural, one {# kedvelés} other {# kedvelés}})"
 
@@ -8670,6 +8768,12 @@ msgstr "Kedvelj 10 megjegyzést!"
 msgid "Like 10 posts to train the Discover feed"
 msgstr "Kedvelj 10 megjegyzést a Követett hírfolyam idomításához!"
 
+#. placeholder {0}: account.handle
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:720
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+msgid "Like as @{0}"
+msgstr ""
+
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:591
 msgid "Like this feed"
 msgstr "Hírfolyam kedvelése"
@@ -8678,8 +8782,13 @@ msgstr "Hírfolyam kedvelése"
 msgid "Like this labeler"
 msgstr "Feljegyző kedvelése"
 
-#: src/Navigation.tsx:370
-#: src/Navigation.tsx:375
+#. placeholder {0}: account.handle
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:561
+msgid "Liked as @{0}"
+msgstr ""
+
+#: src/Navigation.tsx:377
+#: src/Navigation.tsx:382
 msgid "Liked by"
 msgstr "Kedvelők"
 
@@ -8724,7 +8833,7 @@ msgstr "{likeCount, plural, one {#} other {#}} felhasználó kedveli"
 #: src/lib/hooks/useNotificationHandler.ts:182
 #: src/screens/Settings/NotificationSettings/index.tsx:162
 #: src/screens/Settings/NotificationSettings/index.tsx:317
-#: src/view/screens/Profile.tsx:273
+#: src/view/screens/Profile.tsx:275
 msgid "Likes"
 msgstr "Kedvelések"
 
@@ -8789,7 +8898,7 @@ msgstr "Minden hivatkozás gombként jelenik meg a profilleírásod alatt. A bej
 msgid "Links to these sites show as a green support button."
 msgstr "Az efféle webhelyek zöld támogatási gombként jelennek meg."
 
-#: src/Navigation.tsx:310
+#: src/Navigation.tsx:317
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:50
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:91
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:50
@@ -8893,11 +9002,12 @@ msgctxt "toast"
 msgid "List unmuted"
 msgstr "A listán szereplő személyek némítása feloldva"
 
-#: src/Navigation.tsx:211
+#: src/features/customNav/catalog.tsx:197
+#: src/lib/hooks/useUpdateWidgets.ts:82
+#: src/Navigation.tsx:218
 #: src/view/screens/Lists.tsx:60
-#: src/view/screens/Profile.tsx:268
-#: src/view/screens/Profile.tsx:276
-#: src/view/shell/desktop/LeftNav.tsx:796
+#: src/view/screens/Profile.tsx:270
+#: src/view/screens/Profile.tsx:278
 #: src/view/shell/Drawer.tsx:690
 msgid "Lists"
 msgstr "Listák"
@@ -8909,6 +9019,11 @@ msgstr "Egy lista segítségével megtekintheted csak a kedvenc felhasználóid 
 #: src/components/dms/BlockedByListDialog.tsx:38
 msgid "Lists blocking this user:"
 msgstr "Ez a felhasználó az alábbi tiltólistákon szerepel:"
+
+#: src/screens/Settings/CountsMetricsSettings.tsx:125
+#: src/screens/Settings/CountsMetricsSettings.tsx:127
+msgid "Lite"
+msgstr ""
 
 #. Badge on a livestream thumbnail while it is streaming. Keep it very short.
 #: src/screens/Atmosphere/ActivityTab/LiveNowRow.tsx:303
@@ -9053,6 +9168,12 @@ msgstr "További személyek betöltése"
 msgid "Loads the posts missing between here and the posts below"
 msgstr "A válaszlánc két vége közötti bejegyzések megjelenítése"
 
+#: src/features/customNav/catalog.tsx:248
+#: src/Navigation.tsx:655
+#: src/screens/PlaceholderTimelines.tsx:66
+msgid "Local"
+msgstr ""
+
 #: src/screens/Messages/ConversationSettings/index.tsx:575
 msgid "Lock"
 msgstr "Zárolás"
@@ -9073,7 +9194,7 @@ msgstr "A csoportbeszélgetés zárolása"
 msgid "Locked"
 msgstr "Zárolva"
 
-#: src/Navigation.tsx:400
+#: src/Navigation.tsx:412
 msgid "Log"
 msgstr "Napló"
 
@@ -9225,7 +9346,8 @@ msgid "Me"
 msgstr "Saját bejegyzések"
 
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:375
-#: src/view/screens/Profile.tsx:271
+#: src/screens/Search/SearchResults.tsx:107
+#: src/view/screens/Profile.tsx:273
 msgid "Media"
 msgstr "Mellékletek"
 
@@ -9352,7 +9474,7 @@ msgstr "Üzenetlehetőségek"
 
 #. Share target that opens the iPhone’s Messages app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:184
-#: src/Navigation.tsx:966
+#: src/Navigation.tsx:1004
 msgid "Messages"
 msgstr "Üzenetek"
 
@@ -9385,11 +9507,11 @@ msgstr "Hiányzó melléklet"
 msgid "Mixed content and sizes"
 msgstr "Különböző méretű és típusú tartalmak"
 
-#: src/Navigation.tsx:226
+#: src/Navigation.tsx:233
 msgid "Mod inbox settings"
 msgstr "Moderátorüzeneti beállítások"
 
-#: src/Navigation.tsx:216
+#: src/Navigation.tsx:223
 #: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr "Moderálás"
@@ -9398,7 +9520,8 @@ msgstr "Moderálás"
 msgid "Moderation details"
 msgstr "Moderálási részletek"
 
-#: src/Navigation.tsx:221
+#: src/features/customNav/settingsCatalog.tsx:125
+#: src/Navigation.tsx:228
 #: src/screens/Moderation/index.tsx:291
 #: src/screens/ModerationInbox/index.tsx:98
 #: src/screens/Settings/BetaFeaturesSettings.tsx:358
@@ -9437,11 +9560,12 @@ msgctxt "toast"
 msgid "Moderation list updated"
 msgstr "Moderálólista frissítve"
 
+#: src/features/customNav/settingsCatalog.tsx:149
 #: src/screens/Moderation/index.tsx:353
 msgid "Moderation lists"
 msgstr "Moderálólisták"
 
-#: src/Navigation.tsx:241
+#: src/Navigation.tsx:248
 #: src/view/screens/ModerationModlists.tsx:60
 msgid "Moderation Lists"
 msgstr "Moderálólisták"
@@ -9455,13 +9579,14 @@ msgstr "Moderálási értesítés"
 msgid "moderation settings"
 msgstr "moderálási beállítások"
 
-#: src/Navigation.tsx:385
+#: src/Navigation.tsx:392
 msgid "Moderation states"
 msgstr "Moderálási állapotok"
 
+#: src/features/customNav/settingsCatalog.tsx:118
 #: src/screens/Moderation/index.tsx:308
-#: src/screens/Settings/Settings.tsx:202
-#: src/screens/Settings/Settings.tsx:213
+#: src/screens/Settings/Settings.tsx:207
+#: src/screens/Settings/Settings.tsx:218
 msgid "Moderation tools"
 msgstr "Moderálási eszközök"
 
@@ -9545,8 +9670,8 @@ msgstr "Elnémítás"
 msgid "Mute {0}"
 msgstr "A(z) {0} címke elnémítása"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:753
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:759
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:928
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:934
 #: src/view/com/profile/ProfileMenu.tsx:482
 #: src/view/com/profile/ProfileMenu.tsx:489
 msgid "Mute account"
@@ -9602,13 +9727,13 @@ msgstr "Szó elnémítása csak címkékben"
 msgid "Mute this word until you unmute it"
 msgstr "Szó elnémítása a némítás feloldásáig"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:644
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
 msgid "Mute thread"
 msgstr "Válaszlánc elnémítása"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:657
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:659
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:834
 msgid "Mute words & tags"
 msgstr "Szavak és címkék elnémítása"
 
@@ -9620,11 +9745,12 @@ msgstr "Egy csoportot bármikor elnémíthatsz vagy elhagyhatsz."
 msgid "Muted"
 msgstr "Elnémítva"
 
+#: src/features/customNav/settingsCatalog.tsx:157
 #: src/screens/Moderation/index.tsx:368
 msgid "Muted accounts"
 msgstr "Elnémított fiókok"
 
-#: src/Navigation.tsx:246
+#: src/Navigation.tsx:253
 #: src/view/screens/ModerationMutedAccounts.tsx:107
 msgid "Muted Accounts"
 msgstr "Elnémított fiókok"
@@ -9702,6 +9828,17 @@ msgstr "Ugrás a következő képernyőre"
 #: src/view/shell/Drawer.tsx:121
 msgid "Navigates to your profile"
 msgstr "Ugrás a profilodra"
+
+#: src/screens/Settings/NavigationBarSettings.tsx:53
+msgid "Navigation"
+msgstr ""
+
+#: src/features/customNav/settingsCatalog.tsx:273
+#: src/Navigation.tsx:490
+#: src/screens/Settings/AppearanceSettings.tsx:249
+#: src/screens/Settings/AppearanceSettings.tsx:252
+msgid "Navigation bar"
+msgstr ""
 
 #: src/components/moderation/ReportDialog/index.tsx:426
 #: src/components/moderation/ReportDialog/index.tsx:442
@@ -9835,14 +9972,14 @@ msgstr "Új jelszó"
 #: src/screens/ProfileList/index.tsx:234
 #: src/screens/ProfileList/index.tsx:277
 #: src/view/screens/Feeds.tsx:546
-#: src/view/screens/Profile.tsx:660
+#: src/view/screens/Profile.tsx:662
 msgid "New post"
 msgstr "Új bejegyzés"
 
 #: src/features/followingV2/home/FeedPage.tsx:192
 #: src/screens/Notifications/index.tsx:84
-#: src/view/com/feeds/FeedPage.tsx:191
-#: src/view/shell/desktop/LeftNav.tsx:661
+#: src/view/com/feeds/FeedPage.tsx:194
+#: src/view/shell/desktop/LeftNav.tsx:628
 msgctxt "action"
 msgid "New post"
 msgstr "Új bejegyzés"
@@ -9878,10 +10015,6 @@ msgstr "{name} válaszolt"
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:589
 msgid "New reply from <0/>"
 msgstr "<0/> válaszolt"
-
-#: src/screens/Settings/BetaFeaturesSettings.tsx:220
-msgid "New share sheet"
-msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:196
 msgid "New Starter Pack"
@@ -9957,10 +10090,6 @@ msgstr "Nincsenek Veled szemben tett lépések"
 msgid "No actions match this filter"
 msgstr "Nincsenek találatok erre a szűrőre"
 
-#: src/screens/Atmosphere/ActivityTab/index.tsx:110
-msgid "No activity yet."
-msgstr "Még nincsenek tevékenységek."
-
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
 msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
 msgstr "Ilyen egy közösségi oldal hirdetések, magánéletsértő nyomonkövetés és visszarángatás nélkül. A Bluesky tiszteletben tartja az idődet és a figyelmedet."
@@ -9978,9 +10107,9 @@ msgstr "Ez a kategória egyelőre üres."
 msgid "No author filter"
 msgstr "Nincs szerzőszűrés"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:187
-msgid "No beta features at the moment."
-msgstr "Jelenleg nincsenek elérhető kísérletek."
+#: src/screens/Settings/BetaFeaturesSettings.tsx:400
+msgid "No banner"
+msgstr ""
 
 #: src/components/contacts/screens/ViewMatches.tsx:689
 msgid "No contacts found"
@@ -10041,7 +10170,7 @@ msgstr "Nincs nyelvszűrés"
 
 #: src/components/LikedByList.tsx:90
 #: src/view/com/post-thread/PostLikedBy.tsx:90
-#: src/view/screens/Profile.tsx:592
+#: src/view/screens/Profile.tsx:594
 msgid "No likes yet"
 msgstr "Még nincsenek kedvelések"
 
@@ -10056,7 +10185,7 @@ msgstr ""
 #. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
 #. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
 #: src/components/ProfileCard.tsx:524
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:294
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:313
 msgid "No longer following {0}"
 msgstr "Abbahagytad {0} követését"
 
@@ -10069,7 +10198,7 @@ msgstr "Abbahagytad {name} követését"
 msgid "No media filter"
 msgstr "Nincs mellékletszűrés"
 
-#: src/view/screens/Profile.tsx:538
+#: src/view/screens/Profile.tsx:540
 msgid "No media yet"
 msgstr "Még nincsenek mellékletek"
 
@@ -10151,7 +10280,7 @@ msgid "No posts or replies found in recent activity. Older posts are unavailable
 msgstr "Nincsenek nemrég megosztott bejegyzések vagy válaszok. A régebbi tartalmak jelenleg nem elérhetők."
 
 #: src/screens/Profile/Sections/Feed.tsx:84
-#: src/view/screens/Profile.tsx:496
+#: src/view/screens/Profile.tsx:498
 msgid "No posts yet"
 msgstr "Még nincsenek bejegyzések"
 
@@ -10168,7 +10297,7 @@ msgstr "Még nincsenek előzmények. Ha kiválasztasz egy GIF-et, akkor a jövő
 msgid "No replies to show yet"
 msgstr "Még nincsenek megjeleníthető válaszok"
 
-#: src/view/screens/Profile.tsx:523
+#: src/view/screens/Profile.tsx:525
 msgid "No replies yet"
 msgstr "Még nincsenek válaszok"
 
@@ -10222,7 +10351,7 @@ msgstr "A jelenlegi szűrőkkel nincsenek találatok a keresett kifejezésre."
 msgid "No results."
 msgstr "Nincsenek találatok."
 
-#: src/view/screens/Profile.tsx:624
+#: src/view/screens/Profile.tsx:626
 msgid "No Starter Packs yet"
 msgstr "Még nincsenek kezdőcsomagok"
 
@@ -10239,7 +10368,7 @@ msgstr "Az eszköz nem szolgált fordítással."
 msgid "No trending topics are available right now."
 msgstr "Nincsenek elérhető felkapott témakörök."
 
-#: src/view/screens/Profile.tsx:565
+#: src/view/screens/Profile.tsx:567
 msgid "No video posts yet"
 msgstr "Még nincsenek videós bejegyzések"
 
@@ -10298,8 +10427,8 @@ msgstr "Ezen a platformon nem elérhető."
 msgid "Not followed by anyone you’re following"
 msgstr "Nincsenek ismert követők"
 
-#: src/Navigation.tsx:196
-#: src/view/screens/Profile.tsx:154
+#: src/Navigation.tsx:203
+#: src/view/screens/Profile.tsx:155
 msgid "Not Found"
 msgstr "Ez a tartalom nem található"
 
@@ -10319,6 +10448,10 @@ msgstr "Megjegyzés: A Bluesky az Atmosphere nyílt, nyilvános hálózatának r
 msgid "Note: This post is only visible to logged-in users."
 msgstr "Megjegyzés: Ez a bejegyzés csak a bejelentkezett felhasználók számára látható."
 
+#: src/screens/PlaceholderTimelines.tsx:48
+msgid "Nothing here"
+msgstr ""
+
 #: src/screens/Atmosphere/ActivityTab/index.tsx:344
 msgid "Nothing here yet. Check back soon."
 msgstr ""
@@ -10327,14 +10460,14 @@ msgstr ""
 msgid "Nothing saved yet"
 msgstr "Még semmit sem mentettél"
 
-#: src/Navigation.tsx:236
+#: src/Navigation.tsx:243
 #: src/screens/ModerationInbox/Notice.tsx:130
 msgid "Notice"
 msgstr "Értesítés"
 
 #: src/components/dialogs/NotificationSettingsDialog.tsx:72
-#: src/Navigation.tsx:525
-#: src/Navigation.tsx:612
+#: src/Navigation.tsx:553
+#: src/Navigation.tsx:640
 #: src/screens/Notifications/index.tsx:662
 msgid "Notification settings"
 msgstr "Értesítési beállítások"
@@ -10348,16 +10481,16 @@ msgstr "Értesítési beállítások"
 msgid "Notification sounds"
 msgstr "Értesítési hangok"
 
-#: src/Navigation.tsx:607
-#: src/Navigation.tsx:961
+#: src/features/customNav/catalog.tsx:166
+#: src/features/customNav/settingsCatalog.tsx:181
+#: src/Navigation.tsx:635
+#: src/Navigation.tsx:999
 #: src/screens/Messages/Settings.tsx:255
 #: src/screens/Notifications/ActivityList.tsx:29
 #: src/screens/Notifications/index.tsx:656
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:93
-#: src/screens/Settings/Settings.tsx:219
-#: src/screens/Settings/Settings.tsx:222
-#: src/view/shell/bottom-bar/BottomBar.tsx:283
-#: src/view/shell/desktop/LeftNav.tsx:752
+#: src/screens/Settings/Settings.tsx:224
+#: src/screens/Settings/Settings.tsx:227
 #: src/view/shell/Drawer.tsx:620
 msgid "Notifications"
 msgstr "Értesítések"
@@ -10389,7 +10522,7 @@ msgid "Oh no!"
 msgstr "Jaj, ne!"
 
 #. Confirm button text.
-#: src/components/contacts/screens/GetContacts.tsx:319
+#: src/components/contacts/screens/GetContacts.tsx:337
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:246
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:44
 #: src/screens/Settings/AppIconSettings/index.tsx:46
@@ -10430,15 +10563,11 @@ msgstr ""
 msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 msgstr "A lehetőség engedélyezésével a Bluesky csak a Téged követő személyeknek fogja megjeleníteni a bejegyzéseidet a Felfedezés hírfolyamban. Lehetséges, hogy ezt a beállítást más alkalmazások is figyelembe veszik a saját algoritmusalapú ajánlórendszereikben."
 
-#: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:58
-msgid "On this screen, you can discover apps, explore what people are making, and keep up with people you follow."
-msgstr ""
-
 #: src/components/StarterPack/QrCode.tsx:78
 msgid "on<0><1/><2><3/></2></0>"
 msgstr "a <0><1/></0> Blueskyon"
 
-#: src/screens/Settings/Settings.tsx:420
+#: src/screens/Settings/Settings.tsx:439
 msgid "Onboarding reset"
 msgstr "Regisztrációs varázslót alaphelyzetbe állítva"
 
@@ -10460,11 +10589,11 @@ msgstr "Az egyik címzett nem kíván részt venni csoportbeszélgetésekben."
 msgid "One of the selected recipients has blocked you and cannot be messaged."
 msgstr "Az egyik címzett letiltott Téged, ezért nem veheted fel vele a kapcsolatot."
 
-#: src/view/com/composer/Composer.tsx:1003
+#: src/view/com/composer/Composer.tsx:1004
 msgid "One or more GIFs is missing alt text."
 msgstr "Legalább egy GIF-ről hiányzik a helyettesítő szöveg."
 
-#: src/view/com/composer/Composer.tsx:1000
+#: src/view/com/composer/Composer.tsx:1001
 msgid "One or more images is missing alt text."
 msgstr "Legalább egy képről hiányzik a helyettesítő szöveg."
 
@@ -10476,11 +10605,11 @@ msgstr "A kiválasztott fájlok közül legalább egy nem támogatott formátum�
 msgid "One or more of your selected files are too large. Maximum size is {VIDEO_MAX_SIZE_MB} MB."
 msgstr "A kiválasztott fájlok közül legalább egy túl nagy. A korlát {VIDEO_MAX_SIZE_MB} MB."
 
-#: src/view/com/composer/Composer.tsx:802
+#: src/view/com/composer/Composer.tsx:803
 msgid "One or more posts are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
 msgstr "Legalább egy piszkozat túl hosszú. {MAX_DRAFT_GRAPHEME_LENGTH, plural, other {Korlát: # karakter.}}"
 
-#: src/view/com/composer/Composer.tsx:1010
+#: src/view/com/composer/Composer.tsx:1011
 msgid "One or more videos is missing alt text."
 msgstr "Legalább egy videóról hiányzik a helyettesítő szöveg."
 
@@ -10574,7 +10703,7 @@ msgstr "Hoppá! Ez a profil nem létezik. Próbálj beolvasni egy másikat."
 #: src/components/StarterPack/ProfileStarterPacks.tsx:368
 #: src/screens/Settings/AppPasswords.tsx:60
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:108
-#: src/view/screens/Profile.tsx:154
+#: src/view/screens/Profile.tsx:155
 msgid "Oops!"
 msgstr "Hoppá!"
 
@@ -10632,7 +10761,7 @@ msgid "Open drawer menu"
 msgstr "Oldalsó menü megnyitása"
 
 #: src/screens/Messages/components/MessageComposer.tsx:268
-#: src/view/com/composer/Composer.tsx:2331
+#: src/view/com/composer/Composer.tsx:2335
 msgid "Open emoji picker"
 msgstr "Emojiválasztó megnyitása"
 
@@ -10673,8 +10802,8 @@ msgstr "Csoportbeszélgetés megnyitása"
 msgid "Open group chat settings"
 msgstr "Csoportbeszélgetés beállításainak megnyitása"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:561
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:567
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:676
 msgid "Open in Google Translate"
 msgstr "Megnyitás a Google Fordítóban"
 
@@ -10716,9 +10845,14 @@ msgstr "A(z) {title} c. élő adás megnyitása (jelenleg közvetített)"
 msgid "Open message options"
 msgstr "Üzenetlehetőségek megnyitása"
 
-#: src/screens/Settings/Settings.tsx:493
+#: src/screens/Settings/Settings.tsx:512
 msgid "Open moderation debug page"
 msgstr "Moderálási hibakeresési oldal megnyitása"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:422
+#: src/screens/Settings/BetaFeaturesSettings.tsx:427
+msgid "Open moderation inbox"
+msgstr ""
 
 #: src/screens/Moderation/index.tsx:334
 msgid "Open muted words and tags settings"
@@ -10775,13 +10909,21 @@ msgstr "Kezdőcsomag megnyitása"
 msgid "Open Starter Pack menu"
 msgstr "Kezdőcsomagmenü megnyitása"
 
-#: src/screens/Settings/Settings.tsx:486
+#: src/screens/Settings/Settings.tsx:505
 msgid "Open storybook page"
 msgstr "Mesekönyv-oldal megnyitása"
 
-#: src/screens/Settings/Settings.tsx:471
+#: src/screens/Settings/Settings.tsx:490
 msgid "Open system log"
 msgstr "Rendszernapló megnyitása"
+
+#: src/lib/hooks/useUpdateWidgets.ts:79
+msgid "Open the app to load interactions"
+msgstr ""
+
+#: src/lib/hooks/useUpdateWidgets.ts:94
+msgid "Open the app to load stats"
+msgstr ""
 
 #: src/components/intents/GroupChatJoinDialog.tsx:448
 msgid "Open this group chat"
@@ -10875,7 +11017,7 @@ msgstr "Bejelentkezési varázsló megnyitása"
 msgid "Opens full image"
 msgstr "Teljes kép megtekintése"
 
-#: src/screens/Settings/Settings.tsx:278
+#: src/screens/Settings/Settings.tsx:293
 msgid "Opens helpdesk in browser"
 msgstr "Támogatási hivatkozás megnyitása böngészőben"
 
@@ -10912,12 +11054,6 @@ msgstr "A GIF-választó párbeszédablak megnyitása"
 #: src/view/shell/Drawer.tsx:151
 msgid "Opens the invite friends sheet to share your profile"
 msgstr "A barátmeghívási panel megnyitása profilmegosztás céljából"
-
-#. Accessibility hint for a card that opens a photo gallery in a dialog (a popup window) rather than navigating away.
-#: src/screens/Atmosphere/ActivityTab/components/GalleryCard.tsx:63
-#: src/screens/Atmosphere/components/PhotoCard.tsx:82
-msgid "Opens the photos in a dialog"
-msgstr "Fényképek megjelenítése külön ablakban"
 
 #: src/view/com/feeds/ComposerPrompt.tsx:162
 msgid "Opens the post composer"
@@ -11139,7 +11275,7 @@ msgid "PDSls links in post menu"
 msgstr ""
 
 #: src/screens/ProfileList/index.tsx:164
-#: src/screens/Search/SearchResults.tsx:102
+#: src/screens/Search/SearchResults.tsx:120
 #: src/screens/StarterPack/StarterPackScreen.tsx:193
 msgid "People"
 msgstr "Személyek"
@@ -11153,12 +11289,12 @@ msgid "People {ownerName} follows can request to join"
 msgstr "A(z) {ownerName} által követett személyek kérelmezhetik a csatlakozást"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:297
+#: src/Navigation.tsx:304
 msgid "People followed by @{0}"
 msgstr "A(z) @{0} által követett személyek"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:290
+#: src/Navigation.tsx:297
 msgid "People following @{0}"
 msgstr "Az őt követő személyek: @{0}"
 
@@ -11204,6 +11340,10 @@ msgstr "Az Általad követett személyek"
 msgid "People you mention"
 msgstr "Az Általad megemlített személyek"
 
+#: src/lib/media/save-video.ts:130
+msgid "Permission to access your media library was denied. Please enable it in your system settings."
+msgstr ""
+
 #: src/lib/media/save-image.ios.ts:25
 #: src/lib/media/save-image.ts:69
 msgid "Permission to access your photo library was denied. Please enable it in your system settings."
@@ -11230,6 +11370,7 @@ msgstr "Telefonszám"
 msgid "Phone number verified"
 msgstr "Telefonszám hitelesítve"
 
+#: src/lib/hooks/useUpdateWidgets.ts:72
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:10
 msgid "Photo"
 msgstr "Fényképészet"
@@ -11247,11 +11388,6 @@ msgstr "Fénykép lehetőségei"
 #: src/screens/Atmosphere/ActivityTab/__tests__/RecommendedEyebrow.test.tsx:81
 msgid "Photography"
 msgstr "Fényképészet"
-
-#. Accessibility label for a dialog (a popup window) showing a photo gallery. {title} is the gallery title, written by its author.
-#: src/screens/Atmosphere/components/PhotoDialog/index.tsx:57
-msgid "Photos: {title}"
-msgstr "Fényképgaléria: {title}"
 
 #: src/features/inviteFriends/components/ThemePicker.tsx:39
 msgid "Pick a color theme"
@@ -11277,8 +11413,8 @@ msgstr "Kitűzés a kezdőoldalra"
 msgid "Pin to Home"
 msgstr "Kitűzés a kezdőoldalra"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:520
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:525
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
 msgid "Pin to your profile"
 msgstr "Kitűzés a profilodra"
 
@@ -11291,6 +11427,10 @@ msgstr "Kitűzve"
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:182
 msgid "Pinned {0} to Home"
 msgstr "A(z) {0} hírfolyam kitűzve"
+
+#: src/lib/hooks/useUpdateWidgets.ts:80
+msgid "Pinned feeds"
+msgstr ""
 
 #: src/screens/SavedFeeds.tsx:156
 #: src/screens/SavedFeeds.tsx:354
@@ -11547,7 +11687,7 @@ msgstr "Függőleges, négyzetes és vízszintes keretek, sima gyermekelemekkén
 msgid "Post"
 msgstr "Bejegyzés"
 
-#: src/view/com/composer/Composer.tsx:1973
+#: src/view/com/composer/Composer.tsx:1977
 msgctxt "action"
 msgid "Post"
 msgstr "Közzététel"
@@ -11563,13 +11703,13 @@ msgctxt "post-number-in-thread"
 msgid "Post {index} of {count}"
 msgstr "{count}/{index}. bejegyzés"
 
-#: src/view/screens/Profile.tsx:542
-#: src/view/screens/Profile.tsx:543
+#: src/view/screens/Profile.tsx:544
+#: src/view/screens/Profile.tsx:545
 msgid "Post a photo"
 msgstr "Fénykép közzététele"
 
-#: src/view/screens/Profile.tsx:569
-#: src/view/screens/Profile.tsx:570
+#: src/view/screens/Profile.tsx:571
+#: src/view/screens/Profile.tsx:572
 msgid "Post a video"
 msgstr "Videó közzététele"
 
@@ -11579,12 +11719,12 @@ msgctxt "notifications tab"
 msgid "Post alerts"
 msgstr "Feliratkozások"
 
-#: src/view/com/composer/Composer.tsx:1971
+#: src/view/com/composer/Composer.tsx:1973
 msgctxt "action"
 msgid "Post All"
 msgstr "Összes közzététele"
 
-#: src/view/com/composer/Composer.tsx:1628
+#: src/view/com/composer/Composer.tsx:1629
 msgid "Post anyway"
 msgstr "Közzététel mégis"
 
@@ -11604,10 +11744,10 @@ msgstr "Bejegyzés – Szerző: {authorName}"
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
 #: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:323
-#: src/Navigation.tsx:345
+#: src/Navigation.tsx:330
 #: src/Navigation.tsx:352
 #: src/Navigation.tsx:359
+#: src/Navigation.tsx:366
 msgid "Post by @{0}"
 msgstr "@{0} bejegyzése"
 
@@ -11617,7 +11757,7 @@ msgstr "@{0} bejegyzése"
 msgid "Post by @{0} on Bluesky"
 msgstr "@{0} bejegyzése a Blueskyon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:215
 msgctxt "toast"
 msgid "Post deleted"
 msgstr "Bejegyzés törölve"
@@ -11647,7 +11787,7 @@ msgstr "Elrejtetted a bejegyzést"
 msgid "Post interaction settings"
 msgstr "Kapcsolatbalépési beállítások"
 
-#: src/Navigation.tsx:257
+#: src/Navigation.tsx:264
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Post Interaction Settings"
 msgstr "Kapcsolatbalépési beállítások"
@@ -11721,7 +11861,7 @@ msgstr "Közzétéve: {date}"
 #: src/screens/ProfileList/index.tsx:164
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:216
 #: src/screens/StarterPack/StarterPackScreen.tsx:195
-#: src/view/screens/Profile.tsx:269
+#: src/view/screens/Profile.tsx:271
 msgid "Posts"
 msgstr "Bejegyzések"
 
@@ -11744,16 +11884,6 @@ msgstr "Potenciálisan félrevezető hivatkozás"
 #: src/components/dialogs/LinkWarning.tsx:82
 msgid "Potentially misleading link warning"
 msgstr "„Potenciálisan félrevezető hivatkozás” figyelmeztetés"
-
-#. Shown right before the Grain logo, as in "Powered by Grain". Grain is a photo-sharing app built on the AT Protocol.
-#: src/screens/Atmosphere/components/PhotoDialog/index.tsx:113
-msgid "Powered by"
-msgstr "Üzemeltető:"
-
-#. placeholder {0}: articlePublisher.name
-#: src/components/atmosphere/SiteStandard/Publication.tsx:214
-msgid "Powered by {0}"
-msgstr "Kiadó: {0}"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:301
 msgid "Preferred language"
@@ -11809,13 +11939,14 @@ msgstr "Elsődleges nyelv"
 msgid "Privacy"
 msgstr "Adatvédelem"
 
-#: src/screens/Settings/Settings.tsx:194
-#: src/screens/Settings/Settings.tsx:197
+#: src/features/customNav/settingsCatalog.tsx:95
+#: src/screens/Settings/Settings.tsx:199
+#: src/screens/Settings/Settings.tsx:202
 msgid "Privacy and security"
 msgstr "Adatvédelem és biztonság"
 
-#: src/Navigation.tsx:502
-#: src/Navigation.tsx:510
+#: src/Navigation.tsx:530
+#: src/Navigation.tsx:538
 #: src/screens/Settings/ActivityPrivacySettings.tsx:41
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:47
 msgid "Privacy and Security"
@@ -11828,9 +11959,9 @@ msgstr "Adatvédelmi- és biztonsági beállítások"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
-#: src/Navigation.tsx:410
-#: src/screens/Settings/AboutSettings.tsx:103
-#: src/screens/Settings/AboutSettings.tsx:106
+#: src/Navigation.tsx:422
+#: src/screens/Settings/AboutSettings.tsx:114
+#: src/screens/Settings/AboutSettings.tsx:117
 #: src/view/screens/PrivacyPolicy.tsx:25
 #: src/view/shell/Drawer.tsx:885
 #: src/view/shell/Drawer.tsx:886
@@ -11841,11 +11972,11 @@ msgstr "Adatvédelmi irányelvek"
 msgid "Privacy violation of a minor"
 msgstr "Kiskorúak személyes jogainak megsértése"
 
-#: src/view/com/composer/Composer.tsx:2757
+#: src/view/com/composer/Composer.tsx:2761
 msgid "Processing GIF..."
 msgstr "GIF feldolgozása folyamatban…"
 
-#: src/view/com/composer/Composer.tsx:2759
+#: src/view/com/composer/Composer.tsx:2763
 msgid "Processing video..."
 msgstr "Videó feldolgozása folyamatban…"
 
@@ -11861,8 +11992,7 @@ msgstr "Éles képadapter"
 msgid "profile"
 msgstr "profil"
 
-#: src/view/shell/bottom-bar/BottomBar.tsx:326
-#: src/view/shell/desktop/LeftNav.tsx:812
+#: src/features/customNav/catalog.tsx:177
 #: src/view/shell/Drawer.tsx:120
 #: src/view/shell/Drawer.tsx:741
 msgid "Profile"
@@ -11900,6 +12030,10 @@ msgstr "Tiltott eszközök vagy szolgáltatások árusítása"
 msgid "Pronouns"
 msgstr "Névmások"
 
+#: src/components/TranslatorBadge.tsx:48
+msgid "Proofreader"
+msgstr ""
+
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:163
 msgid "Psst! You can edit who can interact with this post."
@@ -11928,22 +12062,22 @@ msgid "Publication: {0}"
 msgstr ""
 
 #. Accessibility label for button to publish a single post
-#: src/view/com/composer/Composer.tsx:1957
+#: src/view/com/composer/Composer.tsx:1959
 msgid "Publish post"
 msgstr "Bejegyzés közzététele"
 
 #. Accessibility label for button to publish multiple posts in a thread
-#: src/view/com/composer/Composer.tsx:1952
+#: src/view/com/composer/Composer.tsx:1954
 msgid "Publish posts"
 msgstr "Bejegyzések közzététele"
 
 #. Accessibility label for button to publish multiple replies in a thread
-#: src/view/com/composer/Composer.tsx:1941
+#: src/view/com/composer/Composer.tsx:1943
 msgid "Publish replies"
 msgstr "Válaszok közzététele"
 
 #. Accessibility label for button to publish a single reply
-#: src/view/com/composer/Composer.tsx:1946
+#: src/view/com/composer/Composer.tsx:1948
 msgid "Publish reply"
 msgstr "Válasz közzététele"
 
@@ -11985,11 +12119,11 @@ msgstr "A QR-kód fényképalbumba mentése megtörtént"
 msgid "Quote post"
 msgstr "Idézés"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:357
 msgid "Quote post was re-attached"
 msgstr "Visszakapcsoltad az idézetet"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:344
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:356
 msgid "Quote post was successfully detached"
 msgstr "Leválasztottad az idézetet"
 
@@ -12020,8 +12154,8 @@ msgstr "Korlát átlépve – rövid időn belül túl sokszor próbáltad megv�
 msgid "Rate limit exceeded. Please try again later."
 msgstr "Korlát átlépve. Próbáld újra később."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:713
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:723
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:888
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:898
 msgid "Re-attach quote"
 msgstr "Idézet visszakapcsolása"
 
@@ -12231,7 +12365,7 @@ msgstr "Értesítés újratöltése"
 #: src/screens/Messages/ConversationSettings/Member.tsx:162
 #: src/screens/Messages/ConversationSettings/prompts.tsx:170
 #: src/screens/Moderation/index.tsx:528
-#: src/screens/Settings/Settings.tsx:706
+#: src/screens/Settings/Settings.tsx:778
 #: src/view/com/posts/PostFeedErrorMessage.tsx:219
 msgid "Remove"
 msgstr "Eltávolítás"
@@ -12261,8 +12395,8 @@ msgstr ""
 msgid "Remove {q}"
 msgstr "A(z) „{q}” kifejezés eltávolítása"
 
-#: src/screens/Settings/Settings.tsx:687
-#: src/screens/Settings/Settings.tsx:690
+#: src/screens/Settings/Settings.tsx:759
+#: src/screens/Settings/Settings.tsx:762
 msgid "Remove account"
 msgstr "Fiók eltávolítása"
 
@@ -12331,7 +12465,7 @@ msgstr "Eltávolítás a csevegésből"
 msgid "Remove from my feeds"
 msgstr "Eltávolítás a hírfolyamgyűjteményből"
 
-#: src/screens/Settings/Settings.tsx:700
+#: src/screens/Settings/Settings.tsx:772
 msgid "Remove from quick access?"
 msgstr "Eltávolítás a fióklistáról"
 
@@ -12509,6 +12643,10 @@ msgstr "A(z) {0} sorrendjének megváltoztatása"
 msgid "Replace with Discover"
 msgstr "Kicserélés a Felfedezés hírfolyamra"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:211
+msgid "Replaces Home with Bluesky’s in-development version. Your place in the Following feed is saved between sessions, and new posts wait above you until you’re ready. Android and iOS only."
+msgstr ""
+
 #. In a notification, someone replied to another person’s post. {subject} is that person’s name, followed by a preview of their post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:253
 msgid "replied to <0>{subject}</0>: {previewNode}"
@@ -12562,10 +12700,11 @@ msgstr "Üzenet, amelyre válaszoltak. Ugrás koppintásra"
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:271
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:283
 #: src/lib/hooks/useNotificationHandler.ts:196
+#: src/lib/hooks/useUpdateWidgets.ts:76
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:218
 #: src/screens/Settings/NotificationSettings/index.tsx:184
 #: src/screens/Settings/NotificationSettings/index.tsx:333
-#: src/view/screens/Profile.tsx:270
+#: src/view/screens/Profile.tsx:272
 msgid "Replies"
 msgstr "Válaszok"
 
@@ -12589,14 +12728,14 @@ msgstr "A bejegyzés alatti válaszadás le van tiltva."
 msgid "Reply"
 msgstr "Válasz"
 
-#: src/view/com/composer/Composer.tsx:1969
+#: src/view/com/composer/Composer.tsx:1971
 msgctxt "action"
 msgid "Reply"
 msgstr "Válasz közzététele"
 
 #. Accessibility label for the reply button, verb form followed by number of replies and noun form
 #. placeholder {0}: post.replyCount || 0
-#: src/components/PostControls/index.tsx:216
+#: src/components/PostControls/index.tsx:218
 msgid "Reply ({0, plural, one {# reply} other {# replies}})"
 msgstr "Válasz írása ({0, plural, one {# válasz} other {# válasz}})"
 
@@ -12626,12 +12765,12 @@ msgstr "Válasz neki: {handle}"
 msgid "Reply to {parentName}"
 msgstr "Válasz neki: {parentName}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:383
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:395
 msgctxt "toast"
 msgid "Reply visibility updated"
 msgstr "Válasz láthatósága frissítve"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:382
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:394
 msgid "Reply was successfully hidden"
 msgstr "Elrejtetted a választ"
 
@@ -12700,8 +12839,8 @@ msgstr "Üzenet jelentése"
 msgid "Report photo"
 msgstr "Fénykép jelentése"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:954
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:956
 msgid "Report post"
 msgstr "Bejegyzés jelentése"
 
@@ -12833,6 +12972,11 @@ msgctxt "Toast after reposting"
 msgid "Reposted"
 msgstr "Megosztva"
 
+#. placeholder {0}: account.handle
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:583
+msgid "Reposted as @{0}"
+msgstr ""
+
 #: src/screens/Post/PostRepostedBy.tsx:33
 msgid "Reposted By"
 msgstr "Megosztók"
@@ -12848,6 +12992,7 @@ msgid "Reposted by you"
 msgstr "Megosztottad"
 
 #: src/lib/hooks/useNotificationHandler.ts:189
+#: src/lib/hooks/useUpdateWidgets.ts:77
 #: src/screens/Settings/NotificationSettings/index.tsx:217
 #: src/screens/Settings/NotificationSettings/index.tsx:358
 msgid "Reposts"
@@ -12908,7 +13053,7 @@ msgstr "Kérelem elküldve"
 msgid "Requests"
 msgstr "Kérelmek"
 
-#: src/Navigation.tsx:591
+#: src/Navigation.tsx:619
 #: src/screens/Messages/JoinRequests.tsx:57
 #: src/screens/Messages/JoinRequests.tsx:429
 msgid "Requests to join"
@@ -12968,8 +13113,8 @@ msgstr "E-mail újraküldése"
 msgid "Resend Verification Email"
 msgstr "Visszaigazoló e-mail újraküldése"
 
-#: src/screens/Settings/Settings.tsx:522
-#: src/screens/Settings/Settings.tsx:524
+#: src/screens/Settings/Settings.tsx:541
+#: src/screens/Settings/Settings.tsx:543
 msgid "Reset activity subscription nudge"
 msgstr "Tevékenységértesítés-feliratkozási jelző alaphelyzetbe állítása"
 
@@ -12977,14 +13122,24 @@ msgstr "Tevékenységértesítés-feliratkozási jelző alaphelyzetbe állítás
 msgid "Reset code"
 msgstr "Helyreállítási kód"
 
-#: src/screens/Settings/Settings.tsx:507
-#: src/screens/Settings/Settings.tsx:509
+#: src/screens/Settings/Settings.tsx:526
+#: src/screens/Settings/Settings.tsx:528
 msgid "Reset onboarding state"
 msgstr "Regisztrációs varázsló állapotának alaphelyzetbe állítása"
 
 #: src/screens/Login/ForgotPasswordForm.tsx:81
 msgid "Reset password"
 msgstr "Jelszó helyreállítása"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:432
+#: src/screens/Settings/BetaFeaturesSettings.tsx:440
+msgid "Reset sample data"
+msgstr ""
+
+#: src/screens/Settings/NavigationBarSettings.tsx:183
+#: src/screens/Settings/NavigationBarSettings.tsx:187
+msgid "Reset to default"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:407
 msgid "Reset your password by sending a code to your email"
@@ -13115,6 +13270,10 @@ msgstr "Feldolgozva; nem történt korlátozás"
 msgid "Sad GIFs"
 msgstr "Szomorú GIF-ek"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:437
+msgid "Sample data reset"
+msgstr ""
+
 #. Share menu toggle that adds the post to saved posts
 #: src/components/dialogs/BirthDateSettings.tsx:200
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:319
@@ -13157,22 +13316,22 @@ msgstr "Születési dátum mentése"
 #: src/screens/SavedFeeds.tsx:130
 #: src/screens/SavedFeeds.tsx:322
 #: src/screens/SavedFeeds.tsx:328
-#: src/view/com/composer/Composer.tsx:1609
+#: src/view/com/composer/Composer.tsx:1610
 #: src/view/com/composer/drafts/DraftsButton.tsx:121
 msgid "Save changes"
 msgstr "Változtatások mentése"
 
-#: src/view/com/composer/Composer.tsx:1581
+#: src/view/com/composer/Composer.tsx:1582
 #: src/view/com/composer/drafts/DraftsButton.tsx:89
 msgid "Save changes?"
 msgstr "Változtatások mentése"
 
-#: src/view/com/composer/Composer.tsx:1609
+#: src/view/com/composer/Composer.tsx:1610
 #: src/view/com/composer/drafts/DraftsButton.tsx:121
 msgid "Save draft"
 msgstr "Mentés"
 
-#: src/view/com/composer/Composer.tsx:1583
+#: src/view/com/composer/Composer.tsx:1584
 #: src/view/com/composer/drafts/DraftsButton.tsx:91
 msgid "Save draft?"
 msgstr "Piszkozat mentése"
@@ -13217,7 +13376,7 @@ msgstr "A Követett hírfolyam megnyitása a legutóbb megtekintett bejegyzésn�
 msgid "Saved"
 msgstr "Mentett"
 
-#: src/view/shell/desktop/LeftNav.tsx:804
+#: src/features/customNav/catalog.tsx:205
 #: src/view/shell/Drawer.tsx:716
 msgctxt "link to bookmarks screen"
 msgid "Saved"
@@ -13229,7 +13388,7 @@ msgid "Saved Feeds"
 msgstr "Mentett hírfolyamok"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:651
+#: src/Navigation.tsx:689
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Posts"
 msgstr "Mentett bejegyzések"
@@ -13265,7 +13424,7 @@ msgstr "Beolvasás"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:86
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
-#: src/Navigation.tsx:390
+#: src/Navigation.tsx:397
 msgid "Scan QR code"
 msgstr "QR-kód beolvasása"
 
@@ -13303,16 +13462,15 @@ msgstr "Vissza a tetejére"
 #: src/features/customNav/catalog.tsx:144
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:218
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:224
-#: src/screens/Search/Shell.tsx:573
-#: src/screens/Search/Shell.tsx:636
-#: src/screens/Search/Shell.tsx:778
-#: src/view/shell/bottom-bar/BottomBar.tsx:220
+#: src/screens/Search/Shell.tsx:577
+#: src/screens/Search/Shell.tsx:640
+#: src/screens/Search/Shell.tsx:782
 msgid "Search"
 msgstr "Keresés"
 
 #. placeholder {0}: profile.handle
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:316
+#: src/Navigation.tsx:323
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s posts"
 msgstr "Keresés @{0} bejegyzései között"
@@ -13460,7 +13618,6 @@ msgstr "Állások a Blueskynál"
 #: src/components/FeedInterstitials.tsx:555
 #: src/components/interstitials/FeedTrendingTopics.tsx:117
 #: src/components/moderation/BlockDialog.tsx:198
-#: src/screens/Atmosphere/components/ExploreSectionHeader.tsx:49
 #: src/view/shell/desktop/SidebarTrendingTopics.tsx:83
 msgid "See more"
 msgstr "Továbbiak"
@@ -13699,8 +13856,8 @@ msgstr "E-mail küldése"
 
 #: src/components/SendErrorReportDialog.tsx:60
 #: src/components/SendErrorReportDialog.tsx:64
-#: src/screens/Settings/AboutSettings.tsx:126
-#: src/screens/Settings/AboutSettings.tsx:129
+#: src/screens/Settings/AboutSettings.tsx:137
+#: src/screens/Settings/AboutSettings.tsx:140
 msgid "Send error report"
 msgstr "Hibajelentés küldése"
 
@@ -13801,9 +13958,10 @@ msgstr "Tárhelyszolgáltató kézi beállítása"
 msgid "Sets email for password reset"
 msgstr "E-mail cím beállítása jelszóvisszaállításhoz"
 
-#: src/Navigation.tsx:272
-#: src/screens/Settings/Settings.tsx:111
-#: src/view/shell/desktop/LeftNav.tsx:820
+#: src/features/customNav/catalog.tsx:214
+#: src/Navigation.tsx:279
+#: src/screens/Settings/NavigationBarSettings.tsx:173
+#: src/screens/Settings/Settings.tsx:116
 #: src/view/shell/Drawer.tsx:767
 msgid "Settings"
 msgstr "Beállítások"
@@ -13900,7 +14058,7 @@ msgstr "Továbbítás mégis"
 
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:130
 #: src/features/postImage/PostImageScreen.tsx:316
-#: src/Navigation.tsx:330
+#: src/Navigation.tsx:337
 msgid "Share as image"
 msgstr ""
 
@@ -13909,8 +14067,8 @@ msgstr ""
 msgid "Share author DID"
 msgstr "Szerző DID-jének továbbítása"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:168
-#: src/screens/Settings/BetaFeaturesSettings.tsx:175
+#: src/screens/Settings/BetaFeaturesSettings.tsx:597
+#: src/screens/Settings/BetaFeaturesSettings.tsx:604
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:109
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:114
 msgid "Share feedback"
@@ -13948,6 +14106,10 @@ msgstr "Saját profil megosztása"
 msgid "Share post at:// URI"
 msgstr "Bejegyzés „at://” URI-jének továbbítása"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:220
+msgid "Share posts as images"
+msgstr ""
+
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:137
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:152
 msgid "Share Profile"
@@ -13966,8 +14128,8 @@ msgstr ""
 msgid "Share this feed"
 msgstr "Hírfolyam továbbítása"
 
-#: src/screens/Search/Shell.tsx:589
-#: src/screens/Search/Shell.tsx:658
+#: src/screens/Search/Shell.tsx:593
+#: src/screens/Search/Shell.tsx:662
 msgid "Share this search"
 msgstr "Keresés továbbítása"
 
@@ -14009,7 +14171,7 @@ msgstr "Továbbítás…"
 msgid "Share via…"
 msgstr "Továbbítás…"
 
-#: src/components/contacts/screens/GetContacts.tsx:234
+#: src/components/contacts/screens/GetContacts.tsx:236
 msgid "Share your contacts to find friends"
 msgstr "Oszd meg velünk a névjegyeidet és kutatsd fel az ismerőseidet"
 
@@ -14017,7 +14179,7 @@ msgstr "Oszd meg velünk a névjegyeidet és kutatsd fel az ismerőseidet"
 msgid "Share your thoughts…"
 msgstr "Visszajelzés megadása…"
 
-#: src/Navigation.tsx:395
+#: src/Navigation.tsx:407
 msgid "Shared Preferences Tester"
 msgstr "„Megosztott beállítások” tesztelő"
 
@@ -14046,6 +14208,30 @@ msgstr "Rövidített hivatkozások nem használhatók. Add meg a teljes hivatkoz
 #: src/screens/Atmosphere/activity/components/ActivityContentHider.tsx:74
 msgid "Show"
 msgstr "Megjelenítés"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:539
+msgid "Show \"Like as…\" and \"Repost as…\" in the post menu for other signed-in accounts."
+msgstr ""
+
+#: src/screens/Settings/AppearanceSettings.tsx:267
+msgid "Show \"Mutuals\" instead of \"Following\""
+msgstr ""
+
+#: src/screens/Settings/AppearanceSettings.tsx:272
+msgid "Show \"Mutuals\" instead of \"Following\" on profiles you mutually follow"
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:500
+msgid "Show \"Open in PDSls\" in the post menu (developer tool for inspecting raw AT Protocol records)."
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:513
+msgid "Show \"Open on [instance]\" in the post menu when the author is a bridged fediverse account."
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:319
+msgid "Show a \"Likes\" tab on other users' profiles, read from their public like records. Bluesky hides these by default, so use respectfully."
+msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:116
 msgid "Show account status"
@@ -14099,8 +14285,8 @@ msgstr "{count}/{0}. elem megjelenítése"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:322
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:332
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:607
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:609
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:782
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:784
 msgid "Show less like this"
 msgstr "Kevesebb ilyet mutasson"
 
@@ -14124,8 +14310,8 @@ msgstr "Továbbiak"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:307
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:317
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:599
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:601
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:774
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
 msgid "Show more like this"
 msgstr "Több ilyet mutasson"
 
@@ -14160,8 +14346,8 @@ msgstr "Válaszok megjelenítése"
 msgid "Show replies as"
 msgstr "Válaszok megjelenése"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:687
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:697
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:862
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:872
 msgid "Show reply for everyone"
 msgstr "Válasz megjelenítése mindenkinek"
 
@@ -14223,7 +14409,7 @@ msgstr "Megtekintésszámlálók működésének megjelenítése"
 msgid "Shows information about when this post was created"
 msgstr "További információ a bejegyzés dátumáról"
 
-#: src/screens/Settings/Settings.tsx:136
+#: src/screens/Settings/Settings.tsx:141
 msgid "Shows other accounts you can switch to"
 msgstr "További fiókok megjelenítése váltás céljából"
 
@@ -14249,7 +14435,7 @@ msgstr ""
 #: src/screens/Login/LoginForm.tsx:537
 #: src/screens/Messages/JoinRequest.tsx:294
 #: src/screens/Messages/JoinRequest.tsx:300
-#: src/screens/Search/SearchResults.tsx:399
+#: src/screens/Search/SearchResults.tsx:470
 #: src/view/com/auth/NativeSplashScreen.tsx:168
 #: src/view/com/auth/NativeSplashScreen.tsx:194
 #: src/view/com/auth/SplashScreen.web.tsx:122
@@ -14297,21 +14483,21 @@ msgstr "Jelentkezz be vagy hozz létre egy Bluesky-fiókot."
 msgid "Sign in to request access to this group chat."
 msgstr "A csoportbeszélgetés megtekintéséhez bejelentkezés szükséges."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:585
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:704
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:706
 msgid "Sign in to view post"
 msgstr "A megtekintéshez bejelentkezés szükséges"
 
 #: src/ageAssurance/components/DataUnavailableScreen.tsx:22
-#: src/screens/Settings/Settings.tsx:295
-#: src/screens/Settings/Settings.tsx:297
-#: src/screens/Settings/Settings.tsx:329
+#: src/screens/Settings/Settings.tsx:310
+#: src/screens/Settings/Settings.tsx:312
+#: src/screens/Settings/Settings.tsx:344
 #: src/screens/SignupQueued.tsx:99
 #: src/screens/SignupQueued.tsx:102
 #: src/screens/Takendown.tsx:89
-#: src/view/shell/desktop/LeftNav.tsx:266
-#: src/view/shell/desktop/LeftNav.tsx:394
-#: src/view/shell/desktop/LeftNav.tsx:397
+#: src/view/shell/desktop/LeftNav.tsx:231
+#: src/view/shell/desktop/LeftNav.tsx:359
+#: src/view/shell/desktop/LeftNav.tsx:362
 msgid "Sign out"
 msgstr "Kijelentkezés"
 
@@ -14319,8 +14505,8 @@ msgstr "Kijelentkezés"
 msgid "Sign Out"
 msgstr "Kijelentkezés"
 
-#: src/screens/Settings/Settings.tsx:326
-#: src/view/shell/desktop/LeftNav.tsx:263
+#: src/screens/Settings/Settings.tsx:341
+#: src/view/shell/desktop/LeftNav.tsx:228
 msgid "Sign out?"
 msgstr "Kijelentkezés"
 
@@ -14365,7 +14551,7 @@ msgstr "Kihagyás"
 msgid "Skip contact sharing and continue to the app"
 msgstr "Kihagyás és az alkalmazás használatának folytatása"
 
-#: src/view/com/composer/Composer.tsx:1626
+#: src/view/com/composer/Composer.tsx:1627
 msgid "Skip empty posts?"
 msgstr "Üres bejegyzések kihagyása"
 
@@ -14503,6 +14689,10 @@ msgstr "Valakit eltávolítottak a csoportból"
 msgid "Someone was removed from the group"
 msgstr "Valaki el lett távolítva a csoportból."
 
+#: src/components/Post/Embed/GalleryFallbackEmbed.tsx:48
+msgid "Something new is here"
+msgstr ""
+
 #: src/components/moderation/ReportDialog/index.tsx:154
 msgid "Something wasn't quite right with the data you're trying to report. Please contact support."
 msgstr "Valami nem stimmel a beküldendő adatokkal. Vedd fel a kapcsolatot az ügyfélszolgálattal."
@@ -14523,7 +14713,7 @@ msgstr "Valami balul sült el. Próbáld újra"
 
 #: src/screens/Moderation/index.tsx:114
 #: src/screens/Profile/Sections/Labels.tsx:185
-#: src/screens/Settings/BetaFeaturesSettings.tsx:87
+#: src/screens/Settings/BetaFeaturesSettings.tsx:158
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:99
 msgid "Something went wrong, please try again."
 msgstr "Valami balul sült el. Próbáld újra."
@@ -14548,8 +14738,8 @@ msgstr "Valami nem stimmel? Vedd fel velünk a kapcsolatot!"
 msgid "Sorry, we're unable to load account suggestions at this time."
 msgstr "Sajnáljuk, de a javasolt fiókok betöltése meghiúsult."
 
-#: src/App.tsx:139
-#: src/App.web.tsx:122
+#: src/App.tsx:154
+#: src/App.web.tsx:123
 msgid "Sorry! Your session expired. Please sign in again."
 msgstr "Sajnáljuk, de lejárt a munkameneted. Jelentkezz be újra."
 
@@ -14628,8 +14818,8 @@ msgstr "Csevegés indítása vele: {displayName}"
 msgid "Start exploring here"
 msgstr ""
 
-#: src/Navigation.tsx:622
-#: src/Navigation.tsx:627
+#: src/Navigation.tsx:660
+#: src/Navigation.tsx:665
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:122
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:56
@@ -14682,8 +14872,8 @@ msgid "Starter pack unavailable"
 msgstr "A kezdőcsomag nem elérhető"
 
 #: src/screens/Search/Explore.tsx:663
-#: src/screens/Search/SearchResults.tsx:114
-#: src/view/screens/Profile.tsx:275
+#: src/screens/Search/SearchResults.tsx:132
+#: src/view/screens/Profile.tsx:277
 msgid "Starter Packs"
 msgstr "Kezdőcsomagok"
 
@@ -14692,7 +14882,7 @@ msgid "Starter Packs let you easily share your favorite feeds and people with yo
 msgstr "A kezdőcsomagokkal könnyen megoszthatod a kedvenc hírfolyamaidat és személyeidet."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:102
-#: src/view/screens/Profile.tsx:622
+#: src/view/screens/Profile.tsx:624
 msgid "Starter Packs let you share your favorite feeds and people with your friends."
 msgstr "Egy kezdőcsomag segítségével megoszthatod a kedvenc hírfolyamaidat és személyeidet."
 
@@ -14700,8 +14890,8 @@ msgstr "Egy kezdőcsomag segítségével megoszthatod a kedvenc hírfolyamaidat 
 msgid "Status by {name}"
 msgstr "{name} állapota"
 
-#: src/screens/Settings/AboutSettings.tsx:111
-#: src/screens/Settings/AboutSettings.tsx:114
+#: src/screens/Settings/AboutSettings.tsx:122
+#: src/screens/Settings/AboutSettings.tsx:125
 msgid "Status Page"
 msgstr "Állapot"
 
@@ -14718,7 +14908,7 @@ msgstr "Az állapot nem elérhető"
 msgid "Step {0} of {1}"
 msgstr "{1}/{0}. lépés"
 
-#: src/screens/Settings/Settings.tsx:425
+#: src/screens/Settings/Settings.tsx:444
 msgid "Storage cleared, you need to restart the app now."
 msgstr "Adatok törölve. Indítsd újra az alkalmazást."
 
@@ -14731,8 +14921,9 @@ msgstr "Ezeket az adatokat egy titkosított kód részeként tároljuk ismerősf
 msgid "Story"
 msgstr ""
 
-#: src/Navigation.tsx:380
-#: src/screens/Settings/Settings.tsx:488
+#: src/features/customNav/settingsCatalog.tsx:317
+#: src/Navigation.tsx:387
+#: src/screens/Settings/Settings.tsx:507
 msgid "Storybook"
 msgstr "Mesekönyv"
 
@@ -14743,6 +14934,10 @@ msgstr "Szoktál a Twitchen közvetíteni? Ha igen, akkor lehetőséged van az �
 #: src/components/Gallery/Storybook.tsx:370
 msgid "Stretching cards"
 msgstr "Az elérhető helyet kitöltő kártyák"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:401
+msgid "Strikes banner"
+msgstr ""
 
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:123
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:129
@@ -14891,7 +15086,7 @@ msgctxt "Name of app icon variant"
 msgid "Sunset"
 msgstr "Szürkület"
 
-#: src/Navigation.tsx:405
+#: src/Navigation.tsx:417
 #: src/view/screens/Support.tsx:25
 #: src/view/screens/Support.tsx:28
 msgid "Support"
@@ -14929,14 +15124,14 @@ msgstr "Egy felfüggesztett fiók nem vehet részt csevegésekben."
 
 #: src/components/dialogs/SwitchAccount.tsx:47
 #: src/components/dialogs/SwitchAccount.tsx:50
-#: src/screens/Settings/Settings.tsx:135
-#: src/screens/Settings/Settings.tsx:147
-#: src/screens/Settings/Settings.tsx:647
-#: src/view/shell/desktop/LeftNav.tsx:351
+#: src/screens/Settings/Settings.tsx:140
+#: src/screens/Settings/Settings.tsx:152
+#: src/screens/Settings/Settings.tsx:719
+#: src/view/shell/desktop/LeftNav.tsx:316
 msgid "Switch account"
 msgstr "Fiókváltás"
 
-#: src/view/shell/desktop/LeftNav.tsx:163
+#: src/view/shell/desktop/LeftNav.tsx:128
 msgid "Switch accounts"
 msgstr "Fiókváltás"
 
@@ -14951,7 +15146,7 @@ msgid "Switch OTA channel"
 msgstr "Frissítési csatorna váltása"
 
 #. placeholder {0}: sanitizeHandle( profile?.handle ?? account.handle, '@', )
-#: src/view/shell/desktop/LeftNav.tsx:360
+#: src/view/shell/desktop/LeftNav.tsx:325
 msgid "Switch to {0}"
 msgstr "Váltás rá: {0}"
 
@@ -14964,9 +15159,9 @@ msgstr "Rendszer"
 
 #: src/features/customNav/settingsCatalog.tsx:309
 #: src/screens/Log.tsx:49
-#: src/screens/Settings/AboutSettings.tsx:118
-#: src/screens/Settings/AboutSettings.tsx:121
-#: src/screens/Settings/Settings.tsx:473
+#: src/screens/Settings/AboutSettings.tsx:129
+#: src/screens/Settings/AboutSettings.tsx:132
+#: src/screens/Settings/Settings.tsx:492
 msgid "System log"
 msgstr "Rendszernapló"
 
@@ -15122,9 +15317,9 @@ msgstr "Feltételek"
 #: src/components/dialogs/BirthDateSettings.tsx:181
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
-#: src/Navigation.tsx:415
-#: src/screens/Settings/AboutSettings.tsx:95
-#: src/screens/Settings/AboutSettings.tsx:98
+#: src/Navigation.tsx:427
+#: src/screens/Settings/AboutSettings.tsx:106
+#: src/screens/Settings/AboutSettings.tsx:109
 #: src/view/screens/TermsOfService.tsx:25
 #: src/view/shell/Drawer.tsx:878
 #: src/view/shell/Drawer.tsx:880
@@ -15467,7 +15662,7 @@ msgstr "Az értesítések frissítése meghiúsult. Koppints ide az újrapróbá
 
 #: src/features/followingV2/home/PostFeed.tsx:1110
 #: src/screens/Search/Explore.tsx:1052
-#: src/view/com/posts/PostFeed.tsx:841
+#: src/view/com/posts/PostFeed.tsx:866
 msgid "There was an issue fetching posts. Tap here to try again."
 msgstr "A bejegyzések lekérése meghiúsult. Koppints ide az újrapróbálkozáshoz."
 
@@ -15499,18 +15694,18 @@ msgid "There was an issue updating your feeds, please check your internet connec
 msgstr "A hírfolyamok frissítése meghiúsult. Ellenőrizd az internetkapcsolatot, majd próbáld újra."
 
 #. placeholder {0}: e.toString()
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:427
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:450
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:470
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:439
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:462
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:482
 #: src/screens/Messages/ConversationSettings/Member.tsx:71
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:114
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:127
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:122
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:135
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:93
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:275
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:305
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:321
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:100
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:294
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:324
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:340
 #: src/view/com/profile/ProfileMenu.tsx:147
 #: src/view/com/profile/ProfileMenu.tsx:160
 #: src/view/com/profile/ProfileMenu.tsx:179
@@ -15545,10 +15740,6 @@ msgstr "Váratlan alkalmazáshiba történt. Kérjük jelentsd!"
 #: src/screens/SignupQueued.tsx:148
 msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
 msgstr "Jelenleg rengeteg új felhasználó csatlakozik a Blueskyhoz. A fiókodat aktiválni fogjuk, amint tudjuk!"
-
-#: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:50
-msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
-msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -15897,12 +16088,12 @@ msgstr "Ez a bejegyzés csak a bejelentkezett felhasználók számára látható
 msgid "This post was deleted by its author"
 msgstr "Ezt a bejegyzést törölte a szerző"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1022
 msgid "This post will be hidden from feeds and threads. This cannot be undone."
 msgstr "Ez a bejegyzés el lesz rejtve a hírfolyamokból és a válaszláncokból. Ez a művelet nem vonható vissza."
 
-#: src/view/com/composer/Composer.tsx:397
-#: src/view/com/composer/Composer.tsx:1197
+#: src/view/com/composer/Composer.tsx:398
+#: src/view/com/composer/Composer.tsx:1198
 msgid "This post's author has disabled quote posts."
 msgstr "A szerző letiltotta az idézést."
 
@@ -15914,7 +16105,7 @@ msgstr "Ez a profil csak a bejelentkezett felhasználók számára látható."
 msgid "This profile is only visible to logged-in users. It won't be visible to people who aren't signed in."
 msgstr "Ez a profil csak a bejelentkezett felhasználók számára látható; a kijelentkezett felhasználók számára nem."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:868
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1058
 msgid "This reply will be sorted into a hidden section at the bottom of your thread and will mute notifications for subsequent replies - both for yourself and others."
 msgstr "Ez a válasz egy rejtett részlegbe lesz sorolva a válaszláncok legalján és se Te, sem pedig mások nem fognak értesítéseket kapni a jövőbeli válaszokról."
 
@@ -16018,11 +16209,11 @@ msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0>
 msgstr "Ez véglegesen törölni fogja a(z) <0>{currentHandle}</0> Bluesky-fiókot és minden hozzá tartozó adatot. Ez a fiókot használó többi <1>AT Protokoll</1>-szolgáltatást is érinti."
 
 #. placeholder {0}: account.handle
-#: src/screens/Settings/Settings.tsx:701
+#: src/screens/Settings/Settings.tsx:773
 msgid "This will remove @{0} from the quick access list."
 msgstr "Ezzel @{0} el lesz távolítva a fióklistáról."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:861
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1051
 msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
 msgstr "Ezzel el fogod távolítani a bejegyzést az idézésből mindenki számára, ami egy helyőrzővel lesz helyettesítve."
 
@@ -16046,7 +16237,7 @@ msgstr "Válaszláncok"
 msgid "Threaded"
 msgstr "Egymásba ágyazott"
 
-#: src/Navigation.tsx:448
+#: src/Navigation.tsx:460
 msgid "Threads Preferences"
 msgstr "Válaszlánc-beállítások"
 
@@ -16151,7 +16342,7 @@ msgstr "Felkapott"
 msgid "Top replies first"
 msgstr "A legjobbra értékelt válaszok elöl"
 
-#: src/Navigation.tsx:575
+#: src/Navigation.tsx:603
 msgid "Topic"
 msgstr "Témakör"
 
@@ -16159,8 +16350,8 @@ msgstr "Témakör"
 #: src/components/dms/MessageContextMenu.tsx:193
 #: src/components/Post/Translated/index.tsx:147
 #: src/components/Post/Translated/index.tsx:154
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:562
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:568
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:671
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
 msgid "Translate"
 msgstr "Fordítás"
 
@@ -16172,8 +16363,8 @@ msgstr "Lefordítva"
 msgid "Translating"
 msgstr "Fordítás"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:543
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:545
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:654
 msgid "Translating…"
 msgstr "Fordítás…"
 
@@ -16341,11 +16532,11 @@ msgstr "A fiók betöltése meghiúsult"
 msgid "Unable to resolve handle"
 msgstr "A felhasználónév nem található"
 
-#: src/screens/Settings/Settings.tsx:547
+#: src/screens/Settings/Settings.tsx:566
 msgid "Unapply Pull Request"
 msgstr "Lekéréses kérelem alkalmazásának visszavonása"
 
-#: src/screens/Settings/Settings.tsx:549
+#: src/screens/Settings/Settings.tsx:568
 msgid "Unapply Pull Request {currentChannel}"
 msgstr "Lekéréses kérelem alkalmazásának visszavonása ({currentChannel})"
 
@@ -16499,7 +16690,7 @@ msgstr "Mégse tetszik"
 
 #. Accessibility label for the like button when the post has been liked, verb followed by number of likes and noun
 #. placeholder {0}: post.likeCount || 0
-#: src/components/PostControls/index.tsx:252
+#: src/components/PostControls/index.tsx:260
 msgid "Unlike ({0, plural, one {# like} other {# likes}})"
 msgstr "Kedvelés visszavonása ({0, plural, one {# kedvelés} other {# kedvelés}})"
 
@@ -16528,8 +16719,8 @@ msgstr "Némítás feloldása"
 msgid "Unmute {0}"
 msgstr "A(z) {0} némításának feloldása"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:752
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:758
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:927
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:933
 #: src/view/com/profile/ProfileMenu.tsx:481
 #: src/view/com/profile/ProfileMenu.tsx:487
 msgid "Unmute account"
@@ -16548,8 +16739,8 @@ msgstr "Lista némításának feloldása"
 msgid "Unmute this group chat"
 msgstr "Csoportbeszélgetés némításának feloldása"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:644
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
 msgid "Unmute thread"
 msgstr "Válaszlánc némításának feloldása"
 
@@ -16574,8 +16765,8 @@ msgstr "Kitűzés feloldása"
 msgid "Unpin from home"
 msgstr "Kitűzés feloldása a kezdőoldalról"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:520
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:525
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
 msgid "Unpin from profile"
 msgstr "Kitűzés feloldása a profilodról"
 
@@ -16602,8 +16793,8 @@ msgctxt "moderation-report-filter"
 msgid "Unread"
 msgstr "Olvasatlan"
 
-#: src/screens/Settings/Settings.tsx:514
-#: src/screens/Settings/Settings.tsx:516
+#: src/screens/Settings/Settings.tsx:533
+#: src/screens/Settings/Settings.tsx:535
 msgid "Unsnooze email reminder"
 msgstr "E-mail-cím-emlékeztető elhalasztásának visszavonása"
 
@@ -16639,7 +16830,7 @@ msgstr "Leiratkoztál a listáról"
 msgid "Unsupported clipboard content"
 msgstr "A vágólap tartalma nem támogatott."
 
-#: src/view/com/composer/Composer.tsx:1718
+#: src/view/com/composer/Composer.tsx:1719
 msgid "Unsupported video type: {mimeType}"
 msgstr "Nem támogatott videóformátum: {mimeType}"
 
@@ -16711,12 +16902,12 @@ msgstr "Tartózkodási hely frissítése"
 msgid "Updated"
 msgstr "Frissítve"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:350
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:362
 msgctxt "toast"
 msgid "Updating quote attachment failed"
 msgstr "Az idézet leválasztása/visszakapcsolása meghiúsult"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:399
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:411
 msgctxt "toast"
 msgid "Updating reply visibility failed"
 msgstr "A válasz láthatóságának frissítése meghiúsult"
@@ -16748,7 +16939,7 @@ msgstr "Feltöltés a fájlkezelőből"
 msgid "Upload from Library"
 msgstr "Feltöltés a galériából"
 
-#: src/view/com/composer/Composer.tsx:2750
+#: src/view/com/composer/Composer.tsx:2754
 msgid "Uploading GIF..."
 msgstr "GIF feltöltése folyamatban…"
 
@@ -16762,7 +16953,7 @@ msgstr "Képek feltöltése folyamatban…"
 msgid "Uploading link thumbnail..."
 msgstr "Hivatkozás indexképének feltöltése folyamatban…"
 
-#: src/view/com/composer/Composer.tsx:2752
+#: src/view/com/composer/Composer.tsx:2756
 msgid "Uploading video..."
 msgstr "Videó feltöltése folyamatban…"
 
@@ -16834,7 +17025,7 @@ msgstr "Add meg a fiókod e-mail-címét vagy egy másik, tulajdonodat képző e
 msgid "Use your Bluesky account to try apps for blogging, photos, livestreams and more. No starting over."
 msgstr ""
 
-#: src/view/screens/Profile.tsx:447
+#: src/view/screens/Profile.tsx:449
 msgid "user"
 msgstr "felhasználó"
 
@@ -16940,11 +17131,12 @@ msgstr "Érték:"
 msgid "Verification failed, please try again."
 msgstr "A hitelesítés meghiúsult. Próbáld újra."
 
+#: src/features/customNav/settingsCatalog.tsx:173
 #: src/screens/Moderation/index.tsx:398
 msgid "Verification settings"
 msgstr "Hitelesítési beállítások"
 
-#: src/Navigation.tsx:265
+#: src/Navigation.tsx:272
 #: src/screens/Moderation/VerificationSettings.tsx:34
 msgid "Verification Settings"
 msgstr "Hitelesítési beállítások"
@@ -17038,8 +17230,8 @@ msgid "Verifying..."
 msgstr "Hitelesítés folyamatban…"
 
 #. placeholder {0}: env.APP_VERSION
-#: src/screens/Settings/AboutSettings.tsx:145
-#: src/screens/Settings/AboutSettings.tsx:174
+#: src/screens/Settings/AboutSettings.tsx:156
+#: src/screens/Settings/AboutSettings.tsx:185
 msgid "Version {0}"
 msgstr "Verziószám: {0}"
 
@@ -17058,7 +17250,7 @@ msgstr "Videó"
 msgid "Video failed to process"
 msgstr "A videó feldolgozása meghiúsult"
 
-#: src/Navigation.tsx:643
+#: src/Navigation.tsx:681
 msgid "Video Feed"
 msgstr "Videófolyam"
 
@@ -17097,7 +17289,7 @@ msgstr ""
 msgid "Video settings"
 msgstr "Videóbeállítások"
 
-#: src/view/com/composer/Composer.tsx:2770
+#: src/view/com/composer/Composer.tsx:2774
 msgid "Video uploaded"
 msgstr "A videó feltöltése sikeresen befejeződött"
 
@@ -17106,17 +17298,21 @@ msgstr "A videó feltöltése sikeresen befejeződött"
 msgid "Video: {0}"
 msgstr "Videó: {0}"
 
-#: src/view/screens/Profile.tsx:272
+#: src/view/screens/Profile.tsx:274
 msgid "Videos"
 msgstr "Videók"
 
-#: src/view/com/composer/Composer.tsx:504
-#: src/view/com/composer/Composer.tsx:636
+#: src/lib/media/save-video.ts:122
+msgid "Videos cannot be saved unless permission is granted to access your media library."
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:505
+#: src/view/com/composer/Composer.tsx:637
 #: src/view/com/composer/SelectMediaButton.tsx:446
 msgid "Videos must be 10 minutes or less."
 msgstr "A kiválasztott videófájl legfeljebb 10 perc hosszú lehet."
 
-#: src/view/com/composer/Composer.tsx:1304
+#: src/view/com/composer/Composer.tsx:1305
 msgctxt "Action to view the post the user just created"
 msgid "View"
 msgstr "Megtekintés"
@@ -17247,7 +17443,7 @@ msgstr "A(z) {0} részletei"
 msgid "View full thread"
 msgstr "Teljes válaszlánc megtekintése"
 
-#: src/screens/Settings/Settings.tsx:478
+#: src/screens/Settings/Settings.tsx:497
 msgid "View GrowthBook information"
 msgstr "GrowthBook-információ megtekintése"
 
@@ -17292,7 +17488,7 @@ msgstr ""
 msgid "View photo"
 msgstr "Fénykép megtekintése"
 
-#: src/view/com/composer/Composer.tsx:1299
+#: src/view/com/composer/Composer.tsx:1300
 msgid "View post"
 msgstr "Bejegyzés megtekintése"
 
@@ -17675,7 +17871,7 @@ msgstr ""
 msgid "We're sorry, you cannot access this screen at this time."
 msgstr "Sajnáljuk, de jelenleg nem férhetsz hozzá ehhez az oldalhoz."
 
-#: src/view/com/composer/Composer.tsx:1195
+#: src/view/com/composer/Composer.tsx:1196
 msgid "We're sorry! The post you are replying to has been deleted."
 msgstr "Sajnáljuk, de törölték a bejegyzést, amire válaszolnál."
 
@@ -17760,7 +17956,7 @@ msgstr "Mi az az Atmosphere?"
 msgid "What you reported"
 msgstr "Jelentett tartalom"
 
-#: src/Navigation.tsx:381
+#: src/Navigation.tsx:402
 #: src/screens/Settings/AboutSettings.tsx:97
 #: src/screens/Settings/AboutSettings.tsx:101
 msgid "What's new"
@@ -17777,7 +17973,7 @@ msgstr "mi a helyzet"
 
 #: src/lib/hooks/useUpdateWidgets.ts:70
 #: src/view/com/auth/SplashScreen.web.tsx:98
-#: src/view/com/composer/Composer.tsx:1682
+#: src/view/com/composer/Composer.tsx:1683
 #: src/view/com/feeds/ComposerPrompt.tsx:206
 msgid "What's up?"
 msgstr "Mi a helyzet?"
@@ -17907,21 +18103,21 @@ msgstr "Szeretnéd letiltani ezt a felhasználót és/vagy elhagyni a beszélget
 msgid "Would you like to save this as a draft before viewing your drafts?"
 msgstr "Szeretnéd piszkozatként menteni ezt a bejegyzést, mielőtt megnyitod a további piszkozataidat?"
 
-#: src/view/com/composer/Composer.tsx:1597
+#: src/view/com/composer/Composer.tsx:1598
 msgid "Would you like to save this as a draft to edit later?"
 msgstr "Szeretnéd piszkozatként menteni ezt a bejegyzést?"
 
-#: src/view/screens/Profile.tsx:500
-#: src/view/screens/Profile.tsx:501
+#: src/view/screens/Profile.tsx:502
+#: src/view/screens/Profile.tsx:503
 msgid "Write a post"
 msgstr "Bejegyzés írása"
 
-#: src/view/com/composer/Composer.tsx:1780
+#: src/view/com/composer/Composer.tsx:1781
 msgid "Write post"
 msgstr "Bejegyzés írása"
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:98
-#: src/view/com/composer/Composer.tsx:1680
+#: src/view/com/composer/Composer.tsx:1681
 msgid "Write your reply"
 msgstr "Válasz írása"
 
@@ -17968,11 +18164,11 @@ msgstr "Igen – fiók törlése"
 msgid "Yes, delete this Starter Pack"
 msgstr "Igen – kezdőcsomag törlése"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:863
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1053
 msgid "Yes, detach"
 msgstr "Igen – leválasztás"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1060
 msgid "Yes, hide"
 msgstr "Igen – elrejtés"
 
@@ -18107,7 +18303,7 @@ msgstr "Mostantól bejelentkezhetsz az új jelszóval."
 msgid "You can only add up to {MAX_GALLERY_IMAGES, plural, other {# images}} per post"
 msgstr "Egy bejegyzéshez csak {MAX_GALLERY_IMAGES, plural, other {# fénykép}} csatolható"
 
-#: src/view/com/composer/Composer.tsx:1602
+#: src/view/com/composer/Composer.tsx:1603
 msgid "You can only save drafts up to 1000 characters."
 msgstr "Egy piszkozat legfeljebb 1000 karakter hosszú lehet."
 
@@ -18136,6 +18332,10 @@ msgstr "Továbbra is képes leszel az üzenetek elolvasására, de újakat nem t
 msgid "You can select up to {MAX_GALLERY_IMAGES, plural, other {# images}} in total."
 msgstr "Egy bejegyzéshez {MAX_GALLERY_IMAGES, plural, other {# kép}} csatolható."
 
+#: src/screens/Settings/NavigationBarSettings.tsx:164
+msgid "You can show up to {max} items. Remove one to add another."
+msgstr ""
+
 #: src/screens/ModerationInbox/Notice.tsx:284
 msgid "You can submit one account appeal at a time. A different moderator will review the appeal."
 msgstr "Egyszerre egy fiókkal kapcsolatos fellebbezést küldhetsz be. A fellebbezést egy másik moderátor vizsgálja át."
@@ -18144,10 +18344,6 @@ msgstr "Egyszerre egy fiókkal kapcsolatos fellebbezést küldhetsz be. A felleb
 #: src/components/TrendingTopics.tsx:53
 msgid "You can update this later from your settings."
 msgstr "Biztos vagy benne? Ezt a beállítást később is módosíthatod."
-
-#: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:43
-msgid "You can use your Bluesky account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
-msgstr ""
 
 #: src/components/dms/ActionsWrapper.web.tsx:82
 #: src/components/dms/MessageContextMenu.tsx:128
@@ -18260,7 +18456,7 @@ msgstr "Visszaigazoltad az e-mail-címedet – most már bezárhatod ezt az abla
 msgid "You have temporarily reached the limit for video uploads. Please try again later."
 msgstr "Átmenetileg elérted a videófeltöltési korlátot. Próbáld újra később."
 
-#: src/view/com/composer/Composer.tsx:1592
+#: src/view/com/composer/Composer.tsx:1593
 msgid "You have unsaved changes to this draft, would you like to save them?"
 msgstr "A piszkozat tartalma megváltozott. Szeretnéd menteni?"
 
@@ -18371,7 +18567,7 @@ msgstr "Saját csoport"
 msgid "You previously deactivated @{0}."
 msgstr "Korábban deaktiváltad a(z) @{0} fiókot."
 
-#: src/screens/Settings/Settings.tsx:436
+#: src/screens/Settings/Settings.tsx:455
 msgid "You probably want to restart the app now."
 msgstr "Lehetséges, hogy most előnyös lenne bezárni és újra megnyitni az alkalmazást."
 
@@ -18412,8 +18608,8 @@ msgstr "Csatlakozási kérelem elküldve"
 msgid "You will be eligible to appear in this Starter Pack again."
 msgstr "A jövőben ismét megjelenhetsz ebben a kezdőcsomagban."
 
-#: src/screens/Settings/Settings.tsx:327
-#: src/view/shell/desktop/LeftNav.tsx:264
+#: src/screens/Settings/Settings.tsx:342
+#: src/view/shell/desktop/LeftNav.tsx:229
 msgid "You will be signed out of all your accounts."
 msgstr "Ezzel az összes fiókból ki fogsz jelentkezni."
 
@@ -18532,7 +18728,7 @@ msgstr "Elérted az aktív tartalom végét."
 msgid "You've reached the end of your feed! Find some more accounts to follow."
 msgstr "Elérted a hírfolyamod végét. Kövess még több fiókot!"
 
-#: src/view/com/composer/Composer.tsx:789
+#: src/view/com/composer/Composer.tsx:790
 msgid "You've reached the maximum number of drafts"
 msgstr "A piszkozattár megtelt."
 
@@ -18765,7 +18961,8 @@ msgstr "A kiválasztott videófájl meghaladja a tárhelyszolgáltatót korlátj
 msgid "Your hosting provider is detected automatically from the username you enter."
 msgstr "A tárhelyszolgáltató a felhasználónév alapján történik megállapításra."
 
-#: src/Navigation.tsx:547
+#: src/features/customNav/settingsCatalog.tsx:243
+#: src/Navigation.tsx:575
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
 #: src/screens/Settings/ContentAndMediaSettings.tsx:103
 #: src/screens/Settings/ContentAndMediaSettings.tsx:106
@@ -18815,11 +19012,15 @@ msgstr "A bejegyzésedet eltávolították"
 msgid "Your post was restored"
 msgstr "A bejegyzésedet visszaállították"
 
-#: src/view/com/composer/Composer.tsx:1295
+#: src/view/com/composer/Composer.tsx:1296
 msgid "Your post was sent"
 msgstr "Bejegyzés elküldve"
 
-#: src/view/com/composer/Composer.tsx:1292
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1014
+msgid "Your post will be deleted and its text reopened in the composer. Images and videos won't be re-attached."
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1293
 msgid "Your posts were sent"
 msgstr "Bejegyzések elküldve"
 
@@ -18848,11 +19049,11 @@ msgstr "Alább jelezheted, hogy hogyan kívánod másoktól, hogy Rád utaljanak
 msgid "Your recommendation is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
-#: src/view/com/composer/Composer.tsx:1294
+#: src/view/com/composer/Composer.tsx:1295
 msgid "Your reply was sent"
 msgstr "Válasz elküldve"
 
-#: src/Navigation.tsx:231
+#: src/Navigation.tsx:238
 #: src/screens/ModerationInbox/Report.tsx:113
 msgid "Your report"
 msgstr "Jelentés"
@@ -18887,7 +19088,7 @@ msgstr ""
 msgid "Your subscription is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
-#: src/view/com/composer/Composer.tsx:1627
+#: src/view/com/composer/Composer.tsx:1628
 msgid "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
 msgstr "A közzétételre váró bejegyzések között vannak üresek is. Ezek kihagyásra kerülnek és a maradék egy válaszláncba lesz összefűzve."
 

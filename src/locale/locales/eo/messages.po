@@ -107,14 +107,6 @@ msgstr "(sen teksto)"
 msgid "(quoted post)"
 msgstr "(citita afiŝo)"
 
-#. Number of people subscribed to a publication.
-#. placeholder {0}: view.subscriptionCount
-#. placeholder {1}: formatCount(i18n, view.subscriptionCount)
-#. placeholder {2}: formatCount(i18n, view.subscriptionCount)
-#: src/components/atmosphere/SiteStandard/Publication.tsx:200
-msgid "{0, plural, one {{1} subscriber} other {{2} subscribers}}"
-msgstr "{0, plural, one {{1} abonanto} other {{2} abonantoj}}"
-
 #. placeholder {0}: labels.length
 #: src/components/moderation/LabelsOnMe.tsx:57
 msgid "{0, plural, one {# account label} other {# account labels}}"
@@ -225,16 +217,14 @@ msgid "{0, plural, one {# second} other {# seconds}}"
 msgstr "{0, plural, one {# sekundo} other {# sekundoj}}"
 
 #. placeholder {0}: numUnreadNotifications ?? 0
-#: src/view/shell/bottom-bar/BottomBar.tsx:255
-#: src/view/shell/bottom-bar/BottomBar.tsx:287
+#. placeholder {0}: parseInt(notificationCount, 10) || 0
+#: src/view/shell/bottom-bar/BottomBar.tsx:233
 #: src/view/shell/Drawer.tsx:624
 msgid "{0, plural, one {# unread item} other {# unread items}}"
 msgstr "{0, plural, one {# nelegita elemento} other {# nelegitaj elementoj}}"
 
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
-#. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
 #. placeholder {0}: view.readingTime
-#: src/components/atmosphere/SiteStandard/DocumentStats.tsx:45
 #: src/components/Post/Embed/StandardSiteEmbed/index.tsx:250
 msgid "{0, plural, one {#m} other {#m}}"
 msgstr "{0, plural, one {#m} other {#m}}"
@@ -257,13 +247,13 @@ msgstr "{0, plural, other {Aldonu # pli por daŭrigi}}"
 
 #. placeholder {0}: profile.followersCount || 0
 #: src/components/ProfileHoverCard/index.web.tsx:478
-#: src/screens/Profile/Header/Metrics.tsx:22
+#: src/screens/Profile/Header/Metrics.tsx:25
 msgid "{0, plural, one {follower} other {followers}}"
 msgstr "{0, plural, one {sekvanto} other {sekvantoj}}"
 
 #. placeholder {0}: profile.followsCount || 0
 #: src/components/ProfileHoverCard/index.web.tsx:482
-#: src/screens/Profile/Header/Metrics.tsx:26
+#: src/screens/Profile/Header/Metrics.tsx:29
 msgid "{0, plural, one {following} other {following}}"
 msgstr "{0, plural, one {sekvata} other {sekvataj}}"
 
@@ -273,7 +263,7 @@ msgid "{0, plural, one {Load # new post} other {Load # new posts}}"
 msgstr "{0, plural, one {Ŝargi # novan afiŝon} other {Ŝargi # novajn afiŝojn}}"
 
 #. placeholder {0}: profile.postsCount || 0
-#: src/screens/Profile/Header/Metrics.tsx:59
+#: src/screens/Profile/Header/Metrics.tsx:67
 msgid "{0, plural, one {post} other {posts}}"
 msgstr "{0, plural, one {afiŝo} other {afiŝoj}}"
 
@@ -339,7 +329,7 @@ msgid "{0} details"
 msgstr "{0} detaloj"
 
 #. placeholder {0}: profile.followsCount || 0
-#: src/screens/Profile/Header/Metrics.tsx:50
+#: src/screens/Profile/Header/Metrics.tsx:55
 msgid "{0} following"
 msgstr "{0} sekvataj"
 
@@ -420,12 +410,6 @@ msgstr "{0} reagis per {1}"
 #: src/screens/Notifications/components/TabPills.tsx:428
 msgid "{0} tab, selected"
 msgstr "Langeto {0}, elektita"
-
-#. Accessibility hint for the bottom bar chat icon when the number of unread messages exceeds the cap, with the + symbol already included – for example, 99+ unread items
-#. placeholder {0}: numUnreadMessages.numUnread
-#: src/view/shell/bottom-bar/BottomBar.tsx:250
-msgid "{0} unread items"
-msgstr "{0} nelegitaj elementoj"
 
 #. placeholder {0}: action.displayName
 #: src/components/dms/getSystemMessageInfo.ts:58
@@ -509,13 +493,11 @@ msgstr "{0}/{imageCount}"
 
 #. Displayed when the number of notifications exceeds the cap – for example, 99+
 #. Displayed when the number of notifications exceeds the cap – for example, 99+
-#. Displayed when the number of notifications exceeds the cap – for example, 99+
 #. Displayed when the number of requests exceeds the cap – for example, 99+ requests
 #. placeholder {0}: UNREAD_REQUEST_CAP - 1
 #. placeholder {0}: i18n.number(UNREAD_NOTIFICATION_CAP - 1)
 #: src/screens/Messages/components/InboxRequests.tsx:55
 #: src/screens/Settings/components/SettingsList.tsx:328
-#: src/view/shell/desktop/LeftNav.tsx:698
 #: src/view/shell/Drawer.tsx:756
 msgid "{0}+"
 msgstr "{0}+"
@@ -686,7 +668,7 @@ msgstr "{count, plural, one {# nova aliĝpeto} other {# novaj aliĝpetoj}}"
 msgid "{count, plural, one {# request} other {# requests}}"
 msgstr "{count, plural, one {# peto} other {# petoj}}"
 
-#: src/view/shell/desktop/LeftNav.tsx:546
+#: src/view/shell/desktop/LeftNav.tsx:513
 msgid "{count, plural, one {# unread item} other {# unread items}}"
 msgstr "{count, plural, one {# nelegita elemento} other {# nelegitaj elementoj}}"
 
@@ -694,6 +676,10 @@ msgstr "{count, plural, one {# nelegita elemento} other {# nelegitaj elementoj}}
 #: src/screens/PostThread/components/PostViewCount.tsx:45
 msgid "{count, plural, one {# view} other {# views}}"
 msgstr "{count, plural, one {# vido} other {# vidoj}}"
+
+#: src/components/Post/Embed/GalleryFallbackEmbed.tsx:67
+msgid "{count, plural, one {Refresh the page to see it.} other {Refresh the page to see them all.}}"
+msgstr ""
 
 #: src/features/profileLinks/components/ProfileLinks.tsx:363
 msgid "{count, plural, one {Show # more link} other {Show # more links}}"
@@ -833,7 +819,7 @@ msgstr "{joinedAllTimeCount, plural, one {# uzanto} other {# uzantoj}} aliĝis!"
 msgid "{knownCount, plural, one {{0} you follow} other {{1} you follow}}"
 msgstr ""
 
-#: src/view/shell/desktop/LeftNav.tsx:454
+#: src/view/shell/desktop/LeftNav.tsx:419
 #: src/view/shell/Drawer.tsx:794
 msgid "{label}, Beta"
 msgstr "{label}, prov-versio"
@@ -878,7 +864,7 @@ msgstr "{MAX_DESCRIPTION, plural, other {Via sinprezento estas tro longa. Uzu ma
 msgid "{MAX_DISPLAY_NAME, plural, other {Name is too long. The maximum number of characters is #.}}"
 msgstr "{MAX_DISPLAY_NAME, plural, other {La nomo estas tro longa. La maksimuma nombro da signoj estas #.}}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:389
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:401
 msgid "{MAX_HIDDEN_REPLIES, plural, other {You can hide a maximum of # replies.}}"
 msgstr "{MAX_HIDDEN_REPLIES, plural, one {Vi povas kaŝi maksimume # respondon.} other {Vi povas kaŝi maksimume # respondojn.}}"
 
@@ -1097,6 +1083,10 @@ msgstr "{requestCount, plural, one {# peto} other {# petoj}}"
 msgid "{requestCount}+ requests"
 msgstr "{requestCount}+ petoj"
 
+#: src/components/TranslatorBadge.tsx:50
+msgid "{rolePhrase} for {name}"
+msgstr ""
+
 #: src/screens/ModerationInbox/Notice.tsx:232
 msgid "{serviceName} removed your content for violating our <0>Community Guidelines</0>."
 msgstr "{serviceName} forigis vian enhavon pro malobservo de niaj <0>Komunumaj gvidnormoj</0>."
@@ -1110,7 +1100,7 @@ msgstr "{timeElapsed} en <0>{appName}</0>"
 msgid "{title}. {description}"
 msgstr "{title}. {description}"
 
-#: src/screens/Settings/Settings.tsx:205
+#: src/screens/Settings/Settings.tsx:210
 #: src/view/shell/Drawer.tsx:771
 msgid "{unreadCount, plural, one {# unread update} other {# unread updates}}"
 msgstr "{unreadCount, plural, one {# nelegita aktualigo} other {# nelegitaj aktualigoj}}"
@@ -1354,7 +1344,7 @@ msgid "<0>You</0> and<1> </1><2>{0} </2>are included in your Starter Pack"
 msgstr "<0>Vi</0> kaj<1> </1><2>{0} </2>estas inkluzivitaj en via startpako"
 
 #: src/lib/strings/handles.ts:38
-#: src/screens/Profile/Header/Handle.tsx:70
+#: src/screens/Profile/Header/Handle.tsx:72
 msgid "⚠Invalid Handle"
 msgstr "⚠Nevalida identigilo"
 
@@ -1494,10 +1484,11 @@ msgstr "Unu el la elektitaj ricevontoj ne estas sekvata de la sendanto."
 msgid "A small kawaii scene with no ratio on record"
 msgstr "Ĉarma sceneto sen registrita bildproporcio"
 
-#: src/Navigation.tsx:555
-#: src/screens/Settings/AboutSettings.tsx:86
-#: src/screens/Settings/Settings.tsx:285
-#: src/screens/Settings/Settings.tsx:288
+#: src/features/customNav/settingsCatalog.tsx:302
+#: src/Navigation.tsx:583
+#: src/screens/Settings/AboutSettings.tsx:89
+#: src/screens/Settings/Settings.tsx:300
+#: src/screens/Settings/Settings.tsx:303
 msgid "About"
 msgstr "Informo"
 
@@ -1547,22 +1538,23 @@ msgstr "Vi faris aliĝpeton! La posedanto de la grupo kontrolos vian peton."
 
 #: src/features/customNav/settingsCatalog.tsx:281
 #: src/screens/Settings/AccessibilitySettings.tsx:45
-#: src/screens/Settings/Settings.tsx:255
-#: src/screens/Settings/Settings.tsx:258
+#: src/screens/Settings/Settings.tsx:270
+#: src/screens/Settings/Settings.tsx:273
 msgid "Accessibility"
 msgstr "Alirebleco"
 
-#: src/Navigation.tsx:462
+#: src/Navigation.tsx:474
 msgid "Accessibility Settings"
 msgstr "Alireblecaj agordoj"
 
-#: src/Navigation.tsx:478
+#: src/features/customNav/settingsCatalog.tsx:80
+#: src/Navigation.tsx:506
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:22
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:23
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:74
 #: src/screens/Settings/AccountSettings.tsx:54
-#: src/screens/Settings/Settings.tsx:186
-#: src/screens/Settings/Settings.tsx:189
+#: src/screens/Settings/Settings.tsx:191
+#: src/screens/Settings/Settings.tsx:194
 msgid "Account"
 msgstr "Konto"
 
@@ -1570,7 +1562,7 @@ msgstr "Konto"
 msgid "Account {authorName}"
 msgstr "Konto {authorName}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:422
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:434
 #: src/screens/Messages/components/RequestButtons.tsx:104
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:122
 #: src/view/com/profile/ProfileMenu.tsx:219
@@ -1604,7 +1596,7 @@ msgctxt "moderation-inbox-setting"
 msgid "Account labeling notifications"
 msgstr "Sciigoj pri konta etiketado"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:465
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:477
 #: src/view/com/profile/ProfileMenu.tsx:155
 msgctxt "toast"
 msgid "Account muted"
@@ -1619,17 +1611,25 @@ msgstr "Konto silentigita"
 msgid "Account Muted by List"
 msgstr "Konto silentigita de listo"
 
-#: src/screens/Settings/Settings.tsx:669
+#: src/screens/Settings/Settings.tsx:741
 msgid "Account options"
 msgstr "Kontaj opcioj"
 
-#: src/screens/Settings/Settings.tsx:704
+#: src/screens/Settings/Settings.tsx:776
 msgid "Account removed from quick access"
 msgstr "Konto forigita el la rapidatingo"
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:34
 msgid "Account restored"
 msgstr "Konto restarigita"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:395
+msgid "Account standing banner"
+msgstr ""
+
+#: src/lib/hooks/useUpdateWidgets.ts:68
+msgid "Account statistics"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StatusSubjectPreview.tsx:56
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StatusSubjectPreview.tsx:81
@@ -1656,8 +1656,8 @@ msgid "Account unavailable"
 msgstr "Konto nedisponebla"
 
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:109
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:88
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:316
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:95
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:335
 #: src/view/com/profile/ProfileMenu.tsx:206
 msgctxt "toast"
 msgid "Account unblocked"
@@ -1672,7 +1672,7 @@ msgstr "Vi ne plu sekvas la konton"
 msgid "Account unknown"
 msgstr "Konto nekonata"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:445
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:457
 #: src/view/com/profile/ProfileMenu.tsx:142
 msgctxt "toast"
 msgid "Account unmuted"
@@ -1698,7 +1698,7 @@ msgstr "Oni faris la necesajn paŝojn"
 msgid "Active index {0} (from {1}), {2} user navigation events"
 msgstr "Aktiva indekso {0} (el {1}), {2} eventoj de uzant-navigado"
 
-#: src/Navigation.tsx:206
+#: src/Navigation.tsx:213
 #: src/screens/Atmosphere/ActivityList/index.tsx:55
 #: src/screens/Atmosphere/index.tsx:53
 msgid "Activity"
@@ -1710,9 +1710,14 @@ msgstr "Agado"
 msgid "Activity from others"
 msgstr "Agado de aliuloj"
 
-#: src/Navigation.tsx:531
+#: src/features/customNav/settingsCatalog.tsx:188
+#: src/Navigation.tsx:559
 msgid "Activity notifications"
 msgstr "Sciigoj pri agado"
+
+#: src/features/customNav/settingsCatalog.tsx:110
+msgid "Activity privacy"
+msgstr ""
 
 #: src/components/dialogs/lists/ListAddRemoveUsersDialog.tsx:192
 #: src/components/dialogs/lists/UserAddRemoveListsDialog.tsx:319
@@ -1728,6 +1733,10 @@ msgstr "Aldoni"
 #: src/components/StarterPack/Wizard/WizardListCard.tsx:62
 msgid "Add {displayName} to Starter Pack"
 msgstr "Aldoni {displayName} al startpako"
+
+#: src/screens/Settings/NavigationBarSettings.tsx:302
+msgid "Add {label} to the bar"
+msgstr ""
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:98
 #: src/view/com/composer/labels/LabelsBtn.tsx:103
@@ -1768,18 +1777,18 @@ msgstr "Aldoni alternativan tekston"
 msgid "Add alt text (optional)"
 msgstr "Aldoni alternativan tekston (nedevige)"
 
-#: src/screens/Settings/Settings.tsx:607
-#: src/screens/Settings/Settings.tsx:610
-#: src/view/shell/desktop/LeftNav.tsx:388
-#: src/view/shell/desktop/LeftNav.tsx:391
+#: src/screens/Settings/Settings.tsx:679
+#: src/screens/Settings/Settings.tsx:682
+#: src/view/shell/desktop/LeftNav.tsx:353
+#: src/view/shell/desktop/LeftNav.tsx:356
 msgid "Add another account"
 msgstr "Aldoni plian konton"
 
-#: src/view/com/composer/Composer.tsx:1681
+#: src/view/com/composer/Composer.tsx:1682
 msgid "Add another post"
 msgstr "Aldoni plian afiŝon"
 
-#: src/view/com/composer/Composer.tsx:2354
+#: src/view/com/composer/Composer.tsx:2358
 msgid "Add another post to thread"
 msgstr "Aldoni plian afiŝon al fadeno"
 
@@ -1961,6 +1970,10 @@ msgstr "Aldonaj detaloj (limo de 1000 signoj)"
 #: src/components/moderation/ReportDialog/index.tsx:635
 msgid "Additional details (limit 300 characters)"
 msgstr "Aldonaj detaloj (limo de 300 signoj)"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:221
+msgid "Adds “Share as image” to the share menu, which turns a post into a picture you can save or post to an Instagram Story. Android and iOS only."
+msgstr ""
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:216
 msgid "Adds Atmosphere to the side menu, and lets you add it to your bottom bar and sidebar in Settings → Appearance → Navigation."
@@ -2188,6 +2201,14 @@ msgstr "Alternativa teksto priskribas bildojn por blindaj kaj vide handikapitaj 
 msgid "Alt text will be truncated. {MAX_ALT_TEXT, plural, other {Limit: {0} characters.}}"
 msgstr "La alternativa teksto estos stucita. Limo: {MAX_ALT_TEXT, plural, one {{0} signo.}other {{0} signoj.}}"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:334
+msgid "Always use the Japan custom logo, regardless of your location. Takes precedence over the kawaii logo."
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:348
+msgid "Always use the kawaii logo, regardless of kawaii mode."
+msgstr ""
+
 #. placeholder {0}: currentAccount?.email || '(no email)'
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:102
 msgid "An email has been sent to {0}. It includes a confirmation code which you can enter below."
@@ -2399,7 +2420,8 @@ msgstr "Ajna sekvanto mia"
 msgid "Anyone who has it will no longer be able to join or request to join. You can always create a new one."
 msgstr "Ĉiuj, kiuj havas ĝin ne plu povos aliĝi aŭ sendi aliĝpeton. Vi ĉiam povas krei novan."
 
-#: src/Navigation.tsx:563
+#: src/features/customNav/settingsCatalog.tsx:265
+#: src/Navigation.tsx:591
 #: src/screens/Settings/AppIconSettings/index.tsx:65
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:19
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:24
@@ -2438,7 +2460,7 @@ msgstr "La nomoj de apaj pasvortoj devas havi longon de almenaŭ 4 signoj"
 msgid "App passwords"
 msgstr "Apaj pasvortoj"
 
-#: src/Navigation.tsx:430
+#: src/Navigation.tsx:442
 #: src/screens/Settings/AppPasswords.tsx:52
 msgid "App Passwords"
 msgstr "Apaj pasvortoj"
@@ -2519,10 +2541,11 @@ msgstr "Apelacii pri ĉi tiu etikedo"
 msgid "Appeal under review"
 msgstr "Apelacio sub revizio"
 
-#: src/Navigation.tsx:470
-#: src/screens/Settings/AppearanceSettings.tsx:71
-#: src/screens/Settings/Settings.tsx:247
-#: src/screens/Settings/Settings.tsx:250
+#: src/features/customNav/settingsCatalog.tsx:258
+#: src/Navigation.tsx:482
+#: src/screens/Settings/AppearanceSettings.tsx:91
+#: src/screens/Settings/Settings.tsx:262
+#: src/screens/Settings/Settings.tsx:265
 msgid "Appearance"
 msgstr "Aspekto"
 
@@ -2535,8 +2558,8 @@ msgstr "Apliki"
 msgid "Apply default recommended feeds"
 msgstr "Apliki defaŭltajn rekomenditajn fluojn"
 
-#: src/screens/Settings/Settings.tsx:538
-#: src/screens/Settings/Settings.tsx:540
+#: src/screens/Settings/Settings.tsx:557
+#: src/screens/Settings/Settings.tsx:559
 msgid "Apply Pull Request"
 msgstr "Apliki tirpeton"
 
@@ -2547,6 +2570,10 @@ msgstr "Apliki ĝisdatigon de ĉi tiu kanalo"
 #: src/screens/Atmosphere/index.tsx:63
 msgid "Apps"
 msgstr "Apoj"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:567
+msgid "AppView DID override"
+msgstr ""
 
 #. placeholder {0}: niceDate(i18n, createdAt, 'medium')
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:659
@@ -2620,7 +2647,7 @@ msgstr "Ĉu vi certas, ke vi volas forigi ĉi tion el viaj fluoj?"
 msgid "Are you sure you want to rescind your request to join {0}?"
 msgstr "Ĉu vi certas, ke vi volas nuligi vian aliĝpeton al {0}?"
 
-#: src/view/com/composer/Composer.tsx:1819
+#: src/view/com/composer/Composer.tsx:1820
 msgid "Are you sure you'd like to discard this post?"
 msgstr "Ĉu vi certas, ke vi volas forĵeti ĉi tiun afiŝon?"
 
@@ -2672,8 +2699,8 @@ msgstr "Peti, ke apoj kaj retejoj ne montru mian konton al elsalutintaj uzantoj"
 msgid "Ask apps to hide my posts from algorithmic recommendations"
 msgstr "Peti al apoj kaŝi miajn afiŝojn el algoritmaj rekomendoj"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:621
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:623
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:796
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:798
 msgid "Assign topic for algo"
 msgstr "Asigni temon por algoritmo"
 
@@ -2685,12 +2712,20 @@ msgstr "Almenaŭ 8 signoj"
 msgid "AT Protocol FAQ"
 msgstr "Oftaj demandoj pri protokolo AT"
 
-#: src/Navigation.tsx:201
+#: src/screens/Settings/BetaFeaturesSettings.tsx:402
+msgid "At-risk banner"
+msgstr ""
+
+#: src/features/customNav/catalog.tsx:230
+#: src/Navigation.tsx:208
 #: src/screens/Atmosphere/index.tsx:81
-#: src/view/shell/desktop/LeftNav.tsx:774
 #: src/view/shell/Drawer.tsx:649
 msgid "Atmosphere"
 msgstr "Atmosphere"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:215
+msgid "Atmosphere tab"
+msgstr ""
 
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:16
 msgid "Audio"
@@ -2722,7 +2757,7 @@ msgstr "Aŭtomata"
 msgid "Automation label"
 msgstr "Aŭtomatiga etikedo"
 
-#: src/Navigation.tsx:494
+#: src/Navigation.tsx:522
 #: src/screens/Settings/AutomationLabelSettings.tsx:104
 msgid "Automation Label"
 msgstr "Aŭtomatiga etikedo"
@@ -2843,7 +2878,7 @@ msgstr "Antaŭ ol afiŝi aŭ respondi, vi devas unue konfirmi vian retpoŝtadres
 #: src/components/dialogs/StarterPackDialog.tsx:67
 #: src/components/StarterPack/ProfileStarterPacks.tsx:263
 #: src/components/StarterPack/ProfileStarterPacks.tsx:273
-#: src/view/screens/Profile.tsx:403
+#: src/view/screens/Profile.tsx:405
 msgid "Before creating a Starter Pack, you must first verify your email."
 msgstr "Antaŭ ol krei startpakon, vi devas unue konfirmi vian retpoŝtadreson."
 
@@ -2888,10 +2923,11 @@ msgstr "Prov-fukcio"
 msgid "Beta Feature"
 msgstr "Prov-funkcio"
 
-#: src/Navigation.tsx:486
-#: src/screens/Settings/BetaFeaturesSettings.tsx:118
-#: src/screens/Settings/Settings.tsx:269
-#: src/screens/Settings/Settings.tsx:272
+#: src/features/customNav/settingsCatalog.tsx:295
+#: src/Navigation.tsx:514
+#: src/screens/Settings/BetaFeaturesSettings.tsx:234
+#: src/screens/Settings/Settings.tsx:284
+#: src/screens/Settings/Settings.tsx:287
 msgid "Beta features"
 msgstr "Prov-funkcioj"
 
@@ -2901,12 +2937,12 @@ msgstr "Prov-funkcioj"
 msgid "Beta features enabled"
 msgstr "Prov-funkcioj ŝaltitaj"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:154
+#: src/screens/Settings/BetaFeaturesSettings.tsx:271
 msgctxt "web"
 msgid "Beta features may be unstable. Some changes may require reloading the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr "Prov-funkcioj povas esti nestabilaj. Iuj ŝanĝoj povas postuli reŝarĝon de la apo. Iuj provfunkcioj eble ne funkcios ĝuste se reklamblokiloj aŭ VPN-oj estas ŝaltitaj."
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:159
+#: src/screens/Settings/BetaFeaturesSettings.tsx:276
 msgctxt "native"
 msgid "Beta features may be unstable. Some changes may require restarting the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr "Prov-funkcioj povas esti nestabilaj. Iuj ŝanĝoj povas postuli reŝarĝon de la apo. Iuj provfunkcioj eble ne funkcios ĝuste se reklamblokiloj aŭ VPN-oj estas ŝaltitaj."
@@ -2938,8 +2974,8 @@ msgstr "Bloki {displayName}"
 
 #: src/components/dms/ConvoMenu.tsx:284
 #: src/components/dms/ConvoMenu.tsx:288
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:770
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:772
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:947
 #: src/screens/Messages/components/RequestButtons.tsx:154
 #: src/screens/Messages/components/RequestButtons.tsx:156
 #: src/view/com/profile/ProfileMenu.tsx:506
@@ -3005,11 +3041,12 @@ msgstr "Bloki uzanton kaj/aŭ foriri el ĉi tiu konversacio"
 msgid "Blocked"
 msgstr "Blokita"
 
+#: src/features/customNav/settingsCatalog.tsx:165
 #: src/screens/Moderation/index.tsx:383
 msgid "Blocked accounts"
 msgstr "Blokitaj kontoj"
 
-#: src/Navigation.tsx:251
+#: src/Navigation.tsx:258
 #: src/view/screens/ModerationBlockedAccounts.tsx:94
 msgid "Blocked Accounts"
 msgstr "Blokitaj kontoj"
@@ -3125,10 +3162,6 @@ msgstr "Bluesky ne montros vian konton al elsalutintaj uzantoj kaj petos al alia
 msgid "Bluesky will proactively verify notable and authentic accounts."
 msgstr "Bluesky aktive konfirmos rimarkindajn kaj aŭtentikajn kontojn."
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:221
-msgid "Bluesky’s in-development share menu for posts, with recent chats and buttons for other apps installed on your device."
-msgstr ""
-
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
 msgstr "Bluesky+"
@@ -3156,6 +3189,11 @@ msgstr ""
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:214
 msgid "Breaking site rules"
 msgstr "Malobservo de niaj reguloj"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:510
+#: src/screens/Settings/BetaFeaturesSettings.tsx:511
+msgid "Bridged fediverse links"
+msgstr ""
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:194
 msgid "Bring up to 50 friends together in one chat."
@@ -3306,6 +3344,7 @@ msgstr "Kreante konton vi konsentas la <0>Uzokondiĉojn</0>."
 msgid "By you"
 msgstr "De vi"
 
+#: src/lib/hooks/useUpdateWidgets.ts:71
 #: src/view/com/composer/photos/OpenCameraBtn.tsx:80
 msgid "Camera"
 msgstr "Kamerao"
@@ -3363,14 +3402,14 @@ msgstr "Aliro al kamerao estas bezonata"
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:87
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:242
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:248
-#: src/screens/Settings/Settings.tsx:330
+#: src/screens/Settings/Settings.tsx:345
 #: src/screens/Takendown.tsx:103
 #: src/screens/Takendown.tsx:106
-#: src/view/com/composer/Composer.tsx:1897
-#: src/view/com/composer/Composer.tsx:1908
+#: src/view/com/composer/Composer.tsx:1899
+#: src/view/com/composer/Composer.tsx:1910
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:44
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:53
-#: src/view/shell/desktop/LeftNav.tsx:267
+#: src/view/shell/desktop/LeftNav.tsx:232
 msgid "Cancel"
 msgstr "Nuligi"
 
@@ -3390,7 +3429,7 @@ msgstr "Nuligi reaktivigon kaj elsaluti"
 msgid "Cancel reply"
 msgstr "Nuligi respondon"
 
-#: src/screens/Search/Shell.tsx:616
+#: src/screens/Search/Shell.tsx:620
 msgid "Cancel search"
 msgstr "Nuligi serĉon"
 
@@ -3398,12 +3437,12 @@ msgstr "Nuligi serĉon"
 msgid "Cancels signing in so you can check your username"
 msgstr "Tio nuligas ensaluton por ke vi povu kontroli vian uzantnomon"
 
-#: src/components/PostControls/index.tsx:102
-#: src/components/PostControls/index.tsx:128
-#: src/components/PostControls/index.tsx:152
+#: src/components/PostControls/index.tsx:104
+#: src/components/PostControls/index.tsx:130
+#: src/components/PostControls/index.tsx:154
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:69
 #: src/state/shell/composer/index.tsx:134
-#: src/view/com/composer/Composer.tsx:408
+#: src/view/com/composer/Composer.tsx:409
 msgid "Cannot interact with a blocked user"
 msgstr "Ne eblas interagi kun blokita uzanto"
 
@@ -3555,10 +3594,9 @@ msgstr "Ŝanĝo de via pasvorto elsalutigos vin. Vi devos ensaluti denove uzante
 msgid "Channel"
 msgstr "Kanalo"
 
+#: src/features/customNav/catalog.tsx:155
 #: src/lib/hooks/useNotificationHandler.ts:157
-#: src/Navigation.tsx:581
-#: src/view/shell/bottom-bar/BottomBar.tsx:246
-#: src/view/shell/desktop/LeftNav.tsx:761
+#: src/Navigation.tsx:609
 #: src/view/shell/Drawer.tsx:593
 msgid "Chat"
 msgstr "Babilejoj"
@@ -3616,7 +3654,7 @@ msgstr "Babilejaj posedantoj ne povas forlasi grupan babilejon."
 msgid "Chat recipient is not followed by the sender."
 msgstr "Babileja ricevonto ne estas sekvata de la sendanto."
 
-#: src/Navigation.tsx:601
+#: src/Navigation.tsx:629
 msgid "Chat request inbox"
 msgstr "Ricevujo de babilpetoj"
 
@@ -3626,7 +3664,7 @@ msgid "Chat requests"
 msgstr "Babilpetoj"
 
 #: src/components/dms/ConvoMenu.tsx:88
-#: src/Navigation.tsx:596
+#: src/Navigation.tsx:624
 #: src/screens/Messages/ChatList.tsx:97
 #: src/screens/Messages/ChatList.tsx:101
 #: src/screens/Messages/ChatList.tsx:671
@@ -3667,10 +3705,6 @@ msgstr "Babilejoj"
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:241
 msgid "Check <0>{currentEmail}</0> for an email with the confirmation code to enter below:"
 msgstr "En ricevujo de <0>{currentEmail}</0> serĉu retmesaĝon kun konfirmkodo kaj entajpu ĝin:"
-
-#: src/screens/Settings/BetaFeaturesSettings.tsx:192
-msgid "Check back later!"
-msgstr "Revenu poste!"
 
 #: src/components/OTAChannelNotice.tsx:120
 msgid "Check for OTA updates"
@@ -3741,6 +3775,10 @@ msgstr "Elektu lingvojn de la afiŝo"
 msgid "Choose this color as your avatar"
 msgstr "Elekti ĉi tiun koloron kiel profilbildon"
 
+#: src/screens/Settings/NavigationBarSettings.tsx:60
+msgid "Choose which items appear in each navigation bar and drag to reorder them. Hidden items stay reachable from the menu."
+msgstr ""
+
 #: src/screens/Messages/components/InviteLinkDialog.tsx:241
 msgid "Choose who can join this group chat and how."
 msgstr "Elektu kiu povas aliĝi al ĉi tiu grupa babilejo kaj kiel."
@@ -3790,11 +3828,11 @@ msgstr "Forviŝi ĉiujn plej lastajn serĉojn"
 msgid "Clear all recent searches?"
 msgstr "Ĉu vi volas forviŝi ĉiujn plej lastajn serĉojn?"
 
-#: src/screens/Settings/Settings.tsx:530
+#: src/screens/Settings/Settings.tsx:549
 msgid "Clear all storage data"
 msgstr "Forigi ĉiujn konservitajn datumojn"
 
-#: src/screens/Settings/Settings.tsx:532
+#: src/screens/Settings/Settings.tsx:551
 msgid "Clear all storage data (restart after this)"
 msgstr "Forigi ĉiujn konservitajn datumojn (restartigu poste)"
 
@@ -3807,8 +3845,8 @@ msgstr "Forviŝi daton"
 msgid "Clear GIF search"
 msgstr "Forviŝi GIF-serĉon"
 
-#: src/screens/Settings/AboutSettings.tsx:135
-#: src/screens/Settings/AboutSettings.tsx:139
+#: src/screens/Settings/AboutSettings.tsx:146
+#: src/screens/Settings/AboutSettings.tsx:150
 msgid "Clear image cache"
 msgstr "Forviŝi la bildan kaŝmemoron"
 
@@ -3923,8 +3961,6 @@ msgstr "Alklaku por reprovi sendi mesaĝon"
 #: src/features/liveNow/components/EditLiveDialog.tsx:212
 #: src/features/liveNow/components/EditLiveDialog.tsx:218
 #: src/features/whatsNew/index.tsx:117
-#: src/screens/Atmosphere/components/PhotoDialog/index.tsx:232
-#: src/screens/Atmosphere/components/PhotoDialog/index.tsx:238
 #: src/screens/Messages/components/InviteLinkDialog.tsx:522
 #: src/screens/Messages/components/InviteLinkDialog.tsx:527
 #: src/screens/Profile/Header/PronounsDialog.tsx:104
@@ -4004,7 +4040,7 @@ msgstr "Fermi bonvenon-fenestron"
 msgid "Closes password update alert"
 msgstr "Fermas la averton pri pasvorta ĝisdatigo"
 
-#: src/view/com/composer/Composer.tsx:1906
+#: src/view/com/composer/Composer.tsx:1908
 msgid "Closes post composer and discards post draft"
 msgstr "Fermas afiŝan redaktilon kaj forĵetas afiŝan malneton"
 
@@ -4043,7 +4079,7 @@ msgid "Communication sent"
 msgstr "Komuniko sendita"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
-#: src/Navigation.tsx:420
+#: src/Navigation.tsx:432
 #: src/view/screens/CommunityGuidelines.tsx:28
 msgid "Community Guidelines"
 msgstr "Komunumaj gvidnormoj"
@@ -4058,12 +4094,12 @@ msgstr "Plenumi la defion"
 
 #: src/lib/hotkeys/index.tsx:66
 #: src/view/com/feeds/ComposerPrompt.tsx:161
-#: src/view/shell/desktop/LeftNav.tsx:653
+#: src/view/shell/desktop/LeftNav.tsx:620
 msgid "Compose new post"
 msgstr "Krei novan afiŝon"
 
 #. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
-#: src/view/com/composer/Composer.tsx:1781
+#: src/view/com/composer/Composer.tsx:1782
 msgid "Compose posts up to {0, plural, other {# characters}} in length"
 msgstr "Krei afiŝojn, kiuj estas maksimume {0, plural, one {# signon longa}other {# signojn longaj}}"
 
@@ -4071,11 +4107,11 @@ msgstr "Krei afiŝojn, kiuj estas maksimume {0, plural, one {# signon longa}othe
 msgid "Compose reply"
 msgstr "Krei respondon"
 
-#: src/view/com/composer/Composer.tsx:2743
+#: src/view/com/composer/Composer.tsx:2747
 msgid "Compressing GIF..."
 msgstr "Densigado de GIF..."
 
-#: src/view/com/composer/Composer.tsx:2745
+#: src/view/com/composer/Composer.tsx:2749
 msgid "Compressing video..."
 msgstr "Densigado de video..."
 
@@ -4165,12 +4201,13 @@ msgstr "Enhavo"
 msgid "Content & Media"
 msgstr "Enhavo kaj aŭdvidaĵoj"
 
-#: src/screens/Settings/Settings.tsx:227
-#: src/screens/Settings/Settings.tsx:230
+#: src/features/customNav/settingsCatalog.tsx:196
+#: src/screens/Settings/Settings.tsx:232
+#: src/screens/Settings/Settings.tsx:235
 msgid "Content and media"
 msgstr "Enhavo kaj aŭdvidaĵoj"
 
-#: src/Navigation.tsx:539
+#: src/Navigation.tsx:567
 msgid "Content and Media"
 msgstr "Enhavo kaj aŭdvidaĵoj"
 
@@ -4276,6 +4313,11 @@ msgstr "Iri al la grupa nomo"
 msgid "Continue to next step"
 msgstr "Iri al la sekva paŝo"
 
+#: src/components/contacts/screens/GetContacts.tsx:306
+#: src/components/contacts/screens/GetContacts.tsx:316
+msgid "Continue without contacts"
+msgstr ""
+
 #: src/screens/Messages/Conversation.tsx:66
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:26
 msgid "Conversation"
@@ -4307,11 +4349,11 @@ msgstr "Konversacio netrovita."
 msgid "Conversation with {authorName}"
 msgstr "Konversacio kun {authorName}"
 
-#: src/screens/Settings/AboutSettings.tsx:170
+#: src/screens/Settings/AboutSettings.tsx:181
 msgid "Copied build version to clipboard"
 msgstr "Versio kopiita en la tondujon"
 
-#: src/screens/Search/Shell.tsx:536
+#: src/screens/Search/Shell.tsx:540
 msgid "Copied link to clipboard"
 msgstr "Ligilo kopiita en la tondujon"
 
@@ -4319,11 +4361,10 @@ msgstr "Ligilo kopiita en la tondujon"
 #: src/components/dms/ChatInvite/Root.tsx:100
 #: src/components/dms/MessageContextMenu.tsx:96
 #: src/components/PostControls/DiscoverDebug.tsx:36
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:276
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:288
 #: src/components/ShareDialog/ShareSheet.tsx:123
 #: src/lib/sharing.ts:42
 #: src/lib/sharing.ts:74
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:410
 #: src/view/com/util/error/ErrorScreen.tsx:91
 msgid "Copied to clipboard"
 msgstr "Kopiita en la tondujon"
@@ -4334,7 +4375,7 @@ msgstr "Kopiita en la tondujon"
 msgid "Copied!"
 msgstr "Kopiite!"
 
-#: src/screens/Settings/AboutSettings.tsx:146
+#: src/screens/Settings/AboutSettings.tsx:157
 msgid "Copies build version to clipboard"
 msgstr "Tio kopias version en la tondujon"
 
@@ -4379,6 +4420,10 @@ msgstr ""
 #: src/view/com/profile/ProfileMenu.tsx:568
 msgid "Copy DID"
 msgstr "Kopii DID-on"
+
+#: src/view/com/util/error/ErrorScreen.tsx:99
+msgid "Copy error details"
+msgstr ""
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:200
 msgid "Copy gallery AT URI"
@@ -4440,8 +4485,8 @@ msgstr "Kopii la mesaĝtekston"
 msgid "Copy post at:// URI"
 msgstr "Kopii URI-on at:// de afiŝo"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:685
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:687
 msgid "Copy post text"
 msgstr "Kopii la tekston de la afiŝo"
 
@@ -4459,7 +4504,7 @@ msgstr "Kopii la valoron de la TXT-rikordo"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
-#: src/Navigation.tsx:425
+#: src/Navigation.tsx:437
 #: src/view/screens/CopyrightPolicy.tsx:25
 msgid "Copyright Policy"
 msgstr "Regularo pri kopirajto"
@@ -4541,10 +4586,6 @@ msgstr "Ne eblis ŝargi liston"
 msgid "Could not load profile"
 msgstr "Ne eblis ŝargi profilon"
 
-#: src/screens/Atmosphere/DiscoverTab/index.tsx:74
-msgid "Could not load recommendations. Please try again."
-msgstr "Ne eblis ŝargi rekomendojn. Bonvolu reprovi."
-
 #: src/components/dms/ConvoMenu.tsx:212
 msgid "Could not mute chat"
 msgstr "Ne eblis silentigi babilejon"
@@ -4566,7 +4607,7 @@ msgstr "Ne eblis konservi ŝanĝojn: {0}"
 msgid "Could not share – please try again"
 msgstr "Ne eblis konigi – bonvolu reprovi"
 
-#: src/state/queries/moderation-inbox.ts:313
+#: src/state/queries/moderation-inbox.ts:382
 #: src/state/queries/notifications/settings.ts:123
 msgid "Could not update notification settings"
 msgstr "Ne eblis ĝisdatigi agordojn pri sciigo"
@@ -4594,7 +4635,7 @@ msgstr "Ne eblis ŝargi pli da kontoj, bonvolu reprovi"
 msgid "Couldn’t load more posts. Try again"
 msgstr "Ne eblis ŝargi pliajn afiŝojn. Reprovu"
 
-#: src/view/com/composer/Composer.tsx:400
+#: src/view/com/composer/Composer.tsx:401
 msgid "Couldn’t load the post to quote"
 msgstr "Ne eblis ŝargi la afiŝon por citi"
 
@@ -4633,6 +4674,11 @@ msgctxt "toast"
 msgid "Couldn’t update your subscription"
 msgstr ""
 
+#: src/screens/Settings/CountsMetricsSettings.tsx:107
+#: src/screens/Settings/CountsMetricsSettings.tsx:111
+msgid "Count format"
+msgstr ""
+
 #: src/components/Gallery/Storybook.tsx:469
 msgid "Counter"
 msgstr "Nombrilo"
@@ -4641,9 +4687,13 @@ msgstr "Nombrilo"
 msgid "Country code"
 msgstr "Landkodo"
 
-#: src/components/Gallery/Storybook.tsx:502
-msgid "Counts how many times it was focused and pressed"
-msgstr "Tio kalkulas kiom da fojoj ĝi estis enfokusigita kaj premita"
+#: src/features/customNav/settingsCatalog.tsx:227
+#: src/Navigation.tsx:498
+#: src/screens/Settings/ContentAndMediaSettings.tsx:87
+#: src/screens/Settings/ContentAndMediaSettings.tsx:90
+#: src/screens/Settings/CountsMetricsSettings.tsx:45
+msgid "Counts & metrics"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:502
 msgid "Counts how many times it was focused and pressed"
@@ -4678,9 +4728,9 @@ msgstr "Krei QR-kodon por startpako"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:206
 #: src/components/StarterPack/ProfileStarterPacks.tsx:315
-#: src/Navigation.tsx:632
-#: src/view/screens/Profile.tsx:629
-#: src/view/screens/Profile.tsx:630
+#: src/Navigation.tsx:670
+#: src/view/screens/Profile.tsx:631
+#: src/view/screens/Profile.tsx:632
 msgid "Create a Starter Pack"
 msgstr "Krei startpakon"
 
@@ -4806,7 +4856,7 @@ msgstr "Legitimiloj eksvalidigitaj"
 msgid "Culture"
 msgstr "Kulturo"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:198
+#: src/screens/Settings/BetaFeaturesSettings.tsx:611
 msgid "Current beta features"
 msgstr "Aktualaj prov-funkcioj"
 
@@ -4885,7 +4935,8 @@ msgstr "Tago"
 msgid "Deactivate account"
 msgstr "Malaktivigi konton"
 
-#: src/screens/Settings/Settings.tsx:495
+#: src/features/customNav/settingsCatalog.tsx:324
+#: src/screens/Settings/Settings.tsx:514
 msgid "Debug Moderation"
 msgstr "Sencimiga kontrolo"
 
@@ -4908,7 +4959,7 @@ msgid "Default icons"
 msgstr "Defaŭltaj piktogramoj"
 
 #: src/components/dms/MessageOverlays.tsx:184
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:826
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1008
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:331
 #: src/screens/Settings/AppPasswords.tsx:214
 #: src/screens/StarterPack/StarterPackScreen.tsx:632
@@ -4924,8 +4975,18 @@ msgstr "Forigi la konton"
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:191
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:238
-msgid "Delete account “{currentHandle}”"
-msgstr "Forigi konton \"{currentHandle}\""
+msgid "Delete account \"{currentHandle}\""
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:985
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:987
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1016
+msgid "Delete and redraft"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1013
+msgid "Delete and redraft?"
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:188
 msgid "Delete app password"
@@ -4940,8 +5001,8 @@ msgstr "Ĉu forigi apan pasvorton?"
 msgid "Delete chat"
 msgstr "Forigi la babilejon"
 
-#: src/screens/Settings/Settings.tsx:500
-#: src/screens/Settings/Settings.tsx:502
+#: src/screens/Settings/Settings.tsx:519
+#: src/screens/Settings/Settings.tsx:521
 msgid "Delete chat declaration record"
 msgstr "Forigi la babilejan deklaro-rikordon"
 
@@ -4978,9 +5039,9 @@ msgstr "Forviŝi mesaĝon por mi"
 msgid "Delete my account"
 msgstr "Forigi mian konton"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:810
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
-#: src/view/com/composer/Composer.tsx:1793
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:992
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:994
+#: src/view/com/composer/Composer.tsx:1794
 msgid "Delete post"
 msgstr "Forigi la afiŝon"
 
@@ -4997,7 +5058,7 @@ msgstr "Ĉu vi volas forigi startpakon?"
 msgid "Delete this list?"
 msgstr "Ĉu vi volas forigi ĉi tiun liston?"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:823
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
 msgid "Delete this post?"
 msgstr "Ĉu vi volas forigi ĉi tiun afiŝon?"
 
@@ -5049,12 +5110,12 @@ msgstr "Priskribo: \"{description}\""
 msgid "Descriptive alt text"
 msgstr "Priskriba alternativa teksto"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:714
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:724
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:889
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:899
 msgid "Detach quote"
 msgstr "Malligi citaĵon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:860
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1050
 msgid "Detach quote post?"
 msgstr "Ĉu vi volas malligi citaĵon?"
 
@@ -5062,18 +5123,18 @@ msgstr "Ĉu vi volas malligi citaĵon?"
 msgid "Dev"
 msgstr "Programisto"
 
-#: src/screens/Settings/AboutSettings.tsx:159
+#: src/screens/Settings/AboutSettings.tsx:170
 msgctxt "toast"
 msgid "Developer mode disabled"
 msgstr "Programista reĝimo malŝaltita"
 
-#: src/screens/Settings/AboutSettings.tsx:153
+#: src/screens/Settings/AboutSettings.tsx:164
 msgctxt "toast"
 msgid "Developer mode enabled"
 msgstr "Programista reĝimo ŝaltita"
 
-#: src/screens/Settings/Settings.tsx:312
-#: src/screens/Settings/Settings.tsx:315
+#: src/screens/Settings/Settings.tsx:327
+#: src/screens/Settings/Settings.tsx:330
 msgid "Developer options"
 msgstr "Programistaj opcioj"
 
@@ -5154,9 +5215,9 @@ msgstr "Malŝaltita"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:102
 #: src/screens/Profile/Header/EditProfileDialog.tsx:102
-#: src/view/com/composer/Composer.tsx:1571
-#: src/view/com/composer/Composer.tsx:1616
-#: src/view/com/composer/Composer.tsx:1826
+#: src/view/com/composer/Composer.tsx:1572
+#: src/view/com/composer/Composer.tsx:1617
+#: src/view/com/composer/Composer.tsx:1827
 #: src/view/com/composer/drafts/DraftItem.tsx:243
 #: src/view/com/composer/drafts/DraftsButton.tsx:128
 msgid "Discard"
@@ -5167,14 +5228,14 @@ msgstr "Forĵeti"
 msgid "Discard changes?"
 msgstr "Ĉu vi volas forĵeti ŝanĝojn?"
 
-#: src/view/com/composer/Composer.tsx:1569
+#: src/view/com/composer/Composer.tsx:1570
 #: src/view/com/composer/drafts/DraftItem.tsx:240
 #: src/view/com/composer/drafts/DraftsButton.tsx:94
 msgid "Discard draft?"
 msgstr "Ĉu vi volas forĵeti malneton?"
 
-#: src/view/com/composer/Composer.tsx:1586
-#: src/view/com/composer/Composer.tsx:1818
+#: src/view/com/composer/Composer.tsx:1587
+#: src/view/com/composer/Composer.tsx:1819
 msgid "Discard post?"
 msgstr "Ĉu vi volas forĵeti afiŝon?"
 
@@ -5182,10 +5243,6 @@ msgstr "Ĉu vi volas forĵeti afiŝon?"
 #: src/screens/Profile/components/GermButton.tsx:309
 msgid "Disconnect Germ DM"
 msgstr "Malkonekti Germ DM"
-
-#: src/screens/Atmosphere/index.tsx:47
-msgid "Discover"
-msgstr "Malkovri"
 
 #: src/lib/strings/feed-names.ts:16
 msgctxt "feed-name"
@@ -5220,17 +5277,13 @@ msgstr "Ignori"
 msgid "Dismiss banner"
 msgstr "Fermi rubandon"
 
-#: src/view/com/composer/Composer.tsx:2685
+#: src/view/com/composer/Composer.tsx:2689
 msgid "Dismiss error"
 msgstr "Ignori eraron"
 
 #: src/components/ProgressGuide/List.tsx:80
 msgid "Dismiss getting started guide"
 msgstr "Ignori enkondukon"
-
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:129
-msgid "Dismiss info banner"
-msgstr "Fermi informan rubandon"
 
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:42
 msgid "Dismiss interests"
@@ -5284,8 +5337,8 @@ msgid "Don't have a code or need a new one? <0>Click here.</0>"
 msgstr "Ĉu vi ne havas kodon aŭ bezonas novan? <0>Alklaku ĉi tie.</0>"
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:277
-msgid "Don’t see a code? <0>Click here to resend.</0>"
-msgstr "Ĉu vi ne vidas kodon? <0>Alklaku ĉi tie por resendi.</0>"
+msgid "Don't see a code? <0>Click here to resend.</0>"
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/components/ResendEmailText.tsx:36
 msgid "Don't see an email? <0>Click here to resend.</0>"
@@ -5452,11 +5505,6 @@ msgstr "ekz. Ĉiam-trafaj afiŝantoj."
 msgid "e.g. they/them"
 msgstr "ekz. ri/ria"
 
-#. Example pronouns in the pronouns field
-#: src/screens/Profile/Header/PronounsDialog.tsx:171
-msgid "e.g. they/them"
-msgstr "ekz. ri/ria"
-
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:385
 msgid "e.g. Users that repeatedly reply with ads."
 msgstr "ekz. Uzantoj, kiuj daŭre respondas per reklamoj."
@@ -5510,8 +5558,8 @@ msgstr "Redakti la nomon de la grupo"
 msgid "Edit image"
 msgstr "Redakti bildon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:791
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:804
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:966
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:979
 msgid "Edit interaction settings"
 msgstr "Redakti agordojn pri interagado"
 
@@ -5552,7 +5600,7 @@ msgstr "Redakti tujelsendan staton"
 msgid "Edit moderation list"
 msgstr "Redakti la kontrol-liston"
 
-#: src/Navigation.tsx:435
+#: src/Navigation.tsx:447
 #: src/view/screens/Feeds.tsx:512
 msgid "Edit My Feeds"
 msgstr "Redakti miajn fluojn"
@@ -5578,12 +5626,12 @@ msgstr "Redakti la agordojn pri interagado ĉe la afiŝo"
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:323
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:351
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:370
 msgid "Edit profile"
 msgstr "Redakti profilon"
 
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:326
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:353
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:372
 msgid "Edit Profile"
 msgstr "Redakti profilon"
 
@@ -5613,7 +5661,7 @@ msgstr "Redakti la liston de uzantoj"
 msgid "Edit who can reply"
 msgstr "Elekti tiujn, kiuj rajtas respondi"
 
-#: src/Navigation.tsx:637
+#: src/Navigation.tsx:675
 msgid "Edit your Starter Pack"
 msgstr "Redakti vian startpakon"
 
@@ -5707,8 +5755,16 @@ msgstr "Ŝalti nur {0}"
 msgid "Enable adult content"
 msgstr "Videbligi poradoltan enhavon"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:127
-#: src/screens/Settings/BetaFeaturesSettings.tsx:134
+#: src/screens/Settings/BetaFeaturesSettings.tsx:483
+msgid "Enable all Witchsky features - accent colors, square avatars, counts controls, PDSls links, and more. Disabling turns everything off and hides the controls."
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:480
+msgid "Enable all Witchsky fork features"
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:243
+#: src/screens/Settings/BetaFeaturesSettings.tsx:250
 msgid "Enable beta features"
 msgstr "Ŝalti prov-funkciojn"
 
@@ -5811,10 +5867,6 @@ msgstr "Entajpu la 6-ciferan kodon senditan al {prettyNumber}"
 
 #: src/screens/Login/LoginForm.tsx:437
 msgid "Enter the code from your email or authenticator app"
-msgstr "Entajpu la kodon el via retpoŝto aŭ aŭtentigil-apo"
-
-#: src/screens/Login/LoginForm.tsx:437
-msgid "Enter the code from your email or authenticator app"
 msgstr "Entajpu la kodon el via retpoŝto aŭ aŭtentigila apo"
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:382
@@ -5863,8 +5915,8 @@ msgstr "Amuzo"
 msgid "Equal-height cards"
 msgstr "Egal-altaj kartoj"
 
-#: src/view/com/composer/Composer.tsx:2763
-#: src/view/com/util/error/ErrorScreen.tsx:40
+#: src/view/com/composer/Composer.tsx:2767
+#: src/view/com/util/error/ErrorScreen.tsx:43
 msgid "Error"
 msgstr "Eraro"
 
@@ -6025,9 +6077,9 @@ msgstr "Poradolta aŭ maltrankviliga aŭdvidaĵo."
 msgid "Explicit sexual images."
 msgstr "Detalaj seksumaj bildoj."
 
-#: src/Navigation.tsx:956
-#: src/screens/Search/Shell.tsx:573
-#: src/view/shell/desktop/LeftNav.tsx:741
+#: src/features/customNav/catalog.tsx:145
+#: src/Navigation.tsx:994
+#: src/screens/Search/Shell.tsx:577
 #: src/view/shell/Drawer.tsx:541
 msgid "Explore"
 msgstr "Esplori"
@@ -6068,7 +6120,7 @@ msgstr "Eksteraj aŭdvidaĵoj"
 msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
 msgstr "Eksteraj aŭdvidaĵoj eble permesos al retejoj kolekti informon pri vi kaj via aparato. Neniu informo estos sendata aŭ postulata ĝis vi premos la lud-butonon."
 
-#: src/Navigation.tsx:454
+#: src/Navigation.tsx:466
 #: src/screens/Settings/ExternalMediaPreferences.tsx:35
 msgid "External Media Preferences"
 msgstr "Preferoj pri eksteraj aŭdvidaĵoj"
@@ -6113,7 +6165,7 @@ msgstr ""
 
 #: src/components/Lightbox/Lightbox.web.tsx:308
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:126
-#: src/screens/Search/Shell.tsx:537
+#: src/screens/Search/Shell.tsx:541
 msgid "Failed to copy link"
 msgstr "La kopiado de ligilo malsukcesis"
 
@@ -6270,11 +6322,11 @@ msgstr "Via provo marki ĉiujn babilejojn kiel legitajn malsukcesis"
 
 #: src/screens/Messages/ChatList.tsx:645
 #: src/screens/Messages/Inbox.tsx:310
-#: src/view/shell/bottom-bar/BottomBar.tsx:460
+#: src/view/shell/bottom-bar/BottomBar.tsx:407
 msgid "Failed to mark all requests as read"
 msgstr "Via provo marki ĉiujn petojn kiel legitajn malsukcesis"
 
-#: src/state/queries/moderation-inbox.ts:339
+#: src/state/queries/moderation-inbox.ts:412
 msgid "Failed to mark as read. Please try again."
 msgstr "Via provo marki kiel legitan malsukcesis. Bonvolu reprovi."
 
@@ -6327,6 +6379,11 @@ msgstr "Malsukcesis forigi anon el grupa babilejo"
 msgid "Failed to remove verification"
 msgstr "La forigo de konfirmo malsukcesis"
 
+#. placeholder {0}: account.handle
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
+msgid "Failed to repost as @{0}"
+msgstr ""
+
 #: src/components/intents/GroupChatJoinDialog.tsx:198
 #: src/screens/Messages/components/OutgoingRequestListItem.tsx:32
 msgid "Failed to rescind your request. Please try again."
@@ -6336,7 +6393,7 @@ msgstr "La nuligo de via peto malsukcesis. Bonvolu reprovi."
 msgid "Failed to resolve location. Please try again."
 msgstr "La loktrovado malsukcesis. Bonvolu reprovi."
 
-#: src/view/com/composer/Composer.tsx:791
+#: src/view/com/composer/Composer.tsx:792
 msgid "Failed to save draft"
 msgstr "La konservado de malneto malsukcesis"
 
@@ -6462,7 +6519,17 @@ msgstr ""
 msgid "Featured apps"
 msgstr "Elstarigitaj apoj"
 
-#: src/Navigation.tsx:365
+#: src/screens/Settings/BetaFeaturesSettings.tsx:457
+msgid "Features Bluesky is still building. They may be unfinished or change between updates."
+msgstr ""
+
+#: src/features/customNav/catalog.tsx:241
+#: src/Navigation.tsx:650
+#: src/screens/PlaceholderTimelines.tsx:61
+msgid "Federated"
+msgstr ""
+
+#: src/Navigation.tsx:372
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:86
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:52
@@ -6531,21 +6598,21 @@ msgstr "Prikomentado"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:311
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:326
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:307
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:325
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:319
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:337
 msgctxt "toast"
 msgid "Feedback sent to feed operator"
 msgstr "Prikomentado sendita al operatoro de la fluo"
 
-#: src/Navigation.tsx:617
+#: src/features/customNav/catalog.tsx:188
+#: src/Navigation.tsx:645
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:13
 #: src/screens/SavedFeeds.tsx:116
 #: src/screens/SavedFeeds.tsx:314
-#: src/screens/Search/SearchResults.tsx:108
+#: src/screens/Search/SearchResults.tsx:126
 #: src/screens/StarterPack/StarterPackScreen.tsx:194
 #: src/view/screens/Feeds.tsx:505
-#: src/view/screens/Profile.tsx:274
-#: src/view/shell/desktop/LeftNav.tsx:788
+#: src/view/screens/Profile.tsx:276
 #: src/view/shell/Drawer.tsx:675
 msgid "Feeds"
 msgstr "Fluoj"
@@ -6650,13 +6717,13 @@ msgstr "Trovi kontojn por sekvi"
 
 #: src/features/inviteFriends/components/FollowersPromoBanner.tsx:52
 #: src/screens/Settings/FindContactsSettings.tsx:87
-#: src/screens/Settings/Settings.tsx:238
-#: src/screens/Settings/Settings.tsx:241
+#: src/screens/Settings/Settings.tsx:252
+#: src/screens/Settings/Settings.tsx:256
 msgid "Find and invite friends"
 msgstr "Trovi kaj inviti amikojn"
 
-#: src/Navigation.tsx:518
-#: src/Navigation.tsx:659
+#: src/Navigation.tsx:546
+#: src/Navigation.tsx:697
 msgid "Find Contacts"
 msgstr "Trovi kontaktojn"
 
@@ -6693,7 +6760,7 @@ msgstr "Trovi homojn por sekvi"
 msgid "Find people you know"
 msgstr "Trovi konatojn"
 
-#: src/screens/Search/Shell.tsx:790
+#: src/screens/Search/Shell.tsx:794
 msgid "Find posts, users, and feeds on Bluesky"
 msgstr "Trovi afiŝojn, uzantojn kaj fluojn ĉe Bluesky"
 
@@ -6763,14 +6830,14 @@ msgstr "Enfokusigita {focusCount} fojojn"
 #: src/screens/Messages/ConversationSettings/Member.tsx:170
 #: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:233
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:170
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:430
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:453
 #: src/screens/VideoFeed/index.tsx:1062
 msgid "Follow"
 msgstr "Sekvi"
 
 #. placeholder {0}: profile.handle
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:157
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:418
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:437
 msgid "Follow {0}"
 msgstr "Sekvi {0}"
 
@@ -6820,7 +6887,7 @@ msgstr "Eksekvi ĉiujn kontojn"
 #: src/components/ProfileCard.tsx:547
 #: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:229
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:168
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:428
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:451
 msgid "Follow back"
 msgstr "Sekvi reciproke"
 
@@ -6871,7 +6938,7 @@ msgid "Followers can join"
 msgstr "Sekvantoj povas aliĝi"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:304
+#: src/Navigation.tsx:311
 msgid "Followers of @{0} that you know"
 msgstr "Sekvantoj de @{0}, kiujn vi konas"
 
@@ -6885,9 +6952,10 @@ msgstr "Sekvantoj, kiujn vi konas"
 #: src/components/ProfileCard.tsx:542
 #: src/components/ProfileHoverCard/index.web.tsx:528
 #: src/components/ProfileHoverCard/index.web.tsx:539
+#: src/lib/hooks/useUpdateWidgets.ts:59
 #: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:224
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:173
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:426
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:448
 #: src/screens/VideoFeed/index.tsx:1060
 msgid "Following"
 msgstr "Sekvata"
@@ -6902,7 +6970,7 @@ msgstr "Sekvatoj"
 #. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
 #. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
 #: src/components/ProfileCard.tsx:496
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:265
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:284
 msgid "Following {0}"
 msgstr "Vi sekvas {0}"
 
@@ -6924,8 +6992,8 @@ msgstr "Vi sekvas {name}"
 msgid "Following feed preferences"
 msgstr "Preferoj de la fluo de sekvatoj"
 
-#: src/Navigation.tsx:441
-#: src/screens/Settings/FollowingFeedPreferences.tsx:57
+#: src/Navigation.tsx:453
+#: src/screens/Settings/FollowingFeedPreferences.tsx:72
 msgid "Following Feed Preferences"
 msgstr "Preferoj de la fluo pri sekvataj kontoj"
 
@@ -6936,7 +7004,7 @@ msgid "Follows"
 msgstr "Miaj sekvantoj"
 
 #: src/components/Pills.tsx:215
-#: src/screens/Profile/Header/Handle.tsx:39
+#: src/screens/Profile/Header/Handle.tsx:41
 msgid "Follows you"
 msgstr "Via sekvanto"
 
@@ -6961,8 +7029,8 @@ msgid "For organizational accounts, use the birthdate of the person who is respo
 msgstr "Por kontoj de organizoj, uzu la naskiĝdaton de la homo, kiu respondecas pri la konto."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:194
-msgid "For security reasons, we’ll need to send a confirmation code to your email address <0>{currentEmail}</0>."
-msgstr "Pro sekurecaj kialoj, ni devos sendi konfirmkodon al via retpoŝtadreso <0>{currentEmail}</0>."
+msgid "For security reasons, we'll need to send a confirmation code to your email address <0>{currentEmail}</0>."
+msgstr ""
 
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:209
 msgid "For security reasons, you won't be able to view this again. If you lose this app password, you'll need to generate a new one."
@@ -7053,6 +7121,11 @@ msgstr "Galerio"
 msgid "Gallery by {authorName}"
 msgstr "Galerio de {authorName}"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:289
+#: src/screens/Settings/BetaFeaturesSettings.tsx:290
+msgid "Gallery fallback"
+msgstr ""
+
 #: src/components/Gallery/Storybook.tsx:487
 msgid "Gallery text field"
 msgstr "Tekstujo de la galerio"
@@ -7107,9 +7180,9 @@ msgstr "Ligilo de Germ DM"
 msgid "Germ DM reconnected"
 msgstr "Germ DM rekonektita"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:142
-msgid "Get early access to experimental features we’re testing."
-msgstr "Akiri fruan aliron al eksperimentaj funkcioj, kiujn ni testas."
+#: src/screens/Settings/BetaFeaturesSettings.tsx:258
+msgid "Get early access to experimental features we're testing. Controls the fork toggles below."
+msgstr ""
 
 #: src/view/shell/Drawer.tsx:498
 msgid "Get help"
@@ -7209,10 +7282,11 @@ msgstr "Enkonduko"
 #: src/components/MediaPreview.tsx:188
 #: src/components/Post/Embed/VideoEmbed/GifPresentationControls.tsx:93
 #: src/features/postImage/components/StoryImage.tsx:881
+#: src/lib/hooks/useUpdateWidgets.ts:73
 msgid "GIF"
 msgstr "GIF"
 
-#: src/view/com/composer/Composer.tsx:2768
+#: src/view/com/composer/Composer.tsx:2772
 msgid "GIF uploaded"
 msgstr "GIF-movbildo alŝutita"
 
@@ -7333,8 +7407,8 @@ msgstr "Iri al la sekva"
 #: src/components/dms/ConvoMenu.tsx:262
 #: src/screens/Messages/components/MessagesListInfoPanel.tsx:102
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:194
-#: src/view/shell/desktop/LeftNav.tsx:379
-#: src/view/shell/desktop/LeftNav.tsx:385
+#: src/view/shell/desktop/LeftNav.tsx:344
+#: src/view/shell/desktop/LeftNav.tsx:350
 msgid "Go to profile"
 msgstr "Iri al profilo"
 
@@ -7358,6 +7432,7 @@ msgstr "Ĉi-momente via konto ne rajtas fari tujelsendojn pro malpermeso"
 #: src/components/atmosphere/Dialogs/AboutAtmosphereDialog.tsx:86
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:115
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:120
+#: src/components/dialogs/nuxs/IosVersionSunsetAnnouncement.tsx:88
 #: src/screens/Profile/components/GermButton.tsx:293
 #: src/screens/Profile/components/GermButton.tsx:298
 msgid "Got it"
@@ -7408,7 +7483,7 @@ msgctxt "toast"
 msgid "Group chat name updated"
 msgstr "Nomo de grupa babilejo aktualigita"
 
-#: src/Navigation.tsx:586
+#: src/Navigation.tsx:614
 #: src/screens/Messages/ConversationSettings/index.tsx:111
 msgid "Group chat settings"
 msgstr "Agordoj de grupa babilejo"
@@ -7453,7 +7528,7 @@ msgstr "Nomo de la grupo"
 msgid "Group name is too long. {MAX_GROUP_NAME_GRAPHEME_LENGTH, plural, other {The maximum number of characters is #.}}"
 msgstr "La nomo de la grupo estas tro longa. {MAX_GROUP_NAME_GRAPHEME_LENGTH, plural, other {La maksimuma nombro da signoj estas #.}}"
 
-#: src/screens/Settings/Settings.tsx:480
+#: src/screens/Settings/Settings.tsx:499
 msgid "GrowthBook"
 msgstr "GrowthBook"
 
@@ -7510,7 +7585,7 @@ msgstr "Vundaj aŭ tro danĝeraj agoj"
 msgid "Harming or endangering minors"
 msgstr "Damaĝo aŭ endanĝerigado de neplenaĝuloj"
 
-#: src/Navigation.tsx:570
+#: src/Navigation.tsx:598
 msgid "Hashtag"
 msgstr "Kradvorto"
 
@@ -7540,12 +7615,12 @@ msgstr "Ĉu vi havas problemon?"
 msgid "he/him"
 msgstr "li/lia"
 
-#: src/components/contacts/screens/PhoneInput.tsx:290
+#: src/components/contacts/screens/PhoneInput.tsx:301
 msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
 msgstr "Retenita de Bluesky dum 7 tagoj por malhelpi misuzon, poste forigota"
 
-#: src/screens/Settings/Settings.tsx:277
-#: src/screens/Settings/Settings.tsx:281
+#: src/screens/Settings/Settings.tsx:292
+#: src/screens/Settings/Settings.tsx:296
 #: src/view/shell/desktop/RightNav.tsx:130
 #: src/view/shell/desktop/RightNav.tsx:133
 #: src/view/shell/Drawer.tsx:507
@@ -7606,13 +7681,17 @@ msgstr "Kaŝita afiŝo"
 #: src/components/moderation/ContentHider.tsx:208
 #: src/components/moderation/LabelPreference.tsx:141
 #: src/components/moderation/PostHider.tsx:137
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:834
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
 #: src/lib/moderation/useLabelBehaviorDescription.ts:18
 #: src/lib/moderation/useLabelBehaviorDescription.ts:23
 #: src/lib/moderation/useLabelBehaviorDescription.ts:28
 #: src/lib/moderation/useLabelBehaviorDescription.ts:33
 msgid "Hide"
 msgstr "Kaŝi"
+
+#: src/screens/Settings/CountsMetricsSettings.tsx:62
+msgid "Hide counts"
+msgstr ""
 
 #: src/components/dialogs/Embed.tsx:125
 msgid "Hide customization options"
@@ -7642,18 +7721,26 @@ msgstr "Kaŝi listojn"
 msgid "Hide password"
 msgstr "Kaŝi pasvorton"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+#: src/screens/Settings/CountsMetricsSettings.tsx:67
+msgid "Hide post engagement counts"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
 msgid "Hide post for me"
 msgstr "Kaŝi afiŝon por mi"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:698
+#: src/screens/Settings/CountsMetricsSettings.tsx:79
+msgid "Hide profile counts"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:863
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:873
 msgid "Hide reply for everyone"
 msgstr "Kaŝi ĉi tiun respondon por ĉiuj"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
 msgid "Hide reply for me"
 msgstr "Kaŝi ĉi tiun respondon por mi"
 
@@ -7684,19 +7771,19 @@ msgstr ""
 msgid "Hide this card"
 msgstr "Kaŝi ĉi tiun karton"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
 msgid "Hide this post?"
 msgstr "Ĉu vi volas kaŝi tiun afiŝon?"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1057
 msgid "Hide this reply?"
 msgstr "Ĉu vi volas kaŝi ĉi tiun respondon?"
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:551
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:553
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:660
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:662
 msgid "Hide translation"
 msgstr "Kaŝi tradukon"
 
@@ -7721,10 +7808,6 @@ msgstr "Tio kaŝas la enhavon"
 #: src/features/inviteFriends/components/FollowersPromoBanner.tsx:87
 msgid "Hides the invite friends promo banner"
 msgstr "Tio kaŝas la reklaman rubandon por inviti amikojn"
-
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:130
-msgid "Hides this banner permanently"
-msgstr "Kaŝas ĉi tiun rubandon por ĉiam"
 
 #: src/components/dialogs/BirthDateSettings.tsx:76
 msgid "Hmm, it looks like you're signed in with an <0>App Password</0>. To set your birthdate, you'll need to sign in with your main account password, or ask whomever controls this account to do so."
@@ -7770,10 +7853,9 @@ msgstr "Hmmmm, ni ne povis ŝargi tiun kontrol-servon."
 msgid "Hold up! We’re gradually giving access to video, and you’re still waiting in line. Check back soon!"
 msgstr "Momenton! Ni iom post iom donas aliron al la video, kaj vi ankoraŭ atendas en vico. Rekontrolu baldaŭ!"
 
-#: src/Navigation.tsx:951
-#: src/Navigation.tsx:972
-#: src/view/shell/bottom-bar/BottomBar.tsx:200
-#: src/view/shell/desktop/LeftNav.tsx:729
+#: src/features/customNav/catalog.tsx:134
+#: src/Navigation.tsx:989
+#: src/Navigation.tsx:1010
 #: src/view/shell/Drawer.tsx:567
 msgid "Home"
 msgstr "Ĉefpaĝo"
@@ -7874,7 +7956,7 @@ msgstr "Se vi havas vian propran domajnon, vi povas uzi ĝin kiel vian identigil
 msgid "If you need to update your email, <0>click here</0>."
 msgstr "Se vi bezonas aktualigi vian retpoŝtadreson, <0>klaku ĉi tie</0>."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1006
 msgid "If you remove this post, you won't be able to recover it."
 msgstr "Se vi forigas ĉi tiun afiŝon, vi ne povos restarigi ĝin."
 
@@ -7919,13 +8001,13 @@ msgstr "Bildo {0}"
 msgid "Image {0} of {1}"
 msgstr "Bildo {0} el {1}"
 
-#: src/screens/Settings/AboutSettings.tsx:75
+#: src/screens/Settings/AboutSettings.tsx:78
 msgid "Image cache cleared"
 msgstr "La bilda kaŝmemoro forviŝiĝis"
 
 #. Android-only toast message which includes amount of space freed using localized number formatting
 #. placeholder {0}: i18n.number( Math.abs(sizeDiffBytes / 1024 / 1024), { notation: 'compact', style: 'unit', unit: 'megabyte', }, )
-#: src/screens/Settings/AboutSettings.tsx:61
+#: src/screens/Settings/AboutSettings.tsx:64
 msgid "Image cache cleared, freed {0}"
 msgstr "La bilda kaŝmemoro forvisiĝis, {0} liberiĝis"
 
@@ -8107,6 +8189,10 @@ msgstr "Malĝusta uzantnomo aŭ pasvorto"
 msgid "Increment counter"
 msgstr "Alkrementi nombrilon"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:552
+msgid "Inject a fake \"live event\" banner into the Explore screen so the live-events UI can be demoed without a real event."
+msgstr ""
+
 #: src/screens/Login/SetNewPasswordForm.tsx:128
 msgid "Input new password"
 msgstr "Entajpu novan pasvorton"
@@ -8124,9 +8210,14 @@ msgstr ""
 msgid "Interaction limited"
 msgstr "Interago limigita"
 
+#: src/features/customNav/settingsCatalog.tsx:141
 #: src/screens/Moderation/index.tsx:323
 msgid "Interaction settings"
 msgstr "Agordoj pri interagado"
+
+#: src/lib/hooks/useUpdateWidgets.ts:75
+msgid "Interactions"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:457
 msgid "Interactive children"
@@ -8177,7 +8268,7 @@ msgstr "Nevalida kodo de grupa babilejo."
 msgid "Invalid handle. Please try a different one."
 msgstr "Nevalida identigilo. Bonvolu uzi iun alian."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:395
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:407
 msgctxt "toast"
 msgid "Invalid interaction settings."
 msgstr "Nevalidaj agordoj pri interagado."
@@ -8225,7 +8316,7 @@ msgid "Invite code not accepted. Check that you input it correctly and try again
 msgstr "Invita kodo neakceptita. Kontrolu ĉu vi entajpis ĝin ĝuste kaj reprovu."
 
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:346
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:373
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:392
 #: src/view/shell/Drawer.tsx:150
 msgid "Invite friends"
 msgstr "Inviti amikojn"
@@ -8292,6 +8383,11 @@ msgstr "Invitita"
 msgid "Invites, but personal"
 msgstr "Fari individuajn invitojn"
 
+#. Shown to users on iOS 16.0-16.3, who can update to a supported version.
+#: src/components/dialogs/nuxs/IosVersionSunsetAnnouncement.tsx:60
+msgid "iOS update needed to keep receiving app updates"
+msgstr ""
+
 #: src/components/contacts/components/InviteInfo.tsx:47
 msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
 msgstr "Ŝajnas, ke kelkaj el viaj kontaktoj ankoraŭ ne provis trovi vin en Bluesky. Vi povas persone inviti ilin per adaptita mesaĝo, kiun ni provizos."
@@ -8310,7 +8406,7 @@ msgid "It's just you right now! Add more people to your starter pack by searchin
 msgstr "Vi estas sola ĉi-momente! Serĉu pliajn homojn ĉi-supre por aldoni ilin al via startpako."
 
 #. placeholder {0}: videoState.jobId
-#: src/view/com/composer/Composer.tsx:2704
+#: src/view/com/composer/Composer.tsx:2708
 msgid "Job ID: {0}"
 msgstr "Identigilo de tasko: {0}"
 
@@ -8346,6 +8442,10 @@ msgstr "Aliĝpeto nuligita."
 msgid "Join the conversation"
 msgstr "Aliĝi al konversacio"
 
+#: src/components/localization/LocalizationHelpDialog.tsx:60
+msgid "Join the Discord"
+msgstr ""
+
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:61
 msgid "Joined {createdAt}"
 msgstr "Aliĝis je {createdAt}"
@@ -8354,8 +8454,8 @@ msgstr "Aliĝis je {createdAt}"
 msgid "Journalism"
 msgstr "Ĵurnalismo"
 
-#: src/view/com/composer/Composer.tsx:1614
-#: src/view/com/composer/Composer.tsx:1629
+#: src/view/com/composer/Composer.tsx:1615
+#: src/view/com/composer/Composer.tsx:1630
 #: src/view/com/composer/drafts/DraftsButton.tsx:126
 msgid "Keep editing"
 msgstr "Redakti plu"
@@ -8385,8 +8485,8 @@ msgstr "Etikedo aplikita"
 msgid "Label removed"
 msgstr "Etikedo forigita"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:631
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:804
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:806
 msgid "Label reply for algo"
 msgstr "Etikedi respondon por algoritmo"
 
@@ -8405,7 +8505,7 @@ msgid "Labeled by the author."
 msgstr "Etikedita de la afiŝinto."
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:65
-#: src/view/screens/Profile.tsx:267
+#: src/view/screens/Profile.tsx:269
 msgid "Labels"
 msgstr "Etikedoj"
 
@@ -8433,19 +8533,28 @@ msgstr "Horizontala kadro"
 msgid "Language"
 msgstr "Lingvo"
 
-#: src/Navigation.tsx:277
+#: src/Navigation.tsx:284
 msgid "Language Settings"
 msgstr "Lingvaj agordoj"
 
-#: src/screens/Settings/LanguageSettings.tsx:98
-#: src/screens/Settings/Settings.tsx:261
-#: src/screens/Settings/Settings.tsx:264
+#: src/features/customNav/settingsCatalog.tsx:288
+#: src/screens/Settings/LanguageSettings.tsx:101
+#: src/screens/Settings/Settings.tsx:276
+#: src/screens/Settings/Settings.tsx:279
 msgid "Languages"
 msgstr "Lingvoj"
 
 #: src/screens/Settings/AppearanceSettings.tsx:231
 msgid "Larger"
 msgstr "Pli granda"
+
+#: src/lib/hooks/useUpdateWidgets.ts:69
+msgid "Last 30 days"
+msgstr ""
+
+#: src/lib/hooks/useUpdateWidgets.ts:78
+msgid "Last 7 days"
+msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:447
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:180
@@ -8467,11 +8576,6 @@ msgstr "Plej freŝaj"
 #: src/screens/Settings/NavigationBarSettings.tsx:86
 msgid "Launcher shortcuts"
 msgstr ""
-
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:112
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:124
-msgid "Learn more"
-msgstr "Ekscii pli"
 
 #: src/components/verification/VerificationsDialog.tsx:169
 #: src/components/verification/VerifierDialog.tsx:137
@@ -8651,7 +8755,7 @@ msgstr "Ŝati"
 
 #. Accessibility label for the like button when the post has not been liked, verb form followed by number of likes and noun form
 #. placeholder {0}: post.likeCount || 0
-#: src/components/PostControls/index.tsx:260
+#: src/components/PostControls/index.tsx:268
 msgid "Like ({0, plural, one {# like} other {# likes}})"
 msgstr "Ŝati ({0, plural, one {# ŝato} other {# ŝatoj}})"
 
@@ -8664,6 +8768,12 @@ msgstr "Ŝatu 10 afiŝojn"
 msgid "Like 10 posts to train the Discover feed"
 msgstr "Ŝatu 10 afiŝojn por trejni la fluon Malkovri"
 
+#. placeholder {0}: account.handle
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:720
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+msgid "Like as @{0}"
+msgstr ""
+
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:591
 msgid "Like this feed"
 msgstr "Ŝati ĉi tiun fluon"
@@ -8672,8 +8782,13 @@ msgstr "Ŝati ĉi tiun fluon"
 msgid "Like this labeler"
 msgstr "Ŝati ĉi tiun etikedilon"
 
-#: src/Navigation.tsx:370
-#: src/Navigation.tsx:375
+#. placeholder {0}: account.handle
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:561
+msgid "Liked as @{0}"
+msgstr ""
+
+#: src/Navigation.tsx:377
+#: src/Navigation.tsx:382
 msgid "Liked by"
 msgstr "Ŝatata de"
 
@@ -8718,7 +8833,7 @@ msgstr "Ŝatata de {likeCount, plural, one {# uzanto} other {# uzantoj}}"
 #: src/lib/hooks/useNotificationHandler.ts:182
 #: src/screens/Settings/NotificationSettings/index.tsx:162
 #: src/screens/Settings/NotificationSettings/index.tsx:317
-#: src/view/screens/Profile.tsx:273
+#: src/view/screens/Profile.tsx:275
 msgid "Likes"
 msgstr "Ŝatoj"
 
@@ -8783,7 +8898,7 @@ msgstr "Ligiloj montriĝos kiel butonoj sub via sinprezento. Ligiloj al subtenaj
 msgid "Links to these sites show as a green support button."
 msgstr "Ligiloj al ĉi tiuj retejoj montriĝos kiel verdaj subten-butonoj."
 
-#: src/Navigation.tsx:310
+#: src/Navigation.tsx:317
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:50
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:91
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:50
@@ -8887,11 +9002,12 @@ msgctxt "toast"
 msgid "List unmuted"
 msgstr "Listo malsilentigita"
 
-#: src/Navigation.tsx:211
+#: src/features/customNav/catalog.tsx:197
+#: src/lib/hooks/useUpdateWidgets.ts:82
+#: src/Navigation.tsx:218
 #: src/view/screens/Lists.tsx:60
-#: src/view/screens/Profile.tsx:268
-#: src/view/screens/Profile.tsx:276
-#: src/view/shell/desktop/LeftNav.tsx:796
+#: src/view/screens/Profile.tsx:270
+#: src/view/screens/Profile.tsx:278
 #: src/view/shell/Drawer.tsx:690
 msgid "Lists"
 msgstr "Listoj"
@@ -8903,6 +9019,11 @@ msgstr "Listoj ebligas al vi trovi enhavon de viaj plej ŝatataj homoj."
 #: src/components/dms/BlockedByListDialog.tsx:38
 msgid "Lists blocking this user:"
 msgstr "Listoj blokantaj ĉi tiun uzanton:"
+
+#: src/screens/Settings/CountsMetricsSettings.tsx:125
+#: src/screens/Settings/CountsMetricsSettings.tsx:127
+msgid "Lite"
+msgstr ""
 
 #. Badge on a livestream thumbnail while it is streaming. Keep it very short.
 #: src/screens/Atmosphere/ActivityTab/LiveNowRow.tsx:303
@@ -9035,10 +9156,6 @@ msgstr "Ŝargado de agordoj pri interago de afiŝo..."
 msgid "Loading recommended publications"
 msgstr ""
 
-#: src/screens/Atmosphere/DiscoverTab/index.tsx:113
-msgid "Loading recommendations"
-msgstr "Ŝargado de rekomendoj"
-
 #: src/view/com/composer/text-input/mobile/Autocomplete.tsx:60
 msgid "Loading..."
 msgstr "Ŝargado..."
@@ -9050,6 +9167,12 @@ msgstr "Tio enmetas pliajn homojn en ĉi tiun liston"
 #: src/features/followingV2/home/GapRow.tsx:61
 msgid "Loads the posts missing between here and the posts below"
 msgstr "Tio ŝargas la afiŝojn mankantajn inter ĉi tiu punkto kaj la afiŝoj sube"
+
+#: src/features/customNav/catalog.tsx:248
+#: src/Navigation.tsx:655
+#: src/screens/PlaceholderTimelines.tsx:66
+msgid "Local"
+msgstr ""
 
 #: src/screens/Messages/ConversationSettings/index.tsx:575
 msgid "Lock"
@@ -9071,7 +9194,7 @@ msgstr "Ŝlosi ĉi tiun grupan babilejon"
 msgid "Locked"
 msgstr "Ŝlosita"
 
-#: src/Navigation.tsx:400
+#: src/Navigation.tsx:412
 msgid "Log"
 msgstr "Protokolo"
 
@@ -9223,7 +9346,8 @@ msgid "Me"
 msgstr "Mi"
 
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:375
-#: src/view/screens/Profile.tsx:271
+#: src/screens/Search/SearchResults.tsx:107
+#: src/view/screens/Profile.tsx:273
 msgid "Media"
 msgstr "Aŭdvidaĵoj"
 
@@ -9350,7 +9474,7 @@ msgstr "Opcioj de mesaĝo"
 
 #. Share target that opens the iPhone’s Messages app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:184
-#: src/Navigation.tsx:966
+#: src/Navigation.tsx:1004
 msgid "Messages"
 msgstr "Mesaĝoj"
 
@@ -9383,11 +9507,11 @@ msgstr "Mankanta aŭdvidaĵo"
 msgid "Mixed content and sizes"
 msgstr "Miksita enhavo kaj grandoj"
 
-#: src/Navigation.tsx:226
+#: src/Navigation.tsx:233
 msgid "Mod inbox settings"
 msgstr "Agordoj de la kontrol-mesaĝujo"
 
-#: src/Navigation.tsx:216
+#: src/Navigation.tsx:223
 #: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr "Kontrolado"
@@ -9396,7 +9520,8 @@ msgstr "Kontrolado"
 msgid "Moderation details"
 msgstr "Detaloj pri la kontrolo"
 
-#: src/Navigation.tsx:221
+#: src/features/customNav/settingsCatalog.tsx:125
+#: src/Navigation.tsx:228
 #: src/screens/Moderation/index.tsx:291
 #: src/screens/ModerationInbox/index.tsx:98
 #: src/screens/Settings/BetaFeaturesSettings.tsx:358
@@ -9435,11 +9560,12 @@ msgctxt "toast"
 msgid "Moderation list updated"
 msgstr "Kontrol-listo ĝisdatigita"
 
+#: src/features/customNav/settingsCatalog.tsx:149
 #: src/screens/Moderation/index.tsx:353
 msgid "Moderation lists"
 msgstr "Kontrol-listoj"
 
-#: src/Navigation.tsx:241
+#: src/Navigation.tsx:248
 #: src/view/screens/ModerationModlists.tsx:60
 msgid "Moderation Lists"
 msgstr "Kontrol-listoj"
@@ -9453,13 +9579,14 @@ msgstr "Atentigo de la kontrolistoj"
 msgid "moderation settings"
 msgstr "agordoj pri kontrolado"
 
-#: src/Navigation.tsx:385
+#: src/Navigation.tsx:392
 msgid "Moderation states"
 msgstr "Statoj de kontrolado"
 
+#: src/features/customNav/settingsCatalog.tsx:118
 #: src/screens/Moderation/index.tsx:308
-#: src/screens/Settings/Settings.tsx:202
-#: src/screens/Settings/Settings.tsx:213
+#: src/screens/Settings/Settings.tsx:207
+#: src/screens/Settings/Settings.tsx:218
 msgid "Moderation tools"
 msgstr "Iloj de kontrolado"
 
@@ -9543,8 +9670,8 @@ msgstr "Silentigi"
 msgid "Mute {0}"
 msgstr "Silentigi {0}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:753
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:759
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:928
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:934
 #: src/view/com/profile/ProfileMenu.tsx:482
 #: src/view/com/profile/ProfileMenu.tsx:489
 msgid "Mute account"
@@ -9600,13 +9727,13 @@ msgstr "Silentigi ĉi tiun vorton nur ĉe kradvortoj"
 msgid "Mute this word until you unmute it"
 msgstr "Silentigi ĉi tiun vorton ĝis malsilentigo"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:644
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
 msgid "Mute thread"
 msgstr "Silentigi fadenon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:657
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:659
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:834
 msgid "Mute words & tags"
 msgstr "Silentigi vortojn/kradvortojn"
 
@@ -9618,11 +9745,12 @@ msgstr "Silentigu, foriru, aŭ forpelu anojn iam ajn. La babilejo estas via."
 msgid "Muted"
 msgstr "Silentigita"
 
+#: src/features/customNav/settingsCatalog.tsx:157
 #: src/screens/Moderation/index.tsx:368
 msgid "Muted accounts"
 msgstr "Silentigitaj kontoj"
 
-#: src/Navigation.tsx:246
+#: src/Navigation.tsx:253
 #: src/view/screens/ModerationMutedAccounts.tsx:107
 msgid "Muted Accounts"
 msgstr "Silentigitaj kontoj"
@@ -9700,6 +9828,17 @@ msgstr "Tio iras al la sekva ekrano"
 #: src/view/shell/Drawer.tsx:121
 msgid "Navigates to your profile"
 msgstr "Tio iras al via profilo"
+
+#: src/screens/Settings/NavigationBarSettings.tsx:53
+msgid "Navigation"
+msgstr ""
+
+#: src/features/customNav/settingsCatalog.tsx:273
+#: src/Navigation.tsx:490
+#: src/screens/Settings/AppearanceSettings.tsx:249
+#: src/screens/Settings/AppearanceSettings.tsx:252
+msgid "Navigation bar"
+msgstr ""
 
 #: src/components/moderation/ReportDialog/index.tsx:426
 #: src/components/moderation/ReportDialog/index.tsx:442
@@ -9833,14 +9972,14 @@ msgstr "Nova pasvorto"
 #: src/screens/ProfileList/index.tsx:234
 #: src/screens/ProfileList/index.tsx:277
 #: src/view/screens/Feeds.tsx:546
-#: src/view/screens/Profile.tsx:660
+#: src/view/screens/Profile.tsx:662
 msgid "New post"
 msgstr "Nova afiŝo"
 
 #: src/features/followingV2/home/FeedPage.tsx:192
 #: src/screens/Notifications/index.tsx:84
-#: src/view/com/feeds/FeedPage.tsx:191
-#: src/view/shell/desktop/LeftNav.tsx:661
+#: src/view/com/feeds/FeedPage.tsx:194
+#: src/view/shell/desktop/LeftNav.tsx:628
 msgctxt "action"
 msgid "New post"
 msgstr "Nova afiŝo"
@@ -9876,10 +10015,6 @@ msgstr "Nova respondo de {name}"
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:589
 msgid "New reply from <0/>"
 msgstr "Nova respondo de <0/>"
-
-#: src/screens/Settings/BetaFeaturesSettings.tsx:220
-msgid "New share sheet"
-msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:196
 msgid "New Starter Pack"
@@ -9955,10 +10090,6 @@ msgstr "Neniu ago kontraŭ vi"
 msgid "No actions match this filter"
 msgstr "Neniu ago kongruas kun ĉi tiu filtrilo"
 
-#: src/screens/Atmosphere/ActivityTab/index.tsx:110
-msgid "No activity yet."
-msgstr "Ankoraŭ sen aktiveco."
-
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
 msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
 msgstr "Sen reklamoj, sen trudiĝema spurado, sen malveraj logiloj. Bluesky respektas vian tempon kaj atenton."
@@ -9976,9 +10107,9 @@ msgstr "Ankoraŭ estas neniu apo en ĉi tiu kategorio."
 msgid "No author filter"
 msgstr "Sen filtrilo laŭ afiŝinto"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:187
-msgid "No beta features at the moment."
-msgstr "Neniu prov-funkcio ĉi-momente."
+#: src/screens/Settings/BetaFeaturesSettings.tsx:400
+msgid "No banner"
+msgstr ""
 
 #: src/components/contacts/screens/ViewMatches.tsx:689
 msgid "No contacts found"
@@ -10039,7 +10170,7 @@ msgstr "Sen lingva filtrilo"
 
 #: src/components/LikedByList.tsx:90
 #: src/view/com/post-thread/PostLikedBy.tsx:90
-#: src/view/screens/Profile.tsx:592
+#: src/view/screens/Profile.tsx:594
 msgid "No likes yet"
 msgstr "Ankoraŭ neniu ŝato"
 
@@ -10054,7 +10185,7 @@ msgstr ""
 #. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
 #. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
 #: src/components/ProfileCard.tsx:524
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:294
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:313
 msgid "No longer following {0}"
 msgstr "Vi ne plu sekvas {0}"
 
@@ -10067,7 +10198,7 @@ msgstr "Vi ne plu sekvas {name}"
 msgid "No media filter"
 msgstr "Sen aŭdvidaĵa filtrilo"
 
-#: src/view/screens/Profile.tsx:538
+#: src/view/screens/Profile.tsx:540
 msgid "No media yet"
 msgstr "Ankoraŭ neniu aŭdvidaĵo"
 
@@ -10078,11 +10209,6 @@ msgstr "Estas neniu mesaĝo ankoraŭ"
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:24
 msgid "No more doomscrolling junk-filled algorithms. Find feeds that work for you, not against you."
 msgstr "Finiĝis la senfina rulumado en algoritmoj plenaj de rubaĵo! Trovu fluojn, kiuj funkcias por vi, ne kontraŭ vi."
-
-#. Shown only in the rare case where we cannot fully populate the replies feed for a user. "Activity" means posts, replies, reposts, etc. This variant appears after some posts or replies have been shown.
-#: src/components/feeds/RepliesFeedLimited.tsx:15
-msgid "No more posts or replies found in recent activity. Older posts are unavailable at this time."
-msgstr "Oni ne trovis pliajn lastatempajn afiŝojn aŭ respondojn. Pli malnovaj afiŝoj estas nealireblaj ĉi-momente."
 
 #. Shown only in the rare case where we cannot fully populate the replies feed for a user. "Activity" means posts, replies, reposts, etc. This variant appears after some posts or replies have been shown.
 #: src/components/feeds/RepliesFeedLimited.tsx:15
@@ -10153,13 +10279,8 @@ msgstr "Ankoraŭ neniu afiŝo estas ĉi tie. Tuŝetu {bell} la sonorilan piktogr
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
 msgstr "Oni ne trovis lastatempajn afiŝojn aŭ respondojn. Pli malnovaj afiŝoj estas nealireblaj ĉi-momente."
 
-#. Shown only in the rare case where we cannot fully populate the replies feed for a user. "Activity" means posts, replies, reposts, etc. This variant appears when no posts or replies could be shown.
-#: src/components/feeds/RepliesFeedLimited.tsx:21
-msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
-msgstr "Oni ne trovis lastatempajn afiŝojn aŭ respondojn. Pli malnovaj afiŝoj estas nealireblaj ĉi-momente."
-
 #: src/screens/Profile/Sections/Feed.tsx:84
-#: src/view/screens/Profile.tsx:496
+#: src/view/screens/Profile.tsx:498
 msgid "No posts yet"
 msgstr "Ankoraŭ neniu afiŝo"
 
@@ -10176,7 +10297,7 @@ msgstr "Neniu GIF-movbildo estis lastatempe uzata. Elektu unu por vidi ĝin ĉi 
 msgid "No replies to show yet"
 msgstr "Ankoraŭ neniu respondo por montri"
 
-#: src/view/screens/Profile.tsx:523
+#: src/view/screens/Profile.tsx:525
 msgid "No replies yet"
 msgstr "Ankoraŭ neniu respondo"
 
@@ -10230,7 +10351,7 @@ msgstr "Neniuj rezultoj trovitaj por via serĉo kun aplikitaj altnivelaj serĉfi
 msgid "No results."
 msgstr "Neniu trafo."
 
-#: src/view/screens/Profile.tsx:624
+#: src/view/screens/Profile.tsx:626
 msgid "No Starter Packs yet"
 msgstr "Estas neniu startpako ankoraŭ"
 
@@ -10247,7 +10368,7 @@ msgstr "Neniu traduko ricevita de via aparato."
 msgid "No trending topics are available right now."
 msgstr "Neniu furora temo estas alirebla nuntempe."
 
-#: src/view/screens/Profile.tsx:565
+#: src/view/screens/Profile.tsx:567
 msgid "No video posts yet"
 msgstr "Ankoraŭ estas neniu afiŝo kun video"
 
@@ -10306,8 +10427,8 @@ msgstr "Nedisponebla ĉe ĉi tiu platformo."
 msgid "Not followed by anyone you’re following"
 msgstr "Sekvata de neniu el viaj sekvatoj"
 
-#: src/Navigation.tsx:196
-#: src/view/screens/Profile.tsx:154
+#: src/Navigation.tsx:203
+#: src/view/screens/Profile.tsx:155
 msgid "Not Found"
 msgstr "Ne trovita"
 
@@ -10327,6 +10448,10 @@ msgstr "Noto: Bluesky estas parto de la Atmosphere, malfermita publika reto. Ĉi
 msgid "Note: This post is only visible to logged-in users."
 msgstr "Noto: Ĉi tiu afiŝo videblas nur al ensalutintaj uzantoj."
 
+#: src/screens/PlaceholderTimelines.tsx:48
+msgid "Nothing here"
+msgstr ""
+
 #: src/screens/Atmosphere/ActivityTab/index.tsx:344
 msgid "Nothing here yet. Check back soon."
 msgstr ""
@@ -10335,20 +10460,16 @@ msgstr ""
 msgid "Nothing saved yet"
 msgstr "Estas neniu konservaĵo ankoraŭ"
 
-#: src/Navigation.tsx:236
+#: src/Navigation.tsx:243
 #: src/screens/ModerationInbox/Notice.tsx:130
 msgid "Notice"
 msgstr "Atentigo"
 
 #: src/components/dialogs/NotificationSettingsDialog.tsx:72
-#: src/Navigation.tsx:525
-#: src/Navigation.tsx:612
+#: src/Navigation.tsx:553
+#: src/Navigation.tsx:640
 #: src/screens/Notifications/index.tsx:662
 msgid "Notification settings"
-msgstr "Agordoj pri sciigoj"
-
-#: src/screens/Settings/NotificationSettings/index.tsx:128
-msgid "Notification Settings"
 msgstr "Agordoj pri sciigoj"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:128
@@ -10360,16 +10481,16 @@ msgstr "Sciigaj agordoj"
 msgid "Notification sounds"
 msgstr "Sonoj por sciigoj"
 
-#: src/Navigation.tsx:607
-#: src/Navigation.tsx:961
+#: src/features/customNav/catalog.tsx:166
+#: src/features/customNav/settingsCatalog.tsx:181
+#: src/Navigation.tsx:635
+#: src/Navigation.tsx:999
 #: src/screens/Messages/Settings.tsx:255
 #: src/screens/Notifications/ActivityList.tsx:29
 #: src/screens/Notifications/index.tsx:656
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:93
-#: src/screens/Settings/Settings.tsx:219
-#: src/screens/Settings/Settings.tsx:222
-#: src/view/shell/bottom-bar/BottomBar.tsx:283
-#: src/view/shell/desktop/LeftNav.tsx:752
+#: src/screens/Settings/Settings.tsx:224
+#: src/screens/Settings/Settings.tsx:227
 #: src/view/shell/Drawer.tsx:620
 msgid "Notifications"
 msgstr "Sciigoj"
@@ -10401,7 +10522,7 @@ msgid "Oh no!"
 msgstr "Ho ve!"
 
 #. Confirm button text.
-#: src/components/contacts/screens/GetContacts.tsx:319
+#: src/components/contacts/screens/GetContacts.tsx:337
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:246
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:44
 #: src/screens/Settings/AppIconSettings/index.tsx:46
@@ -10442,15 +10563,11 @@ msgstr ""
 msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 msgstr "Ĉe Bluesky, ĉi tio signifas ke viaj afiŝoj aperos en la fluo Malkovri nur al viaj sekvantoj. Aliaj apoj povas elekti uzi ĉi tiun preferon en siaj propraj algoritmaj rekomendoj."
 
-#: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:58
-msgid "On this screen, you can discover apps, explore what people are making, and keep up with people you follow."
-msgstr ""
-
 #: src/components/StarterPack/QrCode.tsx:78
 msgid "on<0><1/><2><3/></2></0>"
 msgstr "ĉe<0><1/><2><3/></2></0>"
 
-#: src/screens/Settings/Settings.tsx:420
+#: src/screens/Settings/Settings.tsx:439
 msgid "Onboarding reset"
 msgstr "Rekomenci la enregistriĝon"
 
@@ -10472,11 +10589,11 @@ msgstr "Unu el la elektitaj ricevontoj ne permesas grupajn babilejojn."
 msgid "One of the selected recipients has blocked you and cannot be messaged."
 msgstr "Unu el la elektitaj ricevontoj blokis vin kaj nemesaĝeblas."
 
-#: src/view/com/composer/Composer.tsx:1003
+#: src/view/com/composer/Composer.tsx:1004
 msgid "One or more GIFs is missing alt text."
 msgstr "Al unu aŭ pli da GIF-movbildoj mankas alternativa teksto."
 
-#: src/view/com/composer/Composer.tsx:1000
+#: src/view/com/composer/Composer.tsx:1001
 msgid "One or more images is missing alt text."
 msgstr "Al unu aŭ pli el viaj bildoj mankas alternativa teksto."
 
@@ -10488,11 +10605,11 @@ msgstr "Unu aŭ pli el viaj elektitaj dosieroj ne estas subtenata(j)."
 msgid "One or more of your selected files are too large. Maximum size is {VIDEO_MAX_SIZE_MB} MB."
 msgstr "Unu aŭ pli el viaj elektitaj dosieroj estas tro grandaj. Maksimuma grando estas {VIDEO_MAX_SIZE_MB} MB."
 
-#: src/view/com/composer/Composer.tsx:802
+#: src/view/com/composer/Composer.tsx:803
 msgid "One or more posts are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
 msgstr "Unu aŭ pli el viaj afiŝoj tro longas por konservi ilin kiel malneto(j)n. La maksimuma nombro da signoj estas {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {# signo.} other {# signoj.}}"
 
-#: src/view/com/composer/Composer.tsx:1010
+#: src/view/com/composer/Composer.tsx:1011
 msgid "One or more videos is missing alt text."
 msgstr "Al unu aŭ pli el viaj videoj mankas alternativa teksto."
 
@@ -10586,7 +10703,7 @@ msgstr "Ve, ĉi tiu profilo ne ekzistas. Provu skani alian."
 #: src/components/StarterPack/ProfileStarterPacks.tsx:368
 #: src/screens/Settings/AppPasswords.tsx:60
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:108
-#: src/view/screens/Profile.tsx:154
+#: src/view/screens/Profile.tsx:155
 msgid "Oops!"
 msgstr "Ups!"
 
@@ -10644,7 +10761,7 @@ msgid "Open drawer menu"
 msgstr "Malfermi flankmenuon"
 
 #: src/screens/Messages/components/MessageComposer.tsx:268
-#: src/view/com/composer/Composer.tsx:2331
+#: src/view/com/composer/Composer.tsx:2335
 msgid "Open emoji picker"
 msgstr "Malfermi emoĝi-elektilon"
 
@@ -10685,8 +10802,8 @@ msgstr "Malfermi grupan babilejon"
 msgid "Open group chat settings"
 msgstr "Malfermi la agordojn de grupa babilejo"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:561
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:567
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:676
 msgid "Open in Google Translate"
 msgstr "Malfermi en la Google-tradukilo"
 
@@ -10728,9 +10845,14 @@ msgstr "Malfermi tujelsendon: {title}, tujelsendante"
 msgid "Open message options"
 msgstr "Malfermi opciojn de mesaĝoj"
 
-#: src/screens/Settings/Settings.tsx:493
+#: src/screens/Settings/Settings.tsx:512
 msgid "Open moderation debug page"
 msgstr "Malfermi la paĝon de sencimigo por kontrolado"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:422
+#: src/screens/Settings/BetaFeaturesSettings.tsx:427
+msgid "Open moderation inbox"
+msgstr ""
 
 #: src/screens/Moderation/index.tsx:334
 msgid "Open muted words and tags settings"
@@ -10787,13 +10909,21 @@ msgstr "Malfermi startpakon"
 msgid "Open Starter Pack menu"
 msgstr "Malfermi menuon de startpako"
 
-#: src/screens/Settings/Settings.tsx:486
+#: src/screens/Settings/Settings.tsx:505
 msgid "Open storybook page"
 msgstr "Malfermi la historiopaĝon"
 
-#: src/screens/Settings/Settings.tsx:471
+#: src/screens/Settings/Settings.tsx:490
 msgid "Open system log"
 msgstr "Malfermi sisteman protokolon"
+
+#: src/lib/hooks/useUpdateWidgets.ts:79
+msgid "Open the app to load interactions"
+msgstr ""
+
+#: src/lib/hooks/useUpdateWidgets.ts:94
+msgid "Open the app to load stats"
+msgstr ""
 
 #: src/components/intents/GroupChatJoinDialog.tsx:448
 msgid "Open this group chat"
@@ -10824,10 +10954,6 @@ msgstr "Tio malfermas dialogujon por elekti, kiu povas interagi kun ĉi tiu afi�
 
 #: src/screens/Atmosphere/index.tsx:107
 msgid "Opens a dialog with more information about the Atmosphere"
-msgstr "Tio malfermas dialogon kun pliaj informoj pri la Atmosphere"
-
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:113
-msgid "Opens a dialog with more information about the Atmosphere"
 msgstr "Malfermas dialogon kun pliaj informoj pri la Atmosphere"
 
 #: src/features/inviteFriends/components/ThemePicker.tsx:40
@@ -10835,10 +10961,6 @@ msgid "Opens a list of color themes for the QR card"
 msgstr "Tio malfermas liston de koloraj etosoj por la QR-karto"
 
 #: src/components/ShareDialog/ShareSheet.tsx:439
-msgid "Opens a list of people and chats to send it to"
-msgstr "Tio malfermas liston de homoj kaj babilejoj al kiuj sendi ĝin"
-
-#: src/components/ShareDialog/ShareSheet.tsx:346
 msgid "Opens a list of people and chats to send it to"
 msgstr ""
 
@@ -10895,7 +11017,7 @@ msgstr "Tio malfermas procezon de ensalutado al via ekzistanta Bluesky-konto"
 msgid "Opens full image"
 msgstr "Tio malfermas la tutan bildon"
 
-#: src/screens/Settings/Settings.tsx:278
+#: src/screens/Settings/Settings.tsx:293
 msgid "Opens helpdesk in browser"
 msgstr "Tio malfermas la helpocentron en retumilo"
 
@@ -10932,12 +11054,6 @@ msgstr "Tio malfermas dialogujon de la elektilo de movbildoj"
 #: src/view/shell/Drawer.tsx:151
 msgid "Opens the invite friends sheet to share your profile"
 msgstr "Malfermas la folion pri inviti amikojn por kunhavigi vian profilon"
-
-#. Accessibility hint for a card that opens a photo gallery in a dialog (a popup window) rather than navigating away.
-#: src/screens/Atmosphere/ActivityTab/components/GalleryCard.tsx:63
-#: src/screens/Atmosphere/components/PhotoCard.tsx:82
-msgid "Opens the photos in a dialog"
-msgstr "Malfermas la fotojn en dialogujo"
 
 #: src/view/com/feeds/ComposerPrompt.tsx:162
 msgid "Opens the post composer"
@@ -11127,10 +11243,6 @@ msgstr "La pasvorto devas esti almenaŭ 8 signojn longa."
 msgid "Password successfully reset. Please sign in with your new password."
 msgstr "Pasvorto sukcese restarigita. Bonvolu ensaluti per via nova pasvorto."
 
-#: src/screens/Settings/components/ChangePasswordDialog.tsx:143
-msgid "Password successfully reset. Please sign in with your new password."
-msgstr "Pasvorto sukcese restarigita. Bonvolu ensaluti per via nova pasvorto."
-
 #: src/screens/Login/index.tsx:206
 msgid "Password updated"
 msgstr "Pasvorto ĝisdatigita"
@@ -11163,7 +11275,7 @@ msgid "PDSls links in post menu"
 msgstr ""
 
 #: src/screens/ProfileList/index.tsx:164
-#: src/screens/Search/SearchResults.tsx:102
+#: src/screens/Search/SearchResults.tsx:120
 #: src/screens/StarterPack/StarterPackScreen.tsx:193
 msgid "People"
 msgstr "Homoj"
@@ -11177,12 +11289,12 @@ msgid "People {ownerName} follows can request to join"
 msgstr "Homoj, kiujn {ownerName} sekvas, povas peti aliĝi"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:297
+#: src/Navigation.tsx:304
 msgid "People followed by @{0}"
 msgstr "Homoj sekvataj de @{0}"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:290
+#: src/Navigation.tsx:297
 msgid "People following @{0}"
 msgstr "Homoj sekvantaj @{0}"
 
@@ -11228,6 +11340,10 @@ msgstr "Viaj sekvatoj"
 msgid "People you mention"
 msgstr "Homoj, kiujn vi menciis"
 
+#: src/lib/media/save-video.ts:130
+msgid "Permission to access your media library was denied. Please enable it in your system settings."
+msgstr ""
+
 #: src/lib/media/save-image.ios.ts:25
 #: src/lib/media/save-image.ts:69
 msgid "Permission to access your photo library was denied. Please enable it in your system settings."
@@ -11254,30 +11370,17 @@ msgstr "Telefon-numero"
 msgid "Phone number verified"
 msgstr "Telefon-numero konfirmita"
 
-#: src/screens/Atmosphere/components/AppCard/appCategories.ts:10
-msgid "Photo"
-msgstr "Bildo"
-
-#. Accessibility label for a photo that has no description. {position} is its 1-based number in the gallery and {total} is how many photos the gallery has.
-#: src/components/atmosphere/Gallery/GalleryCard.tsx:222
-msgid "Photo {position} of {total}"
-msgstr "{position}-a bildo el {total}"
-
-#: src/components/atmosphere/AtmosphereCardMenu.tsx:165
-msgid "Photo options"
-msgstr "Opcioj de bildo"
-
 #: src/lib/hooks/useUpdateWidgets.ts:72
-#: src/screens/Atmosphere/components/appCategories.ts:10
+#: src/screens/Atmosphere/components/AppCard/appCategories.ts:10
 msgid "Photo"
 msgstr "Foto"
 
 #. Accessibility label for a photo that has no description. {position} is its 1-based number in the gallery and {total} is how many photos the gallery has.
-#: src/screens/Atmosphere/components/PhotoDialog/PhotoDialogGallery.tsx:57
+#: src/components/atmosphere/Gallery/GalleryCard.tsx:222
 msgid "Photo {position} of {total}"
 msgstr "{position}-a foto el {total}"
 
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:149
+#: src/components/atmosphere/AtmosphereCardMenu.tsx:165
 msgid "Photo options"
 msgstr "Opcioj de foto"
 
@@ -11285,11 +11388,6 @@ msgstr "Opcioj de foto"
 #: src/screens/Atmosphere/ActivityTab/__tests__/RecommendedEyebrow.test.tsx:81
 msgid "Photography"
 msgstr "Fotografio"
-
-#. Accessibility label for a dialog (a popup window) showing a photo gallery. {title} is the gallery title, written by its author.
-#: src/screens/Atmosphere/components/PhotoDialog/index.tsx:57
-msgid "Photos: {title}"
-msgstr "Fotoj: {title}"
 
 #: src/features/inviteFriends/components/ThemePicker.tsx:39
 msgid "Pick a color theme"
@@ -11315,8 +11413,8 @@ msgstr "Alpingli al ĉefpaĝo"
 msgid "Pin to Home"
 msgstr "Alpingli al Ĉefpaĝo"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:520
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:525
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
 msgid "Pin to your profile"
 msgstr "Alpingli al via profilo"
 
@@ -11329,6 +11427,10 @@ msgstr "Alpinglita"
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:182
 msgid "Pinned {0} to Home"
 msgstr "{0} alpinglita al Ĉefpaĝo"
+
+#: src/lib/hooks/useUpdateWidgets.ts:80
+msgid "Pinned feeds"
+msgstr ""
 
 #: src/screens/SavedFeeds.tsx:156
 #: src/screens/SavedFeeds.tsx:354
@@ -11585,7 +11687,7 @@ msgstr "Vertikalaj, kvadrataj kaj horizontalaj kadroj kiel idaj elementoj. La ka
 msgid "Post"
 msgstr "Afiŝi"
 
-#: src/view/com/composer/Composer.tsx:1973
+#: src/view/com/composer/Composer.tsx:1977
 msgctxt "action"
 msgid "Post"
 msgstr "Afiŝi"
@@ -11601,13 +11703,13 @@ msgctxt "post-number-in-thread"
 msgid "Post {index} of {count}"
 msgstr "{index}-a afiŝo el {count}"
 
-#: src/view/screens/Profile.tsx:542
-#: src/view/screens/Profile.tsx:543
+#: src/view/screens/Profile.tsx:544
+#: src/view/screens/Profile.tsx:545
 msgid "Post a photo"
 msgstr "Afiŝi bildon"
 
-#: src/view/screens/Profile.tsx:569
-#: src/view/screens/Profile.tsx:570
+#: src/view/screens/Profile.tsx:571
+#: src/view/screens/Profile.tsx:572
 msgid "Post a video"
 msgstr "Afiŝi videon"
 
@@ -11617,12 +11719,12 @@ msgctxt "notifications tab"
 msgid "Post alerts"
 msgstr "Sciigoj pri afiŝoj"
 
-#: src/view/com/composer/Composer.tsx:1971
+#: src/view/com/composer/Composer.tsx:1973
 msgctxt "action"
 msgid "Post All"
 msgstr "Afiŝi ĉiujn"
 
-#: src/view/com/composer/Composer.tsx:1628
+#: src/view/com/composer/Composer.tsx:1629
 msgid "Post anyway"
 msgstr "Afiŝi malgraŭ tio"
 
@@ -11642,10 +11744,10 @@ msgstr "Afiŝo de {authorName}"
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
 #: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:323
-#: src/Navigation.tsx:345
+#: src/Navigation.tsx:330
 #: src/Navigation.tsx:352
 #: src/Navigation.tsx:359
+#: src/Navigation.tsx:366
 msgid "Post by @{0}"
 msgstr "Afiŝo de @{0}"
 
@@ -11655,7 +11757,7 @@ msgstr "Afiŝo de @{0}"
 msgid "Post by @{0} on Bluesky"
 msgstr "Afiŝo de @{0} ĉe Bluesky"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:215
 msgctxt "toast"
 msgid "Post deleted"
 msgstr "Afiŝo forigita"
@@ -11685,7 +11787,7 @@ msgstr "Afiŝo kaŝita de vi"
 msgid "Post interaction settings"
 msgstr "Interagaj agordoj de afiŝo"
 
-#: src/Navigation.tsx:257
+#: src/Navigation.tsx:264
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Post Interaction Settings"
 msgstr "Interagaj agordoj de afiŝo"
@@ -11752,10 +11854,6 @@ msgstr "Afiŝita je {0}"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/BskyRecordSnapshotPreview.tsx:115
 msgid "Posted {date}"
-msgstr "Afiŝita je {date}"
-
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/BskyRecordSnapshotPreview.tsx:115
-msgid "Posted {date}"
 msgstr ""
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:254
@@ -11763,7 +11861,7 @@ msgstr ""
 #: src/screens/ProfileList/index.tsx:164
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:216
 #: src/screens/StarterPack/StarterPackScreen.tsx:195
-#: src/view/screens/Profile.tsx:269
+#: src/view/screens/Profile.tsx:271
 msgid "Posts"
 msgstr "Afiŝoj"
 
@@ -11786,16 +11884,6 @@ msgstr "Eventuale misgvida ligilo"
 #: src/components/dialogs/LinkWarning.tsx:82
 msgid "Potentially misleading link warning"
 msgstr "Averto pri eventuale misgvida ligilo"
-
-#. Shown right before the Grain logo, as in "Powered by Grain". Grain is a photo-sharing app built on the AT Protocol.
-#: src/screens/Atmosphere/components/PhotoDialog/index.tsx:113
-msgid "Powered by"
-msgstr "Funkciigita de"
-
-#. placeholder {0}: articlePublisher.name
-#: src/components/atmosphere/SiteStandard/Publication.tsx:214
-msgid "Powered by {0}"
-msgstr "Funkciigita de {0}"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:301
 msgid "Preferred language"
@@ -11851,13 +11939,14 @@ msgstr "Ĉefa lingvo"
 msgid "Privacy"
 msgstr "Privateco"
 
-#: src/screens/Settings/Settings.tsx:194
-#: src/screens/Settings/Settings.tsx:197
+#: src/features/customNav/settingsCatalog.tsx:95
+#: src/screens/Settings/Settings.tsx:199
+#: src/screens/Settings/Settings.tsx:202
 msgid "Privacy and security"
 msgstr "Privateco kaj sekureco"
 
-#: src/Navigation.tsx:502
-#: src/Navigation.tsx:510
+#: src/Navigation.tsx:530
+#: src/Navigation.tsx:538
 #: src/screens/Settings/ActivityPrivacySettings.tsx:41
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:47
 msgid "Privacy and Security"
@@ -11870,9 +11959,9 @@ msgstr "Agordoj de privateco kaj sekureco"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
-#: src/Navigation.tsx:410
-#: src/screens/Settings/AboutSettings.tsx:103
-#: src/screens/Settings/AboutSettings.tsx:106
+#: src/Navigation.tsx:422
+#: src/screens/Settings/AboutSettings.tsx:114
+#: src/screens/Settings/AboutSettings.tsx:117
 #: src/view/screens/PrivacyPolicy.tsx:25
 #: src/view/shell/Drawer.tsx:885
 #: src/view/shell/Drawer.tsx:886
@@ -11883,11 +11972,11 @@ msgstr "Regularo pri privateco"
 msgid "Privacy violation of a minor"
 msgstr "Malobservo de la privateco de neplenaĝulo"
 
-#: src/view/com/composer/Composer.tsx:2757
+#: src/view/com/composer/Composer.tsx:2761
 msgid "Processing GIF..."
 msgstr "Traktado de GIF-movbildo..."
 
-#: src/view/com/composer/Composer.tsx:2759
+#: src/view/com/composer/Composer.tsx:2763
 msgid "Processing video..."
 msgstr "Traktado de video..."
 
@@ -11903,8 +11992,7 @@ msgstr "Adaptilo de produkt-bildo"
 msgid "profile"
 msgstr "profilo"
 
-#: src/view/shell/bottom-bar/BottomBar.tsx:326
-#: src/view/shell/desktop/LeftNav.tsx:812
+#: src/features/customNav/catalog.tsx:177
 #: src/view/shell/Drawer.tsx:120
 #: src/view/shell/Drawer.tsx:741
 msgid "Profile"
@@ -11942,6 +12030,10 @@ msgstr "Reklamado aŭ vendado de malpermesitaj aĵoj kaj servoj"
 msgid "Pronouns"
 msgstr "Pronomoj"
 
+#: src/components/TranslatorBadge.tsx:48
+msgid "Proofreader"
+msgstr ""
+
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:163
 msgid "Psst! You can edit who can interact with this post."
@@ -11970,22 +12062,22 @@ msgid "Publication: {0}"
 msgstr ""
 
 #. Accessibility label for button to publish a single post
-#: src/view/com/composer/Composer.tsx:1957
+#: src/view/com/composer/Composer.tsx:1959
 msgid "Publish post"
 msgstr "Publikigi afiŝon"
 
 #. Accessibility label for button to publish multiple posts in a thread
-#: src/view/com/composer/Composer.tsx:1952
+#: src/view/com/composer/Composer.tsx:1954
 msgid "Publish posts"
 msgstr "Publikigi afiŝojn"
 
 #. Accessibility label for button to publish multiple replies in a thread
-#: src/view/com/composer/Composer.tsx:1941
+#: src/view/com/composer/Composer.tsx:1943
 msgid "Publish replies"
 msgstr "Publikigi respondojn"
 
 #. Accessibility label for button to publish a single reply
-#: src/view/com/composer/Composer.tsx:1946
+#: src/view/com/composer/Composer.tsx:1948
 msgid "Publish reply"
 msgstr "Publikigi respondon"
 
@@ -12027,11 +12119,11 @@ msgstr "QR-kodo konservita en via bildbiblioteko!"
 msgid "Quote post"
 msgstr "Citi afiŝon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:357
 msgid "Quote post was re-attached"
 msgstr "La citaĵo estis religita"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:344
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:356
 msgid "Quote post was successfully detached"
 msgstr "La citaĵo estis sukcese malligita"
 
@@ -12062,8 +12154,8 @@ msgstr "Vi transpasis la limon de operacioj. Vi provis ŝanĝi vian identigilon 
 msgid "Rate limit exceeded. Please try again later."
 msgstr "Vi transpasis la limon de petoj. Bonvolu reprovi poste."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:713
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:723
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:888
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:898
 msgid "Re-attach quote"
 msgstr "Religi citaĵon"
 
@@ -12273,7 +12365,7 @@ msgstr "Reŝargi atentigon"
 #: src/screens/Messages/ConversationSettings/Member.tsx:162
 #: src/screens/Messages/ConversationSettings/prompts.tsx:170
 #: src/screens/Moderation/index.tsx:528
-#: src/screens/Settings/Settings.tsx:706
+#: src/screens/Settings/Settings.tsx:778
 #: src/view/com/posts/PostFeedErrorMessage.tsx:219
 msgid "Remove"
 msgstr "Forigi"
@@ -12303,8 +12395,8 @@ msgstr ""
 msgid "Remove {q}"
 msgstr "Forigi {q}"
 
-#: src/screens/Settings/Settings.tsx:687
-#: src/screens/Settings/Settings.tsx:690
+#: src/screens/Settings/Settings.tsx:759
+#: src/screens/Settings/Settings.tsx:762
 msgid "Remove account"
 msgstr "Forigi konton"
 
@@ -12373,7 +12465,7 @@ msgstr "Forigi el babilejo"
 msgid "Remove from my feeds"
 msgstr "Forigi el miaj fluoj"
 
-#: src/screens/Settings/Settings.tsx:700
+#: src/screens/Settings/Settings.tsx:772
 msgid "Remove from quick access?"
 msgstr "Ĉu vi volas forigi el la rapidatingo?"
 
@@ -12551,6 +12643,10 @@ msgstr "Reordigi {0}"
 msgid "Replace with Discover"
 msgstr "Anstataŭigi per la fluo Malkovri"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:211
+msgid "Replaces Home with Bluesky’s in-development version. Your place in the Following feed is saved between sessions, and new posts wait above you until you’re ready. Android and iOS only."
+msgstr ""
+
 #. In a notification, someone replied to another person’s post. {subject} is that person’s name, followed by a preview of their post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:253
 msgid "replied to <0>{subject}</0>: {previewNode}"
@@ -12604,10 +12700,11 @@ msgstr "Koncerna mesaĝo, tuŝetu por rulumi al ĝi"
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:271
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:283
 #: src/lib/hooks/useNotificationHandler.ts:196
+#: src/lib/hooks/useUpdateWidgets.ts:76
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:218
 #: src/screens/Settings/NotificationSettings/index.tsx:184
 #: src/screens/Settings/NotificationSettings/index.tsx:333
-#: src/view/screens/Profile.tsx:270
+#: src/view/screens/Profile.tsx:272
 msgid "Replies"
 msgstr "Respondoj"
 
@@ -12631,14 +12728,14 @@ msgstr "La respondoj por ĉi tiu afiŝo estis malebligitaj."
 msgid "Reply"
 msgstr "Respondi"
 
-#: src/view/com/composer/Composer.tsx:1969
+#: src/view/com/composer/Composer.tsx:1971
 msgctxt "action"
 msgid "Reply"
 msgstr "Respondi"
 
 #. Accessibility label for the reply button, verb form followed by number of replies and noun form
 #. placeholder {0}: post.replyCount || 0
-#: src/components/PostControls/index.tsx:216
+#: src/components/PostControls/index.tsx:218
 msgid "Reply ({0, plural, one {# reply} other {# replies}})"
 msgstr "Respondi ({0, plural, one {# respondo} other {# respondoj}})"
 
@@ -12668,12 +12765,12 @@ msgstr "Respondi al {handle}"
 msgid "Reply to {parentName}"
 msgstr "Respondi al {parentName}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:383
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:395
 msgctxt "toast"
 msgid "Reply visibility updated"
 msgstr "La videbleco de respondoj ĝisdatiĝis"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:382
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:394
 msgid "Reply was successfully hidden"
 msgstr "Vi sukcese kaŝis respondon"
 
@@ -12742,8 +12839,8 @@ msgstr "Denunci mesaĝon"
 msgid "Report photo"
 msgstr "Denunci bildon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:954
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:956
 msgid "Report post"
 msgstr "Denunci afiŝon"
 
@@ -12875,6 +12972,11 @@ msgctxt "Toast after reposting"
 msgid "Reposted"
 msgstr "Reafiŝita"
 
+#. placeholder {0}: account.handle
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:583
+msgid "Reposted as @{0}"
+msgstr ""
+
 #: src/screens/Post/PostRepostedBy.tsx:33
 msgid "Reposted By"
 msgstr "Reafiŝita de"
@@ -12890,6 +12992,7 @@ msgid "Reposted by you"
 msgstr "Reafiŝita de vi"
 
 #: src/lib/hooks/useNotificationHandler.ts:189
+#: src/lib/hooks/useUpdateWidgets.ts:77
 #: src/screens/Settings/NotificationSettings/index.tsx:217
 #: src/screens/Settings/NotificationSettings/index.tsx:358
 msgid "Reposts"
@@ -12950,7 +13053,7 @@ msgstr "Aliĝpeto sendita"
 msgid "Requests"
 msgstr "Petoj"
 
-#: src/Navigation.tsx:591
+#: src/Navigation.tsx:619
 #: src/screens/Messages/JoinRequests.tsx:57
 #: src/screens/Messages/JoinRequests.tsx:429
 msgid "Requests to join"
@@ -13010,8 +13113,8 @@ msgstr "Resendi retmesaĝon"
 msgid "Resend Verification Email"
 msgstr "Resendi konfirman retmesaĝon"
 
-#: src/screens/Settings/Settings.tsx:522
-#: src/screens/Settings/Settings.tsx:524
+#: src/screens/Settings/Settings.tsx:541
+#: src/screens/Settings/Settings.tsx:543
 msgid "Reset activity subscription nudge"
 msgstr "Restarigi la sciigon de abono pri agado"
 
@@ -13019,14 +13122,24 @@ msgstr "Restarigi la sciigon de abono pri agado"
 msgid "Reset code"
 msgstr "Restariga kodo"
 
-#: src/screens/Settings/Settings.tsx:507
-#: src/screens/Settings/Settings.tsx:509
+#: src/screens/Settings/Settings.tsx:526
+#: src/screens/Settings/Settings.tsx:528
 msgid "Reset onboarding state"
 msgstr "Restarigi staton de la enregistriĝo"
 
 #: src/screens/Login/ForgotPasswordForm.tsx:81
 msgid "Reset password"
 msgstr "Restarigi pasvorton"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:432
+#: src/screens/Settings/BetaFeaturesSettings.tsx:440
+msgid "Reset sample data"
+msgstr ""
+
+#: src/screens/Settings/NavigationBarSettings.tsx:183
+#: src/screens/Settings/NavigationBarSettings.tsx:187
+msgid "Reset to default"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:407
 msgid "Reset your password by sending a code to your email"
@@ -13157,6 +13270,10 @@ msgstr "Reviziita, neniu ago farita"
 msgid "Sad GIFs"
 msgstr "GIF-movbildoj pri malĝojo"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:437
+msgid "Sample data reset"
+msgstr ""
+
 #. Share menu toggle that adds the post to saved posts
 #: src/components/dialogs/BirthDateSettings.tsx:200
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:319
@@ -13199,22 +13316,22 @@ msgstr "Konservi naskiĝdaton"
 #: src/screens/SavedFeeds.tsx:130
 #: src/screens/SavedFeeds.tsx:322
 #: src/screens/SavedFeeds.tsx:328
-#: src/view/com/composer/Composer.tsx:1609
+#: src/view/com/composer/Composer.tsx:1610
 #: src/view/com/composer/drafts/DraftsButton.tsx:121
 msgid "Save changes"
 msgstr "Konservi ŝanĝojn"
 
-#: src/view/com/composer/Composer.tsx:1581
+#: src/view/com/composer/Composer.tsx:1582
 #: src/view/com/composer/drafts/DraftsButton.tsx:89
 msgid "Save changes?"
 msgstr "Ĉu vi volas konservi ŝanĝojn?"
 
-#: src/view/com/composer/Composer.tsx:1609
+#: src/view/com/composer/Composer.tsx:1610
 #: src/view/com/composer/drafts/DraftsButton.tsx:121
 msgid "Save draft"
 msgstr "Konservi malneton"
 
-#: src/view/com/composer/Composer.tsx:1583
+#: src/view/com/composer/Composer.tsx:1584
 #: src/view/com/composer/drafts/DraftsButton.tsx:91
 msgid "Save draft?"
 msgstr "Ĉu vi volas konservi malneton?"
@@ -13259,7 +13376,7 @@ msgstr "Konservu vian pozicion en la fluo Sekvatoj inter seancoj. Novaj afiŝoj 
 msgid "Saved"
 msgstr "Konservaĵoj"
 
-#: src/view/shell/desktop/LeftNav.tsx:804
+#: src/features/customNav/catalog.tsx:205
 #: src/view/shell/Drawer.tsx:716
 msgctxt "link to bookmarks screen"
 msgid "Saved"
@@ -13271,7 +13388,7 @@ msgid "Saved Feeds"
 msgstr "Konservitaj fluoj"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:651
+#: src/Navigation.tsx:689
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Posts"
 msgstr "Konservitaj afiŝoj"
@@ -13307,7 +13424,7 @@ msgstr "Skani"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:86
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
-#: src/Navigation.tsx:390
+#: src/Navigation.tsx:397
 msgid "Scan QR code"
 msgstr "Skani QR-kodon"
 
@@ -13345,16 +13462,15 @@ msgstr "Rulumi al la supro"
 #: src/features/customNav/catalog.tsx:144
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:218
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:224
-#: src/screens/Search/Shell.tsx:573
-#: src/screens/Search/Shell.tsx:636
-#: src/screens/Search/Shell.tsx:778
-#: src/view/shell/bottom-bar/BottomBar.tsx:220
+#: src/screens/Search/Shell.tsx:577
+#: src/screens/Search/Shell.tsx:640
+#: src/screens/Search/Shell.tsx:782
 msgid "Search"
 msgstr "Serĉi"
 
 #. placeholder {0}: profile.handle
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:316
+#: src/Navigation.tsx:323
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s posts"
 msgstr "Serĉi afiŝojn de @{0}"
@@ -13365,11 +13481,6 @@ msgstr "Serĉi laŭ nomo aŭ intereso"
 
 #: src/components/ShareDialog/ShareSheet.tsx:438
 #: src/components/ShareDialog/ShareSheet.tsx:457
-msgid "Search chats"
-msgstr "Traserĉi babilejojn"
-
-#: src/components/ShareDialog/ShareSheet.tsx:345
-#: src/components/ShareDialog/ShareSheet.tsx:364
 msgid "Search chats"
 msgstr "Traserĉi babilejojn"
 
@@ -13507,7 +13618,6 @@ msgstr "Vidi laborpostenojn ĉe Bluesky"
 #: src/components/FeedInterstitials.tsx:555
 #: src/components/interstitials/FeedTrendingTopics.tsx:117
 #: src/components/moderation/BlockDialog.tsx:198
-#: src/screens/Atmosphere/components/ExploreSectionHeader.tsx:49
 #: src/view/shell/desktop/SidebarTrendingTopics.tsx:83
 msgid "See more"
 msgstr "Vidi pli"
@@ -13746,8 +13856,8 @@ msgstr "Sendi retmesaĝon"
 
 #: src/components/SendErrorReportDialog.tsx:60
 #: src/components/SendErrorReportDialog.tsx:64
-#: src/screens/Settings/AboutSettings.tsx:126
-#: src/screens/Settings/AboutSettings.tsx:129
+#: src/screens/Settings/AboutSettings.tsx:137
+#: src/screens/Settings/AboutSettings.tsx:140
 msgid "Send error report"
 msgstr "Sendi denuncon pri eraro"
 
@@ -13848,9 +13958,10 @@ msgstr "Agordu vian gastigan provizanton permane"
 msgid "Sets email for password reset"
 msgstr "Tio agordas retpoŝtadreson por restarigi pasvorton"
 
-#: src/Navigation.tsx:272
-#: src/screens/Settings/Settings.tsx:111
-#: src/view/shell/desktop/LeftNav.tsx:820
+#: src/features/customNav/catalog.tsx:214
+#: src/Navigation.tsx:279
+#: src/screens/Settings/NavigationBarSettings.tsx:173
+#: src/screens/Settings/Settings.tsx:116
 #: src/view/shell/Drawer.tsx:767
 msgid "Settings"
 msgstr "Agordoj"
@@ -13947,7 +14058,7 @@ msgstr "Konigi malgraŭ tio"
 
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:130
 #: src/features/postImage/PostImageScreen.tsx:316
-#: src/Navigation.tsx:330
+#: src/Navigation.tsx:337
 msgid "Share as image"
 msgstr ""
 
@@ -13956,8 +14067,8 @@ msgstr ""
 msgid "Share author DID"
 msgstr "Konigi DID-on de la afiŝinto"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:168
-#: src/screens/Settings/BetaFeaturesSettings.tsx:175
+#: src/screens/Settings/BetaFeaturesSettings.tsx:597
+#: src/screens/Settings/BetaFeaturesSettings.tsx:604
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:109
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:114
 msgid "Share feedback"
@@ -13995,6 +14106,10 @@ msgstr "Diskonigi mian profilon"
 msgid "Share post at:// URI"
 msgstr "Konigi URI-on at:// de afiŝo"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:220
+msgid "Share posts as images"
+msgstr ""
+
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:137
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:152
 msgid "Share Profile"
@@ -14013,8 +14128,8 @@ msgstr ""
 msgid "Share this feed"
 msgstr "Konigi ĉi tiun fluon"
 
-#: src/screens/Search/Shell.tsx:589
-#: src/screens/Search/Shell.tsx:658
+#: src/screens/Search/Shell.tsx:593
+#: src/screens/Search/Shell.tsx:662
 msgid "Share this search"
 msgstr "Konigi ĉi tiun serĉon"
 
@@ -14056,7 +14171,7 @@ msgstr "Konigi per..."
 msgid "Share via…"
 msgstr "Konigi per…"
 
-#: src/components/contacts/screens/GetContacts.tsx:234
+#: src/components/contacts/screens/GetContacts.tsx:236
 msgid "Share your contacts to find friends"
 msgstr "Konigi viajn kontaktojn por trovi amikojn"
 
@@ -14064,7 +14179,7 @@ msgstr "Konigi viajn kontaktojn por trovi amikojn"
 msgid "Share your thoughts…"
 msgstr "Konigi viajn pensojn…"
 
-#: src/Navigation.tsx:395
+#: src/Navigation.tsx:407
 msgid "Shared Preferences Tester"
 msgstr "Testanto de komunaj preferoj"
 
@@ -14093,6 +14208,30 @@ msgstr "Ne eblas aldoni mallongajn ligilojn. Uzu la tutan ligilon anstataŭe."
 #: src/screens/Atmosphere/activity/components/ActivityContentHider.tsx:74
 msgid "Show"
 msgstr "Montri"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:539
+msgid "Show \"Like as…\" and \"Repost as…\" in the post menu for other signed-in accounts."
+msgstr ""
+
+#: src/screens/Settings/AppearanceSettings.tsx:267
+msgid "Show \"Mutuals\" instead of \"Following\""
+msgstr ""
+
+#: src/screens/Settings/AppearanceSettings.tsx:272
+msgid "Show \"Mutuals\" instead of \"Following\" on profiles you mutually follow"
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:500
+msgid "Show \"Open in PDSls\" in the post menu (developer tool for inspecting raw AT Protocol records)."
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:513
+msgid "Show \"Open on [instance]\" in the post menu when the author is a bridged fediverse account."
+msgstr ""
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:319
+msgid "Show a \"Likes\" tab on other users' profiles, read from their public like records. Bluesky hides these by default, so use respectfully."
+msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:116
 msgid "Show account status"
@@ -14146,8 +14285,8 @@ msgstr "Montri elementon {0} el {count}"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:322
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:332
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:607
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:609
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:782
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:784
 msgid "Show less like this"
 msgstr "Montri malpli da similaj afiŝoj"
 
@@ -14171,8 +14310,8 @@ msgstr "Montri pli"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:307
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:317
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:599
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:601
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:774
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
 msgid "Show more like this"
 msgstr "Montri pli da similaj afiŝoj"
 
@@ -14207,8 +14346,8 @@ msgstr "Montri respondojn"
 msgid "Show replies as"
 msgstr "Montri respondojn"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:687
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:697
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:862
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:872
 msgid "Show reply for everyone"
 msgstr "Montri respondojn por ĉiuj"
 
@@ -14270,7 +14409,7 @@ msgstr "Tio montras kiel funkcias la vid-nombrilo"
 msgid "Shows information about when this post was created"
 msgstr "Tio montras informojn pri kreodato de ĉi tiu afiŝo"
 
-#: src/screens/Settings/Settings.tsx:136
+#: src/screens/Settings/Settings.tsx:141
 msgid "Shows other accounts you can switch to"
 msgstr "Tio montras aliajn kontojn al kiuj vi povas ŝanĝi"
 
@@ -14296,7 +14435,7 @@ msgstr ""
 #: src/screens/Login/LoginForm.tsx:537
 #: src/screens/Messages/JoinRequest.tsx:294
 #: src/screens/Messages/JoinRequest.tsx:300
-#: src/screens/Search/SearchResults.tsx:399
+#: src/screens/Search/SearchResults.tsx:470
 #: src/view/com/auth/NativeSplashScreen.tsx:168
 #: src/view/com/auth/NativeSplashScreen.tsx:194
 #: src/view/com/auth/SplashScreen.web.tsx:122
@@ -14344,21 +14483,21 @@ msgstr "Ensalutu al Bluesky aŭ kreu novan konton"
 msgid "Sign in to request access to this group chat."
 msgstr "Ensalutu por sendi aliĝpeton al ĉi tiu grupa babilejo."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:585
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:704
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:706
 msgid "Sign in to view post"
 msgstr "Ensalutu por vidi la afiŝon"
 
 #: src/ageAssurance/components/DataUnavailableScreen.tsx:22
-#: src/screens/Settings/Settings.tsx:295
-#: src/screens/Settings/Settings.tsx:297
-#: src/screens/Settings/Settings.tsx:329
+#: src/screens/Settings/Settings.tsx:310
+#: src/screens/Settings/Settings.tsx:312
+#: src/screens/Settings/Settings.tsx:344
 #: src/screens/SignupQueued.tsx:99
 #: src/screens/SignupQueued.tsx:102
 #: src/screens/Takendown.tsx:89
-#: src/view/shell/desktop/LeftNav.tsx:266
-#: src/view/shell/desktop/LeftNav.tsx:394
-#: src/view/shell/desktop/LeftNav.tsx:397
+#: src/view/shell/desktop/LeftNav.tsx:231
+#: src/view/shell/desktop/LeftNav.tsx:359
+#: src/view/shell/desktop/LeftNav.tsx:362
 msgid "Sign out"
 msgstr "Elsaluti"
 
@@ -14366,8 +14505,8 @@ msgstr "Elsaluti"
 msgid "Sign Out"
 msgstr "Elsaluti"
 
-#: src/screens/Settings/Settings.tsx:326
-#: src/view/shell/desktop/LeftNav.tsx:263
+#: src/screens/Settings/Settings.tsx:341
+#: src/view/shell/desktop/LeftNav.tsx:228
 msgid "Sign out?"
 msgstr "Ĉu elsaluti?"
 
@@ -14412,7 +14551,7 @@ msgstr "Ignori"
 msgid "Skip contact sharing and continue to the app"
 msgstr "Ignori la konigon de kontaktoj kaj antaŭeniri"
 
-#: src/view/com/composer/Composer.tsx:1626
+#: src/view/com/composer/Composer.tsx:1627
 msgid "Skip empty posts?"
 msgstr "Ĉu vi volas ignori malplenajn afiŝojn?"
 
@@ -14445,11 +14584,6 @@ msgstr "Pli malgranda"
 #. Share target on Android that opens the phone’s text messaging app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:188
 msgid "SMS"
-msgstr "Tekstmesaĝo"
-
-#. Share target on Android that opens the phone’s text messaging app
-#: src/components/ShareDialog/SharePlatformIcon.tsx:177
-msgid "SMS"
 msgstr "SMS-o"
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:86
@@ -14461,10 +14595,6 @@ msgid "So many thoughts, you should post one"
 msgstr "Tiom da pensoj, ke vi devus afiŝi iun"
 
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:14
-msgid "Social"
-msgstr "Sociaj retejoj"
-
-#: src/screens/Atmosphere/components/appCategories.ts:14
 msgid "Social"
 msgstr "Sociaj retejoj"
 
@@ -14559,6 +14689,10 @@ msgstr "Iu estis forigita"
 msgid "Someone was removed from the group"
 msgstr "Iu estis forigita el la grupo"
 
+#: src/components/Post/Embed/GalleryFallbackEmbed.tsx:48
+msgid "Something new is here"
+msgstr ""
+
 #: src/components/moderation/ReportDialog/index.tsx:154
 msgid "Something wasn't quite right with the data you're trying to report. Please contact support."
 msgstr "Io ne estis tute ĝusta pri la datumoj, kiujn vi provas denunci. Bonvolu kontaki subtenejon."
@@ -14579,7 +14713,7 @@ msgstr "Io misfunkciis, bonvolu reprovi"
 
 #: src/screens/Moderation/index.tsx:114
 #: src/screens/Profile/Sections/Labels.tsx:185
-#: src/screens/Settings/BetaFeaturesSettings.tsx:87
+#: src/screens/Settings/BetaFeaturesSettings.tsx:158
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:99
 msgid "Something went wrong, please try again."
 msgstr "Io misfunkciis, bonvolu reprovi."
@@ -14604,8 +14738,8 @@ msgstr "Ĉu io misfunkciis? Sciigu nin."
 msgid "Sorry, we're unable to load account suggestions at this time."
 msgstr "Pardonu, ne eblis ŝargi proponitajn kontojn ĉi-momente."
 
-#: src/App.tsx:139
-#: src/App.web.tsx:122
+#: src/App.tsx:154
+#: src/App.web.tsx:123
 msgid "Sorry! Your session expired. Please sign in again."
 msgstr "Pardonu! Via seanco eksvalidiĝis. Bonvolu ensaluti denove."
 
@@ -14684,8 +14818,8 @@ msgstr "Ekbabili kun {displayName}"
 msgid "Start exploring here"
 msgstr ""
 
-#: src/Navigation.tsx:622
-#: src/Navigation.tsx:627
+#: src/Navigation.tsx:660
+#: src/Navigation.tsx:665
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:122
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:56
@@ -14738,8 +14872,8 @@ msgid "Starter pack unavailable"
 msgstr "Startpako nedisponebla"
 
 #: src/screens/Search/Explore.tsx:663
-#: src/screens/Search/SearchResults.tsx:114
-#: src/view/screens/Profile.tsx:275
+#: src/screens/Search/SearchResults.tsx:132
+#: src/view/screens/Profile.tsx:277
 msgid "Starter Packs"
 msgstr "Startpakoj"
 
@@ -14748,7 +14882,7 @@ msgid "Starter Packs let you easily share your favorite feeds and people with yo
 msgstr "Starterpakoj ebligas al vi konigi viajn plej ŝatatajn fluojn kaj homojn kun viaj amikoj."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:102
-#: src/view/screens/Profile.tsx:622
+#: src/view/screens/Profile.tsx:624
 msgid "Starter Packs let you share your favorite feeds and people with your friends."
 msgstr "Startpakoj ebligas al vi konigi viajn plej ŝatatajn fluojn kaj kontojn kun viaj amikoj."
 
@@ -14756,8 +14890,8 @@ msgstr "Startpakoj ebligas al vi konigi viajn plej ŝatatajn fluojn kaj kontojn 
 msgid "Status by {name}"
 msgstr "Stato de {name}"
 
-#: src/screens/Settings/AboutSettings.tsx:111
-#: src/screens/Settings/AboutSettings.tsx:114
+#: src/screens/Settings/AboutSettings.tsx:122
+#: src/screens/Settings/AboutSettings.tsx:125
 msgid "Status Page"
 msgstr "Paĝo pri stato"
 
@@ -14774,7 +14908,7 @@ msgstr "Stato nedisponebla"
 msgid "Step {0} of {1}"
 msgstr "Paŝo {0} el {1}"
 
-#: src/screens/Settings/Settings.tsx:425
+#: src/screens/Settings/Settings.tsx:444
 msgid "Storage cleared, you need to restart the app now."
 msgstr "Konservejo malplenigita, nun relanĉu la apon."
 
@@ -14787,8 +14921,9 @@ msgstr "Konservita kiel parto de sekura kodo por kongrui kun aliaj"
 msgid "Story"
 msgstr ""
 
-#: src/Navigation.tsx:380
-#: src/screens/Settings/Settings.tsx:488
+#: src/features/customNav/settingsCatalog.tsx:317
+#: src/Navigation.tsx:387
+#: src/screens/Settings/Settings.tsx:507
 msgid "Storybook"
 msgstr "Historio de agoj"
 
@@ -14799,6 +14934,10 @@ msgstr "Ĉu vi tujelsendas ĉe Twitch? Agordu vian tujelsendan staton ĉe Bluesk
 #: src/components/Gallery/Storybook.tsx:370
 msgid "Stretching cards"
 msgstr "Streĉeblaj kartoj"
+
+#: src/screens/Settings/BetaFeaturesSettings.tsx:401
+msgid "Strikes banner"
+msgstr ""
 
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:123
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:129
@@ -14947,7 +15086,7 @@ msgctxt "Name of app icon variant"
 msgid "Sunset"
 msgstr "Sunsubiro"
 
-#: src/Navigation.tsx:405
+#: src/Navigation.tsx:417
 #: src/view/screens/Support.tsx:25
 #: src/view/screens/Support.tsx:28
 msgid "Support"
@@ -14985,14 +15124,14 @@ msgstr "Suspenditaj kontoj ne rajtas partopreni en babilejo."
 
 #: src/components/dialogs/SwitchAccount.tsx:47
 #: src/components/dialogs/SwitchAccount.tsx:50
-#: src/screens/Settings/Settings.tsx:135
-#: src/screens/Settings/Settings.tsx:147
-#: src/screens/Settings/Settings.tsx:647
-#: src/view/shell/desktop/LeftNav.tsx:351
+#: src/screens/Settings/Settings.tsx:140
+#: src/screens/Settings/Settings.tsx:152
+#: src/screens/Settings/Settings.tsx:719
+#: src/view/shell/desktop/LeftNav.tsx:316
 msgid "Switch account"
 msgstr "Ŝanĝi konton"
 
-#: src/view/shell/desktop/LeftNav.tsx:163
+#: src/view/shell/desktop/LeftNav.tsx:128
 msgid "Switch accounts"
 msgstr "Ŝanĝi konton"
 
@@ -15007,7 +15146,7 @@ msgid "Switch OTA channel"
 msgstr "Ŝanĝi OTA-kanalon"
 
 #. placeholder {0}: sanitizeHandle( profile?.handle ?? account.handle, '@', )
-#: src/view/shell/desktop/LeftNav.tsx:360
+#: src/view/shell/desktop/LeftNav.tsx:325
 msgid "Switch to {0}"
 msgstr "Ŝanĝi al {0}"
 
@@ -15020,9 +15159,9 @@ msgstr "Sistema"
 
 #: src/features/customNav/settingsCatalog.tsx:309
 #: src/screens/Log.tsx:49
-#: src/screens/Settings/AboutSettings.tsx:118
-#: src/screens/Settings/AboutSettings.tsx:121
-#: src/screens/Settings/Settings.tsx:473
+#: src/screens/Settings/AboutSettings.tsx:129
+#: src/screens/Settings/AboutSettings.tsx:132
+#: src/screens/Settings/Settings.tsx:492
 msgid "System log"
 msgstr "Sistema protokolo"
 
@@ -15176,9 +15315,9 @@ msgstr "Kondiĉoj"
 #: src/components/dialogs/BirthDateSettings.tsx:181
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
-#: src/Navigation.tsx:415
-#: src/screens/Settings/AboutSettings.tsx:95
-#: src/screens/Settings/AboutSettings.tsx:98
+#: src/Navigation.tsx:427
+#: src/screens/Settings/AboutSettings.tsx:106
+#: src/screens/Settings/AboutSettings.tsx:109
 #: src/view/screens/TermsOfService.tsx:25
 #: src/view/shell/Drawer.tsx:878
 #: src/view/shell/Drawer.tsx:880
@@ -15521,7 +15660,7 @@ msgstr "Ekestis problemo dum oni ŝargis sciigojn. Tuŝetu ĉi tie por reprovi."
 
 #: src/features/followingV2/home/PostFeed.tsx:1110
 #: src/screens/Search/Explore.tsx:1052
-#: src/view/com/posts/PostFeed.tsx:841
+#: src/view/com/posts/PostFeed.tsx:866
 msgid "There was an issue fetching posts. Tap here to try again."
 msgstr "Ekestis problemo dum ŝargado de afiŝoj. Tuŝetu ĉi tie por reprovi."
 
@@ -15553,18 +15692,18 @@ msgid "There was an issue updating your feeds, please check your internet connec
 msgstr "Ekestis problemo ĝisdatigante viajn fluojn, bonvolu kontroli vian retkonekton kaj reprovu."
 
 #. placeholder {0}: e.toString()
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:427
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:450
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:470
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:439
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:462
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:482
 #: src/screens/Messages/ConversationSettings/Member.tsx:71
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:114
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:127
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:122
 #: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:135
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:93
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:275
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:305
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:321
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:100
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:294
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:324
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:340
 #: src/view/com/profile/ProfileMenu.tsx:147
 #: src/view/com/profile/ProfileMenu.tsx:160
 #: src/view/com/profile/ProfileMenu.tsx:179
@@ -15599,10 +15738,6 @@ msgstr "Okazis neatendita problemo en la apo. Se tio okazis al vi, bonvolu sciig
 #: src/screens/SignupQueued.tsx:148
 msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
 msgstr "Venis ondego da novaj uzantoj al Bluesky! Ni aktivigos vian konton kiel eble plej rapide."
-
-#: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:50
-msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
-msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -15951,12 +16086,12 @@ msgstr "Ĉi tiu afiŝo videblas nur al ensalutintaj uzantoj."
 msgid "This post was deleted by its author"
 msgstr "Ĉi tiu afiŝo estis forigita de sia afiŝinto"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1022
 msgid "This post will be hidden from feeds and threads. This cannot be undone."
 msgstr "Ĉi tiu afiŝo estos kaŝita el fluoj kaj fadenoj. Tio ne povas esti malfarita."
 
-#: src/view/com/composer/Composer.tsx:397
-#: src/view/com/composer/Composer.tsx:1197
+#: src/view/com/composer/Composer.tsx:398
+#: src/view/com/composer/Composer.tsx:1198
 msgid "This post's author has disabled quote posts."
 msgstr "La kreinto de la afiŝo malebligis citojn."
 
@@ -15968,7 +16103,7 @@ msgstr "Ĉi tiu profilo estas nur videbla por ensalutintaj uzantoj."
 msgid "This profile is only visible to logged-in users. It won't be visible to people who aren't signed in."
 msgstr "Ĉi tiu profilo estas videbla nur al ensalutintaj uzantoj. Ĝi ne estos videbla al ne-ensalutintaj homoj."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:868
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1058
 msgid "This reply will be sorted into a hidden section at the bottom of your thread and will mute notifications for subsequent replies - both for yourself and others."
 msgstr "Ĉi tiu respondo estos en kaŝita sekcio ĉe la subo de via fadeno. Sciigoj pri sekvontaj respondoj estos silentigitaj kaj por vi kaj por aliuloj."
 
@@ -16056,10 +16191,6 @@ msgstr "Ĉi tiu video ne povas esti antaŭspektita en via retumilo. Ĝi tamen es
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
 msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
-msgstr "La vid-nombrilo montras kiom ofte via afiŝo estis vidita en la apoj de Bluesky. Nur vi povas vidi ĉi tiun nombron."
-
-#: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
 msgstr ""
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
@@ -16076,11 +16207,11 @@ msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0>
 msgstr "Ĉi tio nenuligeble forigos vian Bluesky-konton <0>{currentHandle}</0> kaj ĉiuj rilatajn datumojn. Rimarku, ke tio efikos sur ĉiuj aliaj servoj de la <1>Protokolo AT</1>, kiujn vi uzas kun ĉi tiu konto."
 
 #. placeholder {0}: account.handle
-#: src/screens/Settings/Settings.tsx:701
+#: src/screens/Settings/Settings.tsx:773
 msgid "This will remove @{0} from the quick access list."
 msgstr "Ĉi tio forigos @{0} el la listo de rapidatingo."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:861
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1051
 msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
 msgstr "Ĉi tio forigos vian afiŝon el ĉi tiu cito por ĉiuj uzantoj kaj anstataŭigos ĝin per lokokupilo."
 
@@ -16104,7 +16235,7 @@ msgstr "Preferoj pri fadeno"
 msgid "Threaded"
 msgstr "Fadene"
 
-#: src/Navigation.tsx:448
+#: src/Navigation.tsx:460
 msgid "Threads Preferences"
 msgstr "Preferoj pri fadenoj"
 
@@ -16209,7 +16340,7 @@ msgstr "Plej popularaj"
 msgid "Top replies first"
 msgstr "Laŭ populareco"
 
-#: src/Navigation.tsx:575
+#: src/Navigation.tsx:603
 msgid "Topic"
 msgstr "Temo"
 
@@ -16217,8 +16348,8 @@ msgstr "Temo"
 #: src/components/dms/MessageContextMenu.tsx:193
 #: src/components/Post/Translated/index.tsx:147
 #: src/components/Post/Translated/index.tsx:154
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:562
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:568
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:671
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
 msgid "Translate"
 msgstr "Traduki"
 
@@ -16230,8 +16361,8 @@ msgstr "Tradukita"
 msgid "Translating"
 msgstr "Tradukado..."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:543
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:545
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:654
 msgid "Translating…"
 msgstr "Tradukado…"
 
@@ -16268,10 +16399,6 @@ msgstr "Furoraĵoj"
 #: src/features/gifPicker/components/GifCategoryPills.tsx:45
 msgid "Trending GIFs"
 msgstr "Furoraj GIF-movbildoj"
-
-#: src/features/trendingWidget/Sync.native.tsx:46
-msgid "Trending on Bluesky"
-msgstr "Furoraĵoj ĉe Bluesky"
 
 #: src/features/trendingWidget/Sync.native.tsx:46
 msgid "Trending on Bluesky"
@@ -16403,11 +16530,11 @@ msgstr "Ne eblas ŝargi vian konton"
 msgid "Unable to resolve handle"
 msgstr "Ne eblas trovi identigilon"
 
-#: src/screens/Settings/Settings.tsx:547
+#: src/screens/Settings/Settings.tsx:566
 msgid "Unapply Pull Request"
 msgstr "Malapliki tirpeton"
 
-#: src/screens/Settings/Settings.tsx:549
+#: src/screens/Settings/Settings.tsx:568
 msgid "Unapply Pull Request {currentChannel}"
 msgstr "Malapliki tirpeton {currentChannel}"
 
@@ -16561,7 +16688,7 @@ msgstr "Ne plu ŝati"
 
 #. Accessibility label for the like button when the post has been liked, verb followed by number of likes and noun
 #. placeholder {0}: post.likeCount || 0
-#: src/components/PostControls/index.tsx:252
+#: src/components/PostControls/index.tsx:260
 msgid "Unlike ({0, plural, one {# like} other {# likes}})"
 msgstr "Ne plu ŝati ({0, plural, one {# ŝato} other {# ŝatoj}})"
 
@@ -16590,8 +16717,8 @@ msgstr "Malsilentigi"
 msgid "Unmute {0}"
 msgstr "Malsilentigi {0}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:752
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:758
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:927
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:933
 #: src/view/com/profile/ProfileMenu.tsx:481
 #: src/view/com/profile/ProfileMenu.tsx:487
 msgid "Unmute account"
@@ -16610,8 +16737,8 @@ msgstr "Malsilentigi liston"
 msgid "Unmute this group chat"
 msgstr "Malsilentigi ĉi tiun grupan babilejon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:644
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
 msgid "Unmute thread"
 msgstr "Malsilentigi fadenon"
 
@@ -16636,8 +16763,8 @@ msgstr "Depingli fluon"
 msgid "Unpin from home"
 msgstr "Depingli de Ĉefpaĝo"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:520
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:525
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
 msgid "Unpin from profile"
 msgstr "Depingli de la profilo"
 
@@ -16664,8 +16791,8 @@ msgctxt "moderation-report-filter"
 msgid "Unread"
 msgstr "Nelegitaj"
 
-#: src/screens/Settings/Settings.tsx:514
-#: src/screens/Settings/Settings.tsx:516
+#: src/screens/Settings/Settings.tsx:533
+#: src/screens/Settings/Settings.tsx:535
 msgid "Unsnooze email reminder"
 msgstr "Ne plu prokrasti retmesaĝan sciigon"
 
@@ -16701,7 +16828,7 @@ msgstr "Malabonita de listo"
 msgid "Unsupported clipboard content"
 msgstr "La enhavo de la tondujo estas nesubtenata"
 
-#: src/view/com/composer/Composer.tsx:1718
+#: src/view/com/composer/Composer.tsx:1719
 msgid "Unsupported video type: {mimeType}"
 msgstr "Nesubtenata videa tipo: {mimeType}"
 
@@ -16773,12 +16900,12 @@ msgstr "Aktualigi vian lokon"
 msgid "Updated"
 msgstr "Ĝisdatigita"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:350
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:362
 msgctxt "toast"
 msgid "Updating quote attachment failed"
 msgstr "Okazis eraro dum aktualigo de la cit-aldonaĵo"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:399
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:411
 msgctxt "toast"
 msgid "Updating reply visibility failed"
 msgstr "Malsukcesis la ĝisdatigado de videbleco de respondoj"
@@ -16810,7 +16937,7 @@ msgstr "Alŝuti el la dosierujo"
 msgid "Upload from Library"
 msgstr "Alŝuti el la biblioteko"
 
-#: src/view/com/composer/Composer.tsx:2750
+#: src/view/com/composer/Composer.tsx:2754
 msgid "Uploading GIF..."
 msgstr "Alŝutado de GIF-movbildo..."
 
@@ -16824,7 +16951,7 @@ msgstr "Alŝutado de bildoj..."
 msgid "Uploading link thumbnail..."
 msgstr "Alŝutado de ligila miniaturo..."
 
-#: src/view/com/composer/Composer.tsx:2752
+#: src/view/com/composer/Composer.tsx:2756
 msgid "Uploading video..."
 msgstr "Alŝutado de video..."
 
@@ -16896,7 +17023,7 @@ msgstr "Uzu retpoŝtadreson de via konto aŭ alian realan retpoŝtadreson, kiun 
 msgid "Use your Bluesky account to try apps for blogging, photos, livestreams and more. No starting over."
 msgstr ""
 
-#: src/view/screens/Profile.tsx:447
+#: src/view/screens/Profile.tsx:449
 msgid "user"
 msgstr "uzanto"
 
@@ -17002,11 +17129,12 @@ msgstr "Valoro:"
 msgid "Verification failed, please try again."
 msgstr "La konfirmado malsukcesis, bonvolu reprovi."
 
+#: src/features/customNav/settingsCatalog.tsx:173
 #: src/screens/Moderation/index.tsx:398
 msgid "Verification settings"
 msgstr "Agordoj pri konfirmado"
 
-#: src/Navigation.tsx:265
+#: src/Navigation.tsx:272
 #: src/screens/Moderation/VerificationSettings.tsx:34
 msgid "Verification Settings"
 msgstr "Agordoj pri konfirmado"
@@ -17100,8 +17228,8 @@ msgid "Verifying..."
 msgstr "Konfirmado..."
 
 #. placeholder {0}: env.APP_VERSION
-#: src/screens/Settings/AboutSettings.tsx:145
-#: src/screens/Settings/AboutSettings.tsx:174
+#: src/screens/Settings/AboutSettings.tsx:156
+#: src/screens/Settings/AboutSettings.tsx:185
 msgid "Version {0}"
 msgstr "Versio {0}"
 
@@ -17120,7 +17248,7 @@ msgstr "Video"
 msgid "Video failed to process"
 msgstr "Pritraktado de videaĵo fiaskis"
 
-#: src/Navigation.tsx:643
+#: src/Navigation.tsx:681
 msgid "Video Feed"
 msgstr "Fluo da videoj"
 
@@ -17159,7 +17287,7 @@ msgstr ""
 msgid "Video settings"
 msgstr "Agordoj pri videoj"
 
-#: src/view/com/composer/Composer.tsx:2770
+#: src/view/com/composer/Composer.tsx:2774
 msgid "Video uploaded"
 msgstr "Video alŝutita"
 
@@ -17168,17 +17296,21 @@ msgstr "Video alŝutita"
 msgid "Video: {0}"
 msgstr "Video: {0}"
 
-#: src/view/screens/Profile.tsx:272
+#: src/view/screens/Profile.tsx:274
 msgid "Videos"
 msgstr "Videoj"
 
-#: src/view/com/composer/Composer.tsx:504
-#: src/view/com/composer/Composer.tsx:636
+#: src/lib/media/save-video.ts:122
+msgid "Videos cannot be saved unless permission is granted to access your media library."
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:505
+#: src/view/com/composer/Composer.tsx:637
 #: src/view/com/composer/SelectMediaButton.tsx:446
 msgid "Videos must be 10 minutes or less."
 msgstr "Videoj devas daŭri 10 minutojn aŭ malpli."
 
-#: src/view/com/composer/Composer.tsx:1304
+#: src/view/com/composer/Composer.tsx:1305
 msgctxt "Action to view the post the user just created"
 msgid "View"
 msgstr "Vidi"
@@ -17309,7 +17441,7 @@ msgstr "Vidi detalojn pri {0}"
 msgid "View full thread"
 msgstr "Vidi la tutan fadenon"
 
-#: src/screens/Settings/Settings.tsx:478
+#: src/screens/Settings/Settings.tsx:497
 msgid "View GrowthBook information"
 msgstr "Vidi informojn de GrowthBook"
 
@@ -17330,10 +17462,6 @@ msgid "View information about these labels"
 msgstr "Vidi informojn pri ĉi tiuj etikedoj"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:187
-msgid "View livestream"
-msgstr "Spekti tujelsendon"
-
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:164
 msgid "View livestream"
 msgstr "Spekti tujelsendon"
 
@@ -17358,7 +17486,7 @@ msgstr ""
 msgid "View photo"
 msgstr "Vidi bildon"
 
-#: src/view/com/composer/Composer.tsx:1299
+#: src/view/com/composer/Composer.tsx:1300
 msgid "View post"
 msgstr "Vidi afiŝon"
 
@@ -17741,7 +17869,7 @@ msgstr ""
 msgid "We're sorry, you cannot access this screen at this time."
 msgstr "Bedaŭrinde, vi ne povas aliri ĉi tiun ekranon nuntempe."
 
-#: src/view/com/composer/Composer.tsx:1195
+#: src/view/com/composer/Composer.tsx:1196
 msgid "We're sorry! The post you are replying to has been deleted."
 msgstr "Ni bedaŭras! La afiŝo al kiu vi respondas estis forigita."
 
@@ -17826,7 +17954,7 @@ msgstr "Kio estas Atmosphere?"
 msgid "What you reported"
 msgstr "Tio, kion vi denuncis"
 
-#: src/Navigation.tsx:381
+#: src/Navigation.tsx:402
 #: src/screens/Settings/AboutSettings.tsx:97
 #: src/screens/Settings/AboutSettings.tsx:101
 msgid "What's new"
@@ -17843,7 +17971,7 @@ msgstr "kio okazas"
 
 #: src/lib/hooks/useUpdateWidgets.ts:70
 #: src/view/com/auth/SplashScreen.web.tsx:98
-#: src/view/com/composer/Composer.tsx:1682
+#: src/view/com/composer/Composer.tsx:1683
 #: src/view/com/feeds/ComposerPrompt.tsx:206
 msgid "What's up?"
 msgstr "Kio okazas?"
@@ -17957,6 +18085,10 @@ msgstr "Larĝa / mallarĝa"
 msgid "Wide card"
 msgstr "Larĝa karto"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:481
+msgid "Witchsky"
+msgstr ""
+
 #: src/components/dms/AfterReportDialog.tsx:51
 msgid "Would you like to block this user and/or delete this conversation?"
 msgstr "Ĉu vi volas bloki ĉi tiun uzanton kaj/aŭ forigi ĉi tiun konversacion?"
@@ -17969,21 +18101,21 @@ msgstr "Ĉu vi volas bloki ĉi tiun uzanton kaj/aŭ foriri el ĉi tiu konversaci
 msgid "Would you like to save this as a draft before viewing your drafts?"
 msgstr "Ĉu vi volas konservi ĉi tion kiel malneton antaŭ ol vidi viajn aliajn malnetojn?"
 
-#: src/view/com/composer/Composer.tsx:1597
+#: src/view/com/composer/Composer.tsx:1598
 msgid "Would you like to save this as a draft to edit later?"
 msgstr "Ĉu vi volas konservi ĉi tion kiel malneton por redakti ĝin poste?"
 
-#: src/view/screens/Profile.tsx:500
-#: src/view/screens/Profile.tsx:501
+#: src/view/screens/Profile.tsx:502
+#: src/view/screens/Profile.tsx:503
 msgid "Write a post"
 msgstr "Tajpu afiŝon"
 
-#: src/view/com/composer/Composer.tsx:1780
+#: src/view/com/composer/Composer.tsx:1781
 msgid "Write post"
 msgstr "Tajpu afiŝon"
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:98
-#: src/view/com/composer/Composer.tsx:1680
+#: src/view/com/composer/Composer.tsx:1681
 msgid "Write your reply"
 msgstr "Tajpu vian respondon"
 
@@ -18030,11 +18162,11 @@ msgstr "Jes, forigu mian konton"
 msgid "Yes, delete this Starter Pack"
 msgstr "Jes, forigu ĉi tiun startpakon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:863
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1053
 msgid "Yes, detach"
 msgstr "Jes, malligi"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1060
 msgid "Yes, hide"
 msgstr "Jes, kaŝi"
 
@@ -18169,7 +18301,7 @@ msgstr "Vi nun povas ensaluti per via nova pasvorto."
 msgid "You can only add up to {MAX_GALLERY_IMAGES, plural, other {# images}} per post"
 msgstr "Vi povas aldoni ĝis po {MAX_GALLERY_IMAGES, plural, one {# bildon} other {# bildojn}} en afiŝo"
 
-#: src/view/com/composer/Composer.tsx:1602
+#: src/view/com/composer/Composer.tsx:1603
 msgid "You can only save drafts up to 1000 characters."
 msgstr "Vi povas konservi malnetojn, kiuj estu maksimume 1000 signojn longaj."
 
@@ -18198,9 +18330,9 @@ msgstr "Vi povas legi babilejan historion, sed vi ne rajtas sendi novajn mesaĝo
 msgid "You can select up to {MAX_GALLERY_IMAGES, plural, other {# images}} in total."
 msgstr "Vi povas elekti {MAX_GALLERY_IMAGES, plural, one {# bildon} other {# bildojn}} entute."
 
-#: src/screens/ModerationInbox/Notice.tsx:284
-msgid "You can submit one account appeal at a time. A different moderator will review the appeal."
-msgstr "Vi povas subteni nur unu kontan apelacion samtempe. Alia kontrolisto revizios la apelacion."
+#: src/screens/Settings/NavigationBarSettings.tsx:164
+msgid "You can show up to {max} items. Remove one to add another."
+msgstr ""
 
 #: src/screens/ModerationInbox/Notice.tsx:284
 msgid "You can submit one account appeal at a time. A different moderator will review the appeal."
@@ -18210,10 +18342,6 @@ msgstr "Vi povas subteni unuopan kontan apelacion samtempe. Alia kontrolanto rev
 #: src/components/TrendingTopics.tsx:53
 msgid "You can update this later from your settings."
 msgstr "Poste vi povos ĝisdatigi ĉi tion en viaj agordoj."
-
-#: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:43
-msgid "You can use your Bluesky account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
-msgstr ""
 
 #: src/components/dms/ActionsWrapper.web.tsx:82
 #: src/components/dms/MessageContextMenu.tsx:128
@@ -18326,7 +18454,7 @@ msgstr "Vi sukcese konfirmis vian retpoŝtadreson. Vi povas fermi ĉi tiun dialo
 msgid "You have temporarily reached the limit for video uploads. Please try again later."
 msgstr "Vi dumtempe atingis la limon por video-alŝutoj. Bonvolu reprovi poste."
 
-#: src/view/com/composer/Composer.tsx:1592
+#: src/view/com/composer/Composer.tsx:1593
 msgid "You have unsaved changes to this draft, would you like to save them?"
 msgstr "Vi havas nekonservitajn ŝanĝojn ĉe la malneto, ĉu vi volas konservi ilin?"
 
@@ -18437,7 +18565,7 @@ msgstr "Vi posedas ĉi tiun babilejon"
 msgid "You previously deactivated @{0}."
 msgstr "Vi antaŭe malaktivigis @{0}."
 
-#: src/screens/Settings/Settings.tsx:436
+#: src/screens/Settings/Settings.tsx:455
 msgid "You probably want to restart the app now."
 msgstr "Nun prefere relanĉu la apon."
 
@@ -18478,8 +18606,8 @@ msgstr "Vi sendis aliĝpeton"
 msgid "You will be eligible to appear in this Starter Pack again."
 msgstr "Vi povos aperi denove en ĉi tiu startpako."
 
-#: src/screens/Settings/Settings.tsx:327
-#: src/view/shell/desktop/LeftNav.tsx:264
+#: src/screens/Settings/Settings.tsx:342
+#: src/view/shell/desktop/LeftNav.tsx:229
 msgid "You will be signed out of all your accounts."
 msgstr "Vi elsalutos el ĉiuj viaj kontoj."
 
@@ -18598,7 +18726,7 @@ msgstr "Vi atingis la finon de la aktiva enhavo."
 msgid "You've reached the end of your feed! Find some more accounts to follow."
 msgstr "Vi atingis la finon de via fluo! Trovu pliajn kontojn por eksekvi."
 
-#: src/view/com/composer/Composer.tsx:789
+#: src/view/com/composer/Composer.tsx:790
 msgid "You've reached the maximum number of drafts"
 msgstr "Vi atingis la maksimuman nombron da malnetoj"
 
@@ -18831,7 +18959,8 @@ msgstr "Via gastiga provizanto ne subtenas videojn tiel grandajn. Bonvolu reprov
 msgid "Your hosting provider is detected automatically from the username you enter."
 msgstr "Via gastiga provizanto estas detektita aŭtomate el la uzantnomo, kiun vi entajpas."
 
-#: src/Navigation.tsx:547
+#: src/features/customNav/settingsCatalog.tsx:243
+#: src/Navigation.tsx:575
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
 #: src/screens/Settings/ContentAndMediaSettings.tsx:103
 #: src/screens/Settings/ContentAndMediaSettings.tsx:106
@@ -18881,11 +19010,15 @@ msgstr "Via afiŝo estis forigita"
 msgid "Your post was restored"
 msgstr "Via afiŝo estis restarigita"
 
-#: src/view/com/composer/Composer.tsx:1295
+#: src/view/com/composer/Composer.tsx:1296
 msgid "Your post was sent"
 msgstr "Via afiŝo estis sendita"
 
-#: src/view/com/composer/Composer.tsx:1292
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1014
+msgid "Your post will be deleted and its text reopened in the composer. Images and videos won't be re-attached."
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1293
 msgid "Your posts were sent"
 msgstr "Viaj afiŝoj estis senditaj"
 
@@ -18914,11 +19047,11 @@ msgstr "Viaj pronomoj aperas apud via uzantnomo ĉe via profilo."
 msgid "Your recommendation is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
-#: src/view/com/composer/Composer.tsx:1294
+#: src/view/com/composer/Composer.tsx:1295
 msgid "Your reply was sent"
 msgstr "Via respondo estis sendita"
 
-#: src/Navigation.tsx:231
+#: src/Navigation.tsx:238
 #: src/screens/ModerationInbox/Report.tsx:113
 msgid "Your report"
 msgstr "Via denunco"
@@ -18953,7 +19086,7 @@ msgstr ""
 msgid "Your subscription is saved to your account, not to Bluesky. Other apps can see it too, and use it to power neat user experiences for everyone."
 msgstr ""
 
-#: src/view/com/composer/Composer.tsx:1627
+#: src/view/com/composer/Composer.tsx:1628
 msgid "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
 msgstr "Via fadeno havas malplenajn afiŝojn, kiuj estos ignorataj. La restantaj afiŝoj estos publikigitaj kiel fadeno."
 
