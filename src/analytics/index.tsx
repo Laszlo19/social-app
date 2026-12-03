@@ -367,7 +367,7 @@ export function AnalyticsFeaturesContext({
 export const UPSTREAM_PREVIEW_FEATURES: readonly Features[] = [
   Features.FollowingV2Enable,
   Features.AtmosphereScreenEnable,
-  Features.ShareDestinationsEnable,
+  Features.PostImageEnable,
 ]
 
 /**
