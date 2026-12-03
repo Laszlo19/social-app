@@ -215,10 +215,10 @@ export function BetaFeaturesSettingsScreen({}: Props) {
           label: l`Atmosphere tab`,
           description: l`Adds Atmosphere to the side menu, and lets you add it to your bottom bar and sidebar in Settings → Appearance → Navigation.`,
         }
-      case Features.ShareDestinationsEnable:
+      case Features.PostImageEnable:
         return {
-          label: l`New share sheet`,
-          description: l`Bluesky’s in-development share menu for posts, with recent chats and buttons for other apps installed on your device.`,
+          label: l`Share posts as images`,
+          description: l`Adds “Share as image” to the share menu, which turns a post into a picture you can save or post to an Instagram Story. Android and iOS only.`,
         }
       default:
         return {label: feature, description: ''}
