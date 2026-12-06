@@ -12,7 +12,7 @@ import {useApplyProfileShadow} from '#/state/cache/profile-shadow'
 import {useModerationOpts} from '#/state/preferences/moderation-opts'
 import {STALE} from '#/state/queries'
 import {createQueryKey} from '#/state/queries/util'
-import {useAppviewClient, useSession} from '#/state/session'
+import {useSession} from '#/state/session'
 import {moderateActivity} from '#/screens/Atmosphere/activity/moderation'
 import {toViewContent} from '#/screens/Atmosphere/activity/rows'
 import {
@@ -23,6 +23,7 @@ import {
 import {usePageCache} from '#/screens/Atmosphere/data/pageCache'
 import {type AtmosphereContent} from '#/components/atmosphere/content'
 import {isModerationHidden} from '#/components/atmosphere/moderation'
+import {useAtmosphereClient} from '#/features/atmosphereSampleData'
 import {app} from '#/lexicons'
 import type * as bsky from '#/types/bsky'
 
@@ -92,7 +93,7 @@ function toItems(
  * cached views.
  */
 export function useActivityListQuery(uris: AtUriString[]) {
-  const client = useAppviewClient()
+  const client = useAtmosphereClient()
   const {currentAccount} = useSession()
   const viewer = currentAccount?.did
   const moderationOpts = useModerationOpts()

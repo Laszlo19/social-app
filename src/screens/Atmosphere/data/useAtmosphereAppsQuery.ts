@@ -2,7 +2,7 @@ import {useQuery} from '@tanstack/react-query'
 import shuffle from 'lodash.shuffle'
 
 import {createQueryKey} from '#/state/queries/util'
-import {useAppviewClient} from '#/state/session'
+import {useAtmosphereClient} from '#/features/atmosphereSampleData'
 import {app} from '#/lexicons'
 
 export const useAtmosphereAppsQueryRoot = 'useAtmosphereAppsQuery'
@@ -21,7 +21,7 @@ function shuffleApps(data: app.bsky.unspecced.getAtmosphereApps.$OutputBody) {
  * memory instead.
  */
 export function useAtmosphereAppsQuery() {
-  const client = useAppviewClient()
+  const client = useAtmosphereClient()
 
   return useQuery({
     queryKey: createQueryKey(useAtmosphereAppsQueryRoot, {did: client.did}),

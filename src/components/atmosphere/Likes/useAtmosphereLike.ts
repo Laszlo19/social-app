@@ -13,7 +13,7 @@ import {useHaptics} from '#/lib/haptics'
 import {useToggleMutationQueue} from '#/lib/hooks/useToggleMutationQueue'
 import {isNetworkError} from '#/lib/network-error'
 import {logger} from '#/logger'
-import {usePdsClient, useRequireAuth, useSession} from '#/state/session'
+import {useRequireAuth, useSession} from '#/state/session'
 import {useAtmosphereFeedback} from '#/screens/Atmosphere/feedback'
 import {useLogContentAction} from '#/screens/Atmosphere/metrics/context'
 import {
@@ -21,6 +21,7 @@ import {
   useAtmosphereFirstActionWelcome,
 } from '#/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog'
 import * as Toast from '#/components/Toast'
+import {useAtmosphereWriteClient} from '#/features/atmosphereSampleData'
 import {type app, type com, site, social} from '#/lexicons'
 
 /**
@@ -199,7 +200,7 @@ export function useAtmosphereLike(
   },
 ) {
   const {t: l} = useLingui()
-  const pdsClient = usePdsClient()
+  const pdsClient = useAtmosphereWriteClient()
   const haptics = useHaptics()
   const requireAuth = useRequireAuth()
   const sendFeedback = useAtmosphereFeedback()
