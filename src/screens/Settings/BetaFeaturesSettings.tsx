@@ -474,7 +474,8 @@ export function BetaFeaturesSettingsScreen({}: Props) {
                 description={
                   <Trans>
                     Fills the Activity and Apps tabs with sample content. Likes,
-                    recommends and subscriptions only change on this device.
+                    recommends and subscriptions only change on this device, and
+                    the Atmosphere welcome shows every time.
                   </Trans>
                 }
                 value={atmosphereSampleData}
