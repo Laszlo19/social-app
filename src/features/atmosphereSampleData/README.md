@@ -11,6 +11,10 @@ While it's on:
   publications, galleries and livestreams are made up, from made-up accounts.
 - Recommend, favorite and subscribe buttons work, but only on this device.
   Nothing is written to your PDS.
+- The "Welcome to the Atmosphere!" dialog opens on every like, recommend
+  and subscribe, so it can be tested, and is never marked as seen. If an
+  earlier real like had marked it seen, that flag is removed from the
+  account's preferences, so the dialog also shows on the next real like.
 - Feed feedback stays off because `recIdStr`, `feedUri` and `feedDid` are
   empty, so nothing about sample records reaches Bluesky.
 - Images come from `picsum.photos`, so the device needs to be online. App
@@ -51,6 +55,7 @@ These are the lines that can conflict when merging upstream:
 | `src/screens/Atmosphere/ActivityTab/useActivityFeedQuery.ts` | `useAppviewClient()` → `useAtmosphereClient()`             |
 | `src/screens/Atmosphere/ActivityList/useActivityListQuery.ts` | `useAppviewClient()` → `useAtmosphereClient()`            |
 | `src/components/atmosphere/Likes/useAtmosphereLike.ts`    | `usePdsClient()` → `useAtmosphereWriteClient()`              |
+| `src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx` | Sample-mode branch at the top of `onCreate` |
 | `src/storage/schema.ts`                                   | `atmosphereSampleData?: boolean`                             |
 | `src/screens/Settings/BetaFeaturesSettings.tsx`           | The "Atmosphere" section                                     |
 

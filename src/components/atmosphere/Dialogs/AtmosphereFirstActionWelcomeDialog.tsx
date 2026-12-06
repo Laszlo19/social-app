@@ -2,7 +2,7 @@ import {useEffect, useRef} from 'react'
 import {View} from 'react-native'
 import {Trans, useLingui} from '@lingui/react/macro'
 
-import {Nux, useNux, useSaveNux} from '#/state/queries/nuxs'
+import {Nux, useNux, useResetNuxs, useSaveNux} from '#/state/queries/nuxs'
 import {useSession} from '#/state/session'
 import {atoms as a, useTheme, web} from '#/alf'
 import {AtmosphereGlowBackground} from '#/components/atmosphere/AtmosphereBackground'
@@ -18,6 +18,7 @@ import * as Dialog from '#/components/Dialog'
 import {useGlobalDialogsControlContext} from '#/components/dialogs/Context'
 import {Text} from '#/components/Typography'
 import {IS_DEV, IS_WEB} from '#/env'
+import {useAtmosphereSampleData} from '#/features/atmosphereSampleData'
 import {type app} from '#/lexicons'
 
 /** Lets the pressed button's state change register before the dialog opens. */
@@ -40,6 +41,8 @@ export function useAtmosphereFirstActionWelcome() {
   const {currentAccount} = useSession()
   const {nux, status} = useNux(Nux.AtmosphereFirstActionWelcomeDialog)
   const {mutate: saveNux} = useSaveNux()
+  const {mutate: resetNuxs} = useResetNuxs()
+  const sampleData = useAtmosphereSampleData()
   const {atmosphereFirstActionWelcomeDialogControl: welcome} =
     useGlobalDialogsControlContext()
   const timeout = useRef<ReturnType<typeof setTimeout>>(undefined)
@@ -47,6 +50,20 @@ export function useAtmosphereFirstActionWelcome() {
   useEffect(() => () => clearTimeout(timeout.current), [])
 
   const onCreate = (subject: AtmosphereFirstActionSubject) => {
+    /*
+     * Fork: with Atmosphere sample data on, welcome every like so the dialog
+     * can be tested, and never mark it seen. A "seen" flag left by an earlier
+     * like is removed from the account, so it shows for real likes too.
+     */
+    if (sampleData) {
+      if (nux?.completed) resetNuxs([Nux.AtmosphereFirstActionWelcomeDialog])
+      if (timeout.current) return
+      timeout.current = setTimeout(() => {
+        timeout.current = undefined
+        welcome.open(subject)
+      }, OPEN_DELAY_MS)
+      return
+    }
     const did = currentAccount?.did
     if (
       !did ||
