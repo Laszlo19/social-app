@@ -260,6 +260,13 @@ export type Device = {
   modInboxTestAccountStatus?: 'good' | 'warning' | 'atRisk'
 
   /**
+   * Fork: the Atmosphere tab reads built-in sample content instead of the
+   * AppView, and fakes likes locally. Settings > Beta features. See
+   * `#/features/atmosphereSampleData`.
+   */
+  atmosphereSampleData?: boolean
+
+  /**
    * Master toggle for all Witchsky fork features. When false (or absent),
    * every Witchsky-specific UI section is hidden and the corresponding prefs
    * are treated as off. Toggling on enables all boolean features at once.

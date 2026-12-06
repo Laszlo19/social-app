@@ -9,7 +9,7 @@ import {useApplyProfileShadow} from '#/state/cache/profile-shadow'
 import {useLanguagePrefs} from '#/state/preferences/languages'
 import {usePreferencesQuery} from '#/state/queries/preferences'
 import {createQueryKey} from '#/state/queries/util'
-import {useAppviewClient} from '#/state/session'
+import {useAtmosphereClient} from '#/features/atmosphereSampleData'
 import {app} from '#/lexicons'
 import type * as bsky from '#/types/bsky'
 import {findProfiles, mapExploreProfiles} from './mapProfiles'
@@ -22,7 +22,7 @@ export const useAtmosphereExploreQueryRoot = 'useAtmosphereExploreQuery'
  * re-filter it without a refetch.
  */
 export function useAtmosphereExploreQuery() {
-  const client = useAppviewClient()
+  const client = useAtmosphereClient()
   const {contentLanguages} = useLanguagePrefs()
   const {data: preferences} = usePreferencesQuery()
   const acceptLanguage = contentLanguages.join(',')

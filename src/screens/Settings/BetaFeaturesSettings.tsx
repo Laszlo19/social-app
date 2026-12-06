@@ -37,6 +37,10 @@ import {
 } from '#/analytics'
 import {getTargetedFeatures} from '#/analytics/features'
 import {IS_WEB} from '#/env'
+import {
+  useAtmosphereSampleData,
+  useSetAtmosphereSampleData,
+} from '#/features/atmosphereSampleData'
 
 /**
  * Fork device-storage keys turned on/off together by the Witchsky master toggle.
@@ -120,6 +124,8 @@ export function BetaFeaturesSettingsScreen({}: Props) {
     'modInboxTestAccountStatus',
   ])
   const resetModInboxTestData = useResetTestModerationInbox()
+  const atmosphereSampleData = useAtmosphereSampleData()
+  const setAtmosphereSampleData = useSetAtmosphereSampleData()
   const [upstreamPreviews, setUpstreamPreviews] = useStorage(device, [
     'upstreamPreviewFeatures',
   ])
@@ -442,6 +448,64 @@ export function BetaFeaturesSettingsScreen({}: Props) {
                     </Button>
                   )}
                 </View>
+              </View>
+
+              <View style={[a.px_xl, a.py_md, a.gap_sm]}>
+                <Text style={[a.text_md, a.font_semi_bold]}>
+                  <Trans>Atmosphere</Trans>
+                </Text>
+                <Text
+                  style={[
+                    a.text_sm,
+                    a.leading_snug,
+                    t.atoms.text_contrast_medium,
+                  ]}>
+                  <Trans>
+                    Test the Atmosphere tab with sample articles, galleries,
+                    livestreams and apps instead of real ones. Nothing is sent
+                    to Bluesky while this is on.
+                  </Trans>
+                </Text>
+              </View>
+              <FeatureToggle
+                name="atmosphere_sample_data"
+                label={l`Use sample data`}
+                title={<Trans>Use sample data</Trans>}
+                description={
+                  <Trans>
+                    Fills the Activity and Apps tabs with sample content. Likes,
+                    recommends and subscriptions only change on this device.
+                  </Trans>
+                }
+                value={atmosphereSampleData}
+                onChange={setAtmosphereSampleData}
+              />
+              <View style={[a.px_xl, a.pb_md, a.gap_sm]}>
+                {upstreamPreviews?.[Features.AtmosphereScreenEnable] ? (
+                  <View style={[a.flex_row, a.gap_sm, a.flex_wrap]}>
+                    <Button
+                      label={l`Open Atmosphere`}
+                      size="small"
+                      color="secondary_inverted"
+                      onPress={() => navigation.navigate('Atmosphere')}>
+                      <ButtonText>
+                        <Trans>Open Atmosphere</Trans>
+                      </ButtonText>
+                    </Button>
+                  </View>
+                ) : (
+                  <Text
+                    style={[
+                      a.text_sm,
+                      a.leading_snug,
+                      t.atoms.text_contrast_medium,
+                    ]}>
+                    <Trans>
+                      Turn on the Atmosphere tab under Upstream previews to
+                      open it.
+                    </Trans>
+                  </Text>
+                )}
               </View>
 
               <View style={[a.px_xl, a.pt_md, a.gap_xs]}>
