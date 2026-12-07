@@ -226,6 +226,11 @@ export function BetaFeaturesSettingsScreen({}: Props) {
           label: l`Share posts as images`,
           description: l`Adds “Share as image” to the share menu, which turns a post into a picture you can save or post to an Instagram Story. Android and iOS only.`,
         }
+      case Features.PostAtmosphereEmbedEnable:
+        return {
+          label: l`Atmosphere cards in posts`,
+          description: l`Shows links to articles, publications and photo galleries in posts as Atmosphere cards, with recommend, subscribe and favorite buttons. Only works for links Bluesky has already loaded the details for.`,
+        }
       default:
         return {label: feature, description: ''}
     }

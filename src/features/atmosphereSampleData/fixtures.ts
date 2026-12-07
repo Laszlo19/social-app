@@ -508,6 +508,28 @@ export function sampleRecommendations() {
 }
 
 /*
+ * Single-kind recommendations (getAtmosphereRecommendations), e.g. the
+ * publications carousel in the Activity tab. Feedback stays off as above.
+ */
+export function sampleRecommendationsOfKind(
+  kind: string | undefined,
+  limit = 25,
+) {
+  const views =
+    kind === 'articles'
+      ? Object.values(articles)
+      : kind === 'galleries'
+        ? Object.values(galleries)
+        : Object.values(publications)
+  return {
+    recIdStr: '',
+    feedUri: '',
+    feedDid: '',
+    items: views.slice(0, limit).map(view => ({view})),
+  }
+}
+
+/*
  * Apps (getAtmosphereApps), one or two per category.
  */
 
