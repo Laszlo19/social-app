@@ -1112,7 +1112,7 @@ export type Events = {
     tab: 'reports' | 'account'
   }
   'moderation:inbox:viewAccountStatus': {
-    status: 'warning' | 'atRisk'
+    status: 'good' | 'warning' | 'atRisk'
   }
   'moderation:inbox:viewReport': {}
   'moderation:inbox:viewNotice': {}

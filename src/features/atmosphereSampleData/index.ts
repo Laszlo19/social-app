@@ -16,6 +16,7 @@ import {
   sampleApps,
   sampleExplore,
   sampleRecommendations,
+  sampleRecommendationsOfKind,
   sampleRecordViews,
   sampleTimeline,
 } from './fixtures'
@@ -29,6 +30,7 @@ const QUERY_ROOTS = [
   'useAtmosphereExploreQuery',
   'useActivityFeedQuery',
   'useActivityListQuery',
+  'useRecommendedPublicationsQuery',
 ]
 
 /** Long enough to see loading states, short enough not to get in the way. */
@@ -38,7 +40,14 @@ const DELAY_MS = 300
  * The AppView methods answered with sample content. Any other method goes to
  * the real AppView.
  */
-type SampleParams = {cursor?: string; records?: {uri: string}[]} | undefined
+type SampleParams =
+  | {
+      cursor?: string
+      records?: {uri: string}[]
+      kind?: string
+      limit?: number
+    }
+  | undefined
 
 const RESPONSES = new Map<unknown, (params: SampleParams) => unknown>([
   [app.bsky.unspecced.getAtmosphereApps, () => sampleApps()],
@@ -46,6 +55,10 @@ const RESPONSES = new Map<unknown, (params: SampleParams) => unknown>([
   [
     app.bsky.unspecced.getAtmosphereRecommendedActivity,
     () => sampleRecommendations(),
+  ],
+  [
+    app.bsky.unspecced.getAtmosphereRecommendations,
+    params => sampleRecommendationsOfKind(params?.kind, params?.limit),
   ],
   [
     app.bsky.unspecced.getAtmosphereTimelineV2,

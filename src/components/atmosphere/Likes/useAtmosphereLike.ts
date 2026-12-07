@@ -227,8 +227,15 @@ export function useAtmosphereLike(
   })
 
   const isLiked = !!likeUri
+  /*
+   * Signed-in views always carry `viewer` unless the appview failed to look
+   * up the viewer's like, and liking then could create a duplicate.
+   */
+  const canLike = !!subjectUri && (!did || !!view.viewer)
 
-  const toggle = () =>
+  const toggle = () => {
+    // Nothing to write, so no haptics, metrics or welcome either.
+    if (!canLike) return
     requireAuth(async () => {
       haptics.tap()
       logAction({kind, action: isLiked ? 'remove' : 'add', source})
@@ -274,13 +281,10 @@ export function useAtmosphereLike(
         Toast.show(message, {type: 'error'})
       }
     })
+  }
 
   return {
-    /*
-     * Signed-in views always carry `viewer` unless the appview failed to look
-     * up the viewer's like, and liking then could create a duplicate.
-     */
-    canLike: !!subjectUri && (!did || !!view.viewer),
+    canLike,
     isLiked,
     likeCount,
     toggle,

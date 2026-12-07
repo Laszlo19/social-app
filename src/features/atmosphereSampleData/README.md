@@ -54,6 +54,7 @@ These are the lines that can conflict when merging upstream:
 | `src/screens/Atmosphere/data/useAtmosphereExploreQuery.ts` | `useAppviewClient()` → `useAtmosphereClient()`               |
 | `src/screens/Atmosphere/ActivityTab/useActivityFeedQuery.ts` | `useAppviewClient()` → `useAtmosphereClient()`             |
 | `src/screens/Atmosphere/ActivityList/useActivityListQuery.ts` | `useAppviewClient()` → `useAtmosphereClient()`            |
+| `src/screens/Atmosphere/ActivityTab/interstitials/useRecommendedPublicationsQuery.ts` | `useAppviewClient()` → `useAtmosphereClient()` |
 | `src/components/atmosphere/Likes/useAtmosphereLike.ts`    | `usePdsClient()` → `useAtmosphereWriteClient()`              |
 | `src/components/atmosphere/Dialogs/AtmosphereFirstActionWelcomeDialog.tsx` | Sample-mode branch at the top of `onCreate` |
 | `src/storage/schema.ts`                                   | `atmosphereSampleData?: boolean`                             |
@@ -68,6 +69,7 @@ their version, then redo the swap.
 | ---------------------------------- | ----------------------- | ------------------------- |
 | `getAtmosphereTimelineV2`          | `useActivityFeedQuery`  | `sampleTimeline(cursor)`  |
 | `getAtmosphereRecommendedActivity` | `useActivityFeedQuery`  | `sampleRecommendations()` |
+| `getAtmosphereRecommendations`     | `useRecommendedPublicationsQuery` | `sampleRecommendationsOfKind(kind, limit)` |
 | `getAtmosphereRecordViews`         | `useActivityListQuery`  | `sampleRecordViews()`     |
 | `getAtmosphereApps`                | `useAtmosphereAppsQuery` | `sampleApps()`           |
 | `getAtmosphereExploreTab`          | `useAtmosphereExploreQuery` | `sampleExplore()`     |
@@ -118,25 +120,13 @@ Then work through this list:
 5. **Renamed query key roots.** If a hook's key root changes, update
    `QUERY_ROOTS`, or turning sample data off won't reload that screen.
 
-### Known upstream work to pick up on the next merge
+### Not covered
 
-As of 2026-12-06, upstream main is ahead of the fork:
-
-- **`getAtmosphereRecommendations`** (#12608) is a new endpoint used by
-  `src/screens/Atmosphere/ActivityTab/interstitials/useRecommendedPublicationsQuery.ts`
-  for the publications carousel. After merging:
-  - Switch that hook to `useAtmosphereClient()`.
-  - Add `'useRecommendedPublicationsQuery'` to `QUERY_ROOTS`.
-  - Add a fixture returning `{items, recIdStr: '', feedUri: '', feedDid: ''}`,
-    where each item is `{view}` with a `viewArticlePublication` view. The
-    request's `kind` is `articles`, `publications` or `galleries`, so return
-    publications, articles or galleries to match, limited to `params.limit`.
-- **`getAtmosphereRecommendedActivity`** now also requires `feedUri` and
-  `feedDid`. `sampleRecommendations()` already returns them (empty).
-- **Atmosphere embeds in posts** (#12603) render from the post's own embed, not
-  from these endpoints, so sample data doesn't cover them.
-- **Card and activity feed layout refresh** (#12596) changes rendering only;
-  re-check the screens with sample data on after merging.
+- **Atmosphere cards in posts** (#12603, the `post_atmosphere_embed:enable`
+  Upstream preview) render from the post's own link embed, not from these
+  endpoints, so sample data doesn't change them. Their like buttons do go
+  through `useAtmosphereLike`, so with sample data on, liking one of those
+  real cards is faked too.
 
 ## Rules for fixtures
 
