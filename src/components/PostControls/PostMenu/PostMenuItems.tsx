@@ -99,6 +99,12 @@ import * as Toast from '#/components/Toast'
 import {useAnalytics} from '#/analytics'
 import {IS_INTERNAL, IS_NATIVE} from '#/env'
 import {
+  EditPostIcon,
+  EditPostMenuItemText,
+  useEditPostMenuItemLabel,
+} from '#/features/editPost/EditPostMenuItem'
+import {useEditPostState} from '#/features/editPost/useEditPostState'
+import {
   useFeedFeedbackContext,
   useFeedItemFeedback,
 } from '#/features/feedFeedback'
@@ -186,6 +192,9 @@ let PostMenuItems = ({
   )
   const isPostHidden = hiddenPosts && hiddenPosts.includes(postUri)
   const isAuthor = postAuthor.did === currentAccount?.did
+  const editPostState = useEditPostState(post)
+  const editPostLabel = useEditPostMenuItemLabel(editPostState)
+  const {openComposer} = useOpenComposer()
   const isRootPostAuthor = new AtUri(rootUri).host === currentAccount?.did
   const threadgateHiddenReplies = useMergedThreadgateHiddenReplies({
     threadgateRecord,
@@ -623,6 +632,16 @@ let PostMenuItems = ({
         {isAuthor && (
           <>
             <Menu.Group>
+              {editPostState.status !== 'unavailable' && (
+                <Menu.Item
+                  testID="postDropdownEditBtn"
+                  label={editPostLabel}
+                  disabled={editPostState.status !== 'available'}
+                  onPress={() => openComposer({editPost: post})}>
+                  <EditPostMenuItemText state={editPostState} />
+                  <Menu.ItemIcon icon={EditPostIcon} position="right" />
+                </Menu.Item>
+              )}
               <Menu.Item
                 testID="pinPostBtn"
                 label={
