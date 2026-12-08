@@ -121,7 +121,7 @@ toggle gates all fork sections, with the Witchsky master nested inside.
 | Change | Source | Commits |
 |---|---|---|
 | Fork toggles in Beta features (replaced the old Experimental features screen) | Fork, adapting upstream 1.128 | `033dd97ed` `234d6f8c7` |
-| **Upstream previews**: in-development upstream features off by default, each with a toggle (Keep your place in Following, Atmosphere tab, Share posts as images, Atmosphere cards in posts) | Fork | `95a2015a1` `b52e5cd38` `c68517420` |
+| **Upstream previews**: in-development upstream features off by default, each with a toggle (Keep your place in Following, Atmosphere tab, Share posts as images, Atmosphere cards in posts, Edit posts) | Fork | `95a2015a1` `b52e5cd38` `c68517420` |
 | **Moderation inbox sample data**: the real inbox, or generated reports and notices covering every status, action and appeal state, with a chosen standing banner; writes stay local (`moderation-inbox-test-data.ts`) | Fork | `50a45f78f` `c85748f8e` |
 | **Atmosphere sample data**: the Activity, Apps and "+# more" screens read built-in fixtures instead of the AppView; recommends, favorites and subscriptions stay local; feedback off. Update steps after upstream merges in `src/features/atmosphereSampleData/README.md` | Fork | `75cd2fa64` |
 | Find friends: new invite UI by default, legacy contacts opt-in | Fork | `394ea411b` `6e864df3e` |
