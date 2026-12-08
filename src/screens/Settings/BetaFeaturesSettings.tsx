@@ -226,6 +226,11 @@ export function BetaFeaturesSettingsScreen({}: Props) {
           label: l`Share posts as images`,
           description: l`Adds “Share as image” to the share menu, which turns a post into a picture you can save or post to an Instagram Story. Android and iOS only.`,
         }
+      case Features.PostEditingEnable:
+        return {
+          label: l`Edit posts`,
+          description: l`Adds “Edit post” to the menu on your own posts for five minutes after posting, once per post. Your account must be at least a week old. Edited posts show “Edited” and their earlier version.`,
+        }
       case Features.PostAtmosphereEmbedEnable:
         return {
           label: l`Atmosphere cards in posts`,

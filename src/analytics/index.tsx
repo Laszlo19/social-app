@@ -369,6 +369,7 @@ export const UPSTREAM_PREVIEW_FEATURES: readonly Features[] = [
   Features.AtmosphereScreenEnable,
   Features.PostImageEnable,
   Features.PostAtmosphereEmbedEnable,
+  Features.PostEditingEnable,
 ]
 
 /**
