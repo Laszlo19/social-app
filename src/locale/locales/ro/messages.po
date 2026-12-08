@@ -8,7 +8,7 @@ msgstr ""
 "Language: ro\n"
 "Project-Id-Version: tempp\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-03 11:22\n"
+"PO-Revision-Date: 2026-12-08 11:15\n"
 "Last-Translator: \n"
 "Language-Team: Romanian\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
@@ -166,7 +166,7 @@ msgstr "{0, plural, one {O apreciere} few {# aprecieri} other {# de aprecieri}}"
 #: src/components/dialogs/SearchablePeopleList.tsx:580
 #: src/components/dms/InitiateChatFlow.tsx:1071
 msgid "{0, plural, one {# member} other {# members}}"
-msgstr "{0, plural, one {un membru} few {# membrii} other {# de membrii}}"
+msgstr "{0, plural, one {un membru} few {# membri} other {# de membri}}"
 
 #. placeholder {0}: diff.value
 #: src/lib/hooks/useTimeAgo.ts:149
@@ -215,7 +215,7 @@ msgstr "{0, plural, one {Un element necitit} few {# elemente necitite} other {# 
 #. placeholder {0}: Math.floor(count / 10) * 10
 #: src/screens/Atmosphere/ActivityTab/interstitials/FeaturedAppsInterstitial.tsx:228
 msgid "{0, plural, one {#+ app in the Atmosphere} other {#+ apps in the Atmosphere}}"
-msgstr ""
+msgstr "{0, plural, one {Peste o aplicație pe Atmosferă} few {Peste # aplicații pe Atmosferă} other {Peste # de aplicații pe Atmosferă}}"
 
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
 #. placeholder {0}: view.readingTime
@@ -275,7 +275,7 @@ msgstr "{0, plural, one {} few {# persoane s-au}other {# de persoane s-au}} ală
 #. placeholder {0}: starterPack.list.listItemCount - 4
 #: src/components/dialogs/StarterPackDialog.tsx:351
 msgid "{0, plural, other {+# more}}"
-msgstr "{0, plural, one {} few {+încă #}other {+încă #}}"
+msgstr "{0, plural, one {încă #} few {încă #} other {încă #}}"
 
 #. placeholder {0}: aaRegionConfig.minAccessAge
 #: src/screens/Signup/StepInfo/index.tsx:329
@@ -476,7 +476,7 @@ msgstr "{0}/{1}"
 #: src/components/dms/ChatInvite/Card.tsx:64
 #: src/components/intents/GroupChatJoinDialog.tsx:346
 msgid "{0}/{1} {2, plural, one {member} other {members}}"
-msgstr "{0}/{1} {2, plural, one {membru} few {membrii} other {de membrii}}"
+msgstr "{0}/{1} {2, plural, one {membru} few {membri} other {de membri}}"
 
 #. Badge showing the current image position out of the total number of images in a gallery.
 #. placeholder {0}: index + 1
@@ -506,7 +506,7 @@ msgstr "Peste {0} de cereri"
 #. placeholder {0}: i18n.number(UNREAD_NOTIFICATION_CAP - 1)
 #: src/screens/Moderation/index.tsx:173
 msgid "{0}+ updates"
-msgstr "peste {0} actualizări"
+msgstr "peste {0} de actualizări"
 
 #. How many days have passed, displayed in a narrow form
 #. placeholder {0}: diff.value
@@ -634,7 +634,7 @@ msgstr "{count, plural, =0 {Nicio cerere de alăturare} one {o cerere de alătur
 #. placeholder {1}: formatCount(i18n, count)
 #: src/components/atmosphere/StandardSite/PublicationCard.tsx:293
 msgid "{count, plural, one {{0} subscriber} other {{1} subscribers}}"
-msgstr "{count, plural, one {Un abonat} few {{0} abonați} other {{1} de abonați}}"
+msgstr "{count, plural, one {Un abonat} few {{0} abonați} other {{0} de abonați}}"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:58
 msgid "{count, plural, one {# account} other {# accounts}}"
@@ -643,7 +643,7 @@ msgstr "{count, plural, one {un cont} few {# conturi} other {# de conturi}}"
 #. How many apps are in the Atmosphere apps catalog.
 #: src/screens/Atmosphere/ActivityTab/interstitials/FeaturedAppsInterstitial.tsx:221
 msgid "{count, plural, one {# app in the Atmosphere} other {# apps in the Atmosphere}}"
-msgstr ""
+msgstr "{count, plural, one {O aplicație pe Atmosferă} few {# aplicații pe Atmosferă} other {# de aplicații pe Atmosferă}}"
 
 #: src/components/dms/SystemMessageGroup.tsx:38
 msgid "{count, plural, one {# chat update} other {# chat updates}}"
@@ -679,21 +679,21 @@ msgstr "{count, plural, one {o vizualizare} few {# vizualizări} other {# de viz
 #. Below a list of someone’s articles, opens the rest of them.
 #: src/screens/Atmosphere/activity/components/ActivityGroupList.tsx:203
 msgid "{count, plural, one {+# more article} other {+# more articles}}"
-msgstr ""
+msgstr "{count, plural, one {Încă un articol} few {Încă # articole} other {Încă # de articole}}"
 
 #. Below a list of someone’s photo galleries, opens the rest of them.
 #: src/screens/Atmosphere/activity/components/ActivityGroupList.tsx:210
 msgid "{count, plural, one {+# more gallery} other {+# more galleries}}"
-msgstr ""
+msgstr "{count, plural, one {Încă o galerie} few {Încă # galerii} other {Încă # de galerii}}"
 
 #. Below a list of publications someone subscribed to, opens the rest of them.
 #: src/screens/Atmosphere/activity/components/ActivityGroupList.tsx:218
 msgid "{count, plural, one {+# more publication} other {+# more publications}}"
-msgstr ""
+msgstr "{count, plural, one {Încă o publicație} few {Încă # publicații} other {Încă # de publicații}}"
 
 #: src/components/Post/Embed/GalleryFallbackEmbed.tsx:67
 msgid "{count, plural, one {Refresh the page to see it.} other {Refresh the page to see them all.}}"
-msgstr ""
+msgstr "{count, plural, one {Reîmprospătați pagina pentru a o vedea.} few {Reîmprospătați pagina pentru a le vedea pe toate.} other {Reîmprospătați pagina pentru a le vedea pe toate.}}"
 
 #: src/features/profileLinks/components/ProfileLinks.tsx:363
 msgid "{count, plural, one {Show # more link} other {Show # more links}}"
@@ -722,7 +722,7 @@ msgstr "{date} la {time}"
 
 #: src/features/editPost/EditPostMenuItem.tsx:66
 msgid "{daysLeft, plural, one {You can edit posts in # day} other {You can edit posts in # days}}"
-msgstr ""
+msgstr "{daysLeft, plural, one {Puteți edita postări peste o zi} few {Puteți edita postări peste # zile} other {Puteți edita postări peste # de zile}}"
 
 #: src/screens/ModerationInbox/Notice.tsx:411
 msgid "{detailsLength} of {MAX_REPORT_REASON_GRAPHEME_LENGTH} characters used"
@@ -760,7 +760,7 @@ msgstr "{feedCount, plural, one {un flux} few {# fluxuri} other {# de fluxuri}}"
 
 #: src/screens/Search/components/SearchHistory.tsx:208
 msgid "{filterCount, plural, one {+# filter} other {+# filters}}"
-msgstr "{filterCount, plural, one {peste un filtru} few {peste # filtre} other {peste # de filtre}}"
+msgstr "{filterCount, plural, one {cu un filtru} few {cu # filtre} other {cu # de filtre}}"
 
 #: src/components/ProfileHoverCard/index.web.tsx:601
 msgid "{following} following"
@@ -1093,11 +1093,11 @@ msgstr "{replierDisplayName} v-a răspuns"
 
 #: src/screens/Post/PostEditHistory.tsx:241
 msgid "{replyCount, plural, one {# reply} other {# replies}}"
-msgstr ""
+msgstr "{replyCount, plural, one {un răspuns} few {# răspunsuri} other {# de răspunsuri}}"
 
 #: src/screens/Post/PostEditHistory.tsx:247
 msgid "{repostCount, plural, one {# repost} other {# reposts}}"
-msgstr ""
+msgstr "{repostCount, plural, one {o repostare} few {# repostări} other {# de repostări}}"
 
 #. The number of requests to join a group chat.
 #: src/screens/Messages/ConversationSettings/MembersAndRequests.tsx:61
@@ -1107,11 +1107,11 @@ msgstr "{requestCount, plural, one {o cerere} few {# cereri} other {# de cereri}
 #. Displayed when there are more than 20 requests to join a group chat
 #: src/screens/Messages/ConversationSettings/MembersAndRequests.tsx:56
 msgid "{requestCount}+ requests"
-msgstr "Încă {requestCount} de cereri"
+msgstr "Peste {requestCount} de cereri"
 
 #: src/components/TranslatorBadge.tsx:50
 msgid "{rolePhrase} for {name}"
-msgstr ""
+msgstr "{rolePhrase} pentru {name}"
 
 #: src/screens/ModerationInbox/Notice.tsx:232
 msgid "{serviceName} removed your content for violating our <0>Community Guidelines</0>."
@@ -1122,7 +1122,7 @@ msgstr "{serviceName} v-a eliminat conținutul pentru încălcarea <0>Regulilor 
 #. placeholder {1}: formatCount(i18n, subscriberCount)
 #: src/components/atmosphere/StandardSite/PublicationCardListItem.tsx:99
 msgid "{subscriberCount, plural, one {{0} subscriber} other {{1} subscribers}}"
-msgstr ""
+msgstr "{subscriberCount, plural, one {{0} abonat} few {{1} abonați} other {{1} de abonați}}"
 
 #. When and on which app the activity happened, e.g. "6h ago on pckt". {timeElapsed} is already translated. The app name includes its icon. You can reorder the time and app name, e.g. "<0>{appName}</0>で{timeElapsed}".
 #: src/screens/Atmosphere/activity/components/ActivityHeader.tsx:68
@@ -1658,11 +1658,11 @@ msgstr "Cont restabilit"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:411
 msgid "Account standing banner"
-msgstr ""
+msgstr "Banner privind starea contului"
 
 #: src/lib/hooks/useUpdateWidgets.ts:68
 msgid "Account statistics"
-msgstr ""
+msgstr "Statistici cont"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StatusSubjectPreview.tsx:56
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StatusSubjectPreview.tsx:81
@@ -1769,7 +1769,7 @@ msgstr "Adăugați {displayName} la pachetul de pornire"
 
 #: src/screens/Settings/NavigationBarSettings.tsx:302
 msgid "Add {label} to the bar"
-msgstr ""
+msgstr "Adăugați {label} la bară"
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:113
 #: src/view/com/composer/labels/LabelsBtn.tsx:118
@@ -1858,7 +1858,7 @@ msgstr "Adăugare filtru"
 
 #: src/components/dms/AddMembersFlow.tsx:492
 msgid "Add group chat members"
-msgstr "Adăugați membrii la conversația de grup"
+msgstr "Adăugați membri la conversația de grup"
 
 #: src/view/com/feeds/ComposerPrompt.tsx:237
 msgid "Add image"
@@ -1995,7 +1995,7 @@ msgstr "Cont adăugat la pachetul de pornire"
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:221
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:226
 msgid "Adding members to list..."
-msgstr "Se adaugă membrii la listă..."
+msgstr "Se adaugă membri la listă..."
 
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:117
 msgid "Additional details (limit 1000 characters)"
@@ -2236,7 +2236,7 @@ msgstr "Textul alternativ descrie imaginile pentru utilizatorii cu deficiențe d
 
 #: src/screens/Post/PostEditHistory.tsx:184
 msgid "ALT text edited"
-msgstr ""
+msgstr "Text alternativ editat"
 
 #. placeholder {0}: i18n.number(MAX_ALT_TEXT)
 #: src/view/com/composer/GifAltText.tsx:205
@@ -2617,7 +2617,7 @@ msgstr "Aplicații"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:642
 msgid "AppView DID override"
-msgstr ""
+msgstr "Suprascriere AppView DID"
 
 #. placeholder {0}: niceDate(i18n, createdAt, 'medium')
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:673
@@ -2758,7 +2758,7 @@ msgstr "Întrebări frecvente despre Protocolul AT"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:418
 msgid "At-risk banner"
-msgstr ""
+msgstr "Banner de avertizare privind riscurile"
 
 #: src/features/customNav/catalog.tsx:230
 #: src/Navigation.tsx:209
@@ -2774,7 +2774,7 @@ msgstr ""
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:221
 msgid "Atmosphere tab"
-msgstr ""
+msgstr "Fila Atmosferă"
 
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:16
 msgid "Audio"
@@ -3242,7 +3242,7 @@ msgstr "Încălcarea regulilor site-ului"
 #: src/screens/Settings/BetaFeaturesSettings.tsx:585
 #: src/screens/Settings/BetaFeaturesSettings.tsx:586
 msgid "Bridged fediverse links"
-msgstr ""
+msgstr "Link-uri conectate la fediverse"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:194
 msgid "Bring up to 50 friends together in one chat."
@@ -3330,14 +3330,14 @@ msgstr "De {0}"
 #: src/components/atmosphere/StandardSite/Document.tsx:395
 #: src/components/atmosphere/StandardSite/DocumentListItem.tsx:156
 msgid "by {authorLink}"
-msgstr ""
+msgstr "de {authorLink}"
 
 #. Under the name of the publication an article was published in: the author's linked handle and the app, whose name includes its icon.
 #. Under the name of the publication an article was published in: the author's linked handle and the app, whose name includes its icon.
 #: src/components/atmosphere/StandardSite/Document.tsx:391
 #: src/components/atmosphere/StandardSite/DocumentListItem.tsx:152
 msgid "by {authorLink} on {appName}"
-msgstr ""
+msgstr "de {authorLink} pe {appName}"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:88
 msgid "By {authorName}"
@@ -4111,7 +4111,7 @@ msgstr "Închide compozitorul de postări și elimină ciorna"
 
 #: src/features/editPost/EditPostComposer.tsx:256
 msgid "Closes the editor and discards your changes"
-msgstr ""
+msgstr "Închide editorul și renunță la modificările efectuate"
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
@@ -4385,7 +4385,7 @@ msgstr "Continuați la pasul următor"
 #: src/components/contacts/screens/GetContacts.tsx:306
 #: src/components/contacts/screens/GetContacts.tsx:316
 msgid "Continue without contacts"
-msgstr ""
+msgstr "Continuați fără contacte"
 
 #: src/screens/Messages/Conversation.tsx:66
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:26
@@ -4492,7 +4492,7 @@ msgstr "Copiere DID"
 
 #: src/view/com/util/error/ErrorScreen.tsx:99
 msgid "Copy error details"
-msgstr ""
+msgstr "Copiere detalii eroare"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:198
 msgid "Copy gallery AT URI"
@@ -4731,7 +4731,7 @@ msgstr "Nu s-a putut partaja imaginea"
 #: src/components/atmosphere/Likes/useAtmosphereLike.ts:269
 msgctxt "toast"
 msgid "Couldn’t update your favorite"
-msgstr "Nu s-au putut actualiza aprecierile"
+msgstr "Nu s-a putut actualiza aprecierea"
 
 #: src/components/atmosphere/Likes/useAtmosphereLike.ts:263
 msgctxt "toast"
@@ -4746,7 +4746,7 @@ msgstr "Nu s-a putut actualiza abonamentul dvs."
 #: src/screens/Settings/CountsMetricsSettings.tsx:107
 #: src/screens/Settings/CountsMetricsSettings.tsx:111
 msgid "Count format"
-msgstr ""
+msgstr "Format număr"
 
 #: src/components/Gallery/Storybook.tsx:469
 msgid "Counter"
@@ -4762,7 +4762,7 @@ msgstr "Prefix țară"
 #: src/screens/Settings/ContentAndMediaSettings.tsx:90
 #: src/screens/Settings/CountsMetricsSettings.tsx:45
 msgid "Counts & metrics"
-msgstr ""
+msgstr "Numere și valori"
 
 #: src/components/Gallery/Storybook.tsx:502
 msgid "Counts how many times it was focused and pressed"
@@ -5045,17 +5045,17 @@ msgstr "Ștergere cont"
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:191
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:238
 msgid "Delete account \"{currentHandle}\""
-msgstr ""
+msgstr "Ștergeți contul „{currentHandle}”"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:1003
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:1034
 msgid "Delete and redraft"
-msgstr ""
+msgstr "Ștergeți și reschițați"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:1031
 msgid "Delete and redraft?"
-msgstr ""
+msgstr "Ștergeți și reschițați?"
 
 #: src/screens/Settings/AppPasswords.tsx:188
 msgid "Delete app password"
@@ -5409,7 +5409,7 @@ msgstr "Nu aveți un cod sau aveți nevoie de unul nou? <0>Faceți clic aici.</0
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:277
 msgid "Don't see a code? <0>Click here to resend.</0>"
-msgstr ""
+msgstr "Nu vedeți un cod? <0>Faceți clic aici pentru a-l retrimite.</0>"
 
 #: src/components/dialogs/EmailDialog/components/ResendEmailText.tsx:36
 msgid "Don't see an email? <0>Click here to resend.</0>"
@@ -5611,7 +5611,7 @@ msgstr "Editare {0}"
 
 #: src/features/editPost/EditPostComposer.tsx:523
 msgid "Edit alt text"
-msgstr ""
+msgstr "Editați textul alternativ"
 
 #: src/view/com/util/UserAvatar.tsx:472
 #: src/view/com/util/UserBanner.tsx:132
@@ -5629,7 +5629,7 @@ msgstr "Editare nume grup"
 
 #: src/screens/Post/PostEditHistory.tsx:55
 msgid "Edit history"
-msgstr ""
+msgstr "Istoric editări"
 
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:86
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:90
@@ -5701,12 +5701,12 @@ msgstr "Editare persoane"
 #: src/features/editPost/EditPostMenuItem.tsx:39
 #: src/features/editPost/EditPostMenuItem.tsx:48
 msgid "Edit post"
-msgstr ""
+msgstr "Editare postare"
 
 #: src/features/editPost/EditPostComposer.tsx:290
 msgctxt "action"
 msgid "Edit post"
-msgstr ""
+msgstr "Editare postare"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
@@ -5715,18 +5715,18 @@ msgstr "Editați setările de interacțiune ale postărilor"
 
 #: src/features/editPost/EditPostComposer.tsx:330
 msgid "Edit post text"
-msgstr ""
+msgstr "Editați textul postării"
 
 #. placeholder {0}: formatTimeRemaining(state.timeRemaining)
 #: src/features/editPost/EditPostMenuItem.tsx:18
 msgid "Edit post, {0} left"
-msgstr ""
+msgstr "Editați postarea, {0} rămase"
 
 #. Name for a feature flag
 #: src/analytics/features/index.ts:148
 #: src/screens/Settings/BetaFeaturesSettings.tsx:231
 msgid "Edit posts"
-msgstr ""
+msgstr "Editare postări"
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
@@ -5774,12 +5774,12 @@ msgstr "Editați-vă pachetul de pornire"
 #: src/components/Post/Edited.tsx:100
 #: src/screens/Post/PostEditHistory.tsx:79
 msgid "Edited"
-msgstr ""
+msgstr "Editat"
 
 #: src/components/Post/Edited.tsx:47
 #: src/components/Post/Edited.tsx:76
 msgid "Edited, view edit history"
-msgstr ""
+msgstr "Editat, vizualizați istoricul modificărilor"
 
 #: src/lib/interests.ts:59
 msgid "Education"
@@ -5873,11 +5873,11 @@ msgstr "Activare conținut pentru adulți"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:558
 msgid "Enable all Witchsky features - accent colors, square avatars, counts controls, PDSls links, and more. Disabling turns everything off and hides the controls."
-msgstr ""
+msgstr "Activați toate caracteristicile Witchsky - culori accentuate, avatare pătrate, comenzile de numărare, link-uri PDSls și multe altele. Dezactivarea dezactivează totul și ascunde comenzile."
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:555
 msgid "Enable all Witchsky fork features"
-msgstr ""
+msgstr "Activează toate caracteristicile Witchsky"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:259
 #: src/screens/Settings/BetaFeaturesSettings.tsx:266
@@ -6637,13 +6637,13 @@ msgstr "Aplicații recomandate"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:532
 msgid "Features Bluesky is still building. They may be unfinished or change between updates."
-msgstr ""
+msgstr "Caracteristici pe care Bluesky încă le dezvoltă. Este posibil să fie neterminate sau să se modifice între actualizări."
 
 #: src/features/customNav/catalog.tsx:241
 #: src/Navigation.tsx:658
 #: src/screens/PlaceholderTimelines.tsx:61
 msgid "Federated"
-msgstr ""
+msgstr "Federat"
 
 #: src/Navigation.tsx:380
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
@@ -6912,7 +6912,7 @@ msgstr "Finalizare"
 #. Description of a feature flag (Edit posts)
 #: src/analytics/features/index.ts:154
 msgid "Fix a typo or add alt text in the first five minutes after posting."
-msgstr ""
+msgstr "Corectați o greșeală de scriere sau adăugați text alternativ în primele cinci minute după postare."
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:149
 msgctxt "Name of app icon variant"
@@ -7155,7 +7155,7 @@ msgstr "Pentru conturile de organizație, utilizați data nașterii persoanei re
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:194
 msgid "For security reasons, we'll need to send a confirmation code to your email address <0>{currentEmail}</0>."
-msgstr ""
+msgstr "Din motive de securitate, va trebui să trimitem un cod de confirmare la adresa dvs. de e-mail <0>{currentEmail}</0>."
 
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:209
 msgid "For security reasons, you won't be able to view this again. If you lose this app password, you'll need to generate a new one."
@@ -7239,7 +7239,7 @@ msgstr "De la aceste persoane"
 #: src/components/atmosphere/StandardSite/Document.tsx:358
 #: src/components/atmosphere/StandardSite/DocumentListItem.tsx:170
 msgid "From: <0>{0}</0>"
-msgstr ""
+msgstr "De la: <0>{0}</0>"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:105
 msgid "Further violations of our Community Guidelines could lead to permanent suspension."
@@ -7257,7 +7257,7 @@ msgstr "Galerie de {authorName}"
 #: src/screens/Settings/BetaFeaturesSettings.tsx:305
 #: src/screens/Settings/BetaFeaturesSettings.tsx:306
 msgid "Gallery fallback"
-msgstr ""
+msgstr "Galerie fallback"
 
 #: src/components/Gallery/Storybook.tsx:487
 msgid "Gallery text field"
@@ -7315,7 +7315,7 @@ msgstr "Conversație Germ reconectată"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:274
 msgid "Get early access to experimental features we're testing. Controls the fork toggles below."
-msgstr ""
+msgstr "Obține acces anticipat la caracteristicile experimentale pe care le testăm. Controlează opțiunile de mai jos."
 
 #: src/view/shell/Drawer.tsx:498
 msgid "Get help"
@@ -7814,7 +7814,7 @@ msgstr "Ascundere"
 
 #: src/screens/Settings/CountsMetricsSettings.tsx:62
 msgid "Hide counts"
-msgstr ""
+msgstr "Ascundere numere"
 
 #: src/components/dialogs/Embed.tsx:125
 msgid "Hide customization options"
@@ -7846,7 +7846,7 @@ msgstr "Ascundere parolă"
 
 #: src/screens/Settings/CountsMetricsSettings.tsx:67
 msgid "Hide post engagement counts"
-msgstr ""
+msgstr "Ascundeți numărul de interacțiune a postărilor"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
@@ -7855,7 +7855,7 @@ msgstr "Ascundere postare pentru mine"
 
 #: src/screens/Settings/CountsMetricsSettings.tsx:79
 msgid "Hide profile counts"
-msgstr ""
+msgstr "Ascundeți numerele de profil"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:881
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:891
@@ -8341,7 +8341,7 @@ msgstr "Setări de interacțiune"
 
 #: src/lib/hooks/useUpdateWidgets.ts:75
 msgid "Interactions"
-msgstr ""
+msgstr "Interacțiuni"
 
 #: src/components/Gallery/Storybook.tsx:457
 msgid "Interactive children"
@@ -8510,7 +8510,7 @@ msgstr "Invitații, dar personale"
 #. Shown to users on iOS 16.0-16.3, who can update to a supported version.
 #: src/components/dialogs/nuxs/IosVersionSunsetAnnouncement.tsx:60
 msgid "iOS update needed to keep receiving app updates"
-msgstr ""
+msgstr "Este necesară actualizarea iOS pentru a primi în continuare actualizări ale aplicației"
 
 #: src/components/contacts/components/InviteInfo.tsx:47
 msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
@@ -8568,7 +8568,7 @@ msgstr "Alăturați-vă conversației"
 
 #: src/components/localization/LocalizationHelpDialog.tsx:60
 msgid "Join the Discord"
-msgstr ""
+msgstr "Alăturați-vă pe Discord"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:61
 msgid "Joined {createdAt}"
@@ -8647,7 +8647,7 @@ msgstr "Etichetele sunt adnotări pentru utilizatori și conținut. Ele pot fi u
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:130
 msgid "Labels can be added when editing a post, but not removed."
-msgstr ""
+msgstr "Etichetele pot fi adăugate când editați o postare, dar nu pot fi eliminate."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:76
 msgid "Labels on your account"
@@ -8663,7 +8663,7 @@ msgstr "Limbă"
 
 #: src/screens/Post/PostEditHistory.tsx:191
 msgid "Language changed"
-msgstr ""
+msgstr "Limbă modificată"
 
 #: src/Navigation.tsx:285
 msgid "Language Settings"
@@ -8682,11 +8682,11 @@ msgstr "Mai mare"
 
 #: src/lib/hooks/useUpdateWidgets.ts:69
 msgid "Last 30 days"
-msgstr ""
+msgstr "Ultimele 30 de zile"
 
 #: src/lib/hooks/useUpdateWidgets.ts:78
 msgid "Last 7 days"
-msgstr ""
+msgstr "Ultimele 7 zile"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:447
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:180
@@ -8707,7 +8707,7 @@ msgstr "Cele mai recente"
 
 #: src/screens/Settings/NavigationBarSettings.tsx:86
 msgid "Launcher shortcuts"
-msgstr ""
+msgstr "Scurtături lansator"
 
 #: src/components/verification/VerificationsDialog.tsx:169
 #: src/components/verification/VerifierDialog.tsx:137
@@ -8904,7 +8904,7 @@ msgstr "Apreciați 10 postări pentru a instrui fluxul Descoperiți"
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:738
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:740
 msgid "Like as @{0}"
-msgstr ""
+msgstr "Apreciere ca @{0}"
 
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:591
 msgid "Like this feed"
@@ -8917,7 +8917,7 @@ msgstr "Apreciați acest etichetator"
 #. placeholder {0}: account.handle
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:569
 msgid "Liked as @{0}"
-msgstr ""
+msgstr "Apreciat ca @{0}"
 
 #: src/Navigation.tsx:385
 #: src/Navigation.tsx:390
@@ -8996,7 +8996,7 @@ msgstr "Liniar"
 #: src/features/profileLinks/components/LinkFormDialog.tsx:310
 #: src/features/profileLinks/components/LinkFormDialog.tsx:316
 msgid "Link"
-msgstr "Link"
+msgstr "Link-uri"
 
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:61
 msgid "Link copied"
@@ -9155,7 +9155,7 @@ msgstr "Liste care blochează acest utilizator:"
 #: src/screens/Settings/CountsMetricsSettings.tsx:125
 #: src/screens/Settings/CountsMetricsSettings.tsx:127
 msgid "Lite"
-msgstr ""
+msgstr "Simplu"
 
 #. Badge on a livestream thumbnail while it is streaming. Keep it very short.
 #: src/screens/Atmosphere/ActivityTab/LiveNowRow.tsx:324
@@ -9304,7 +9304,7 @@ msgstr "Încarcă postările lipsă dintre acest loc și postările de mai jos"
 #: src/Navigation.tsx:663
 #: src/screens/PlaceholderTimelines.tsx:66
 msgid "Local"
-msgstr ""
+msgstr "Local"
 
 #: src/screens/Messages/ConversationSettings/index.tsx:575
 msgid "Lock"
@@ -9516,15 +9516,15 @@ msgstr "Membri"
 
 #: src/screens/Messages/ConversationSettings/prompts.tsx:98
 msgid "Members can still read chat history but can’t send new messages."
-msgstr "Membrii încă pot citi istoricul conversațiilor, dar nu pot trimite mesaje noi."
+msgstr "Membri încă pot citi istoricul conversațiilor, dar nu pot trimite mesaje noi."
 
 #: src/components/dms/getAddGroupMembersErrorMessage.ts:12
 msgid "Members could not be added because one of the selected accounts has blocked you."
-msgstr "Membrii nu au putut fi adăugați deoarece unul dintre conturile selectate v-a blocat."
+msgstr "Membri nu au putut fi adăugați deoarece unul dintre conturile selectate v-a blocat."
 
 #: src/components/dms/getAddGroupMembersErrorMessage.ts:10
 msgid "Members could not be added because you have blocked one of the selected accounts."
-msgstr "Membrii nu au putut fi adăugați deoarece ați blocat unul dintre conturile selectate."
+msgstr "Membri nu au putut fi adăugați deoarece ați blocat unul dintre conturile selectate."
 
 #: src/components/WhoCanReply.tsx:342
 msgid "mentioned users"
@@ -9963,14 +9963,14 @@ msgstr "Navighează la profilul dvs."
 
 #: src/screens/Settings/NavigationBarSettings.tsx:53
 msgid "Navigation"
-msgstr ""
+msgstr "Navigare"
 
 #: src/features/customNav/settingsCatalog.tsx:273
 #: src/Navigation.tsx:498
 #: src/screens/Settings/AppearanceSettings.tsx:249
 #: src/screens/Settings/AppearanceSettings.tsx:252
 msgid "Navigation bar"
-msgstr ""
+msgstr "Bară de navigare"
 
 #: src/components/moderation/ReportDialog/index.tsx:431
 #: src/components/moderation/ReportDialog/index.tsx:447
@@ -10237,7 +10237,7 @@ msgstr "Niciun filtru de autor"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:416
 msgid "No banner"
-msgstr ""
+msgstr "Fără banner"
 
 #: src/components/contacts/screens/ViewMatches.tsx:689
 msgid "No contacts found"
@@ -10578,7 +10578,7 @@ msgstr "Notă: Această postare este vizibilă numai pentru utilizatorii conecta
 
 #: src/screens/PlaceholderTimelines.tsx:48
 msgid "Nothing here"
-msgstr ""
+msgstr "Nimic aici"
 
 #: src/screens/Atmosphere/ActivityTab/index.tsx:316
 msgid "Nothing here yet. Check back soon."
@@ -10684,7 +10684,7 @@ msgstr "Activată"
 #: src/components/atmosphere/StandardSite/Document.tsx:399
 #: src/components/atmosphere/StandardSite/DocumentListItem.tsx:160
 msgid "on {appName}"
-msgstr ""
+msgstr "pe {appName}"
 
 #. The app a photo gallery is on, e.g. "on Grain". The app name includes its icon.
 #. The app a photo gallery is on, e.g. "on Grain". The app name includes its icon.
@@ -10881,7 +10881,7 @@ msgstr "Deschidere conversație"
 
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:142
 msgid "Open chat member options for {displayName}"
-msgstr "Deschideți opțiunile pentru membrii conversației pentru {displayName}"
+msgstr "Deschideți opțiunile pentru membri conversației pentru {displayName}"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/index.tsx:49
 msgid "Open content"
@@ -10986,7 +10986,7 @@ msgstr "Deschidere transmisiune în direct: {0}"
 #: src/screens/Atmosphere/ActivityTab/LiveNowRow.tsx:169
 #: src/screens/Atmosphere/ActivityTab/LiveNowRow.tsx:195
 msgid "Open livestream: {title}, live on Streamplace"
-msgstr ""
+msgstr "Deschidere transmisiune în direct: {title}, în direct pe Streamplace"
 
 #: src/components/dms/ActionsWrapper.tsx:41
 msgid "Open message options"
@@ -10999,7 +10999,7 @@ msgstr "Deschideți pagina de depanare pentru moderare"
 #: src/screens/Settings/BetaFeaturesSettings.tsx:438
 #: src/screens/Settings/BetaFeaturesSettings.tsx:443
 msgid "Open moderation inbox"
-msgstr ""
+msgstr "Deschidere inbox moderare"
 
 #: src/screens/Moderation/index.tsx:334
 msgid "Open muted words and tags settings"
@@ -11017,7 +11017,7 @@ msgstr "Deschidere pachet"
 #: src/components/atmosphere/PhotoCard/index.tsx:86
 #: src/components/atmosphere/PhotoCard/PhotoCardListItem.tsx:59
 msgid "Open photo gallery"
-msgstr ""
+msgstr "Deschidere galeria foto"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:170
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:174
@@ -11074,11 +11074,11 @@ msgstr "Deschideți jurnalul sistemului"
 
 #: src/lib/hooks/useUpdateWidgets.ts:79
 msgid "Open the app to load interactions"
-msgstr ""
+msgstr "Deschideți aplicația pentru a încărca interacțiunile"
 
 #: src/lib/hooks/useUpdateWidgets.ts:94
 msgid "Open the app to load stats"
-msgstr ""
+msgstr "Deschideți aplicația pentru a încărca statistici"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:448
 msgid "Open this group chat"
@@ -11273,7 +11273,7 @@ msgstr "Sau, conectați-vă la unul dintre celelalte conturi ale dvs."
 
 #: src/screens/Post/PostEditHistory.tsx:77
 msgid "Original"
-msgstr ""
+msgstr "Original"
 
 #: src/components/OTAChannelNotice.tsx:84
 msgid "OTA channel"
@@ -11502,7 +11502,7 @@ msgstr "Persoane pe care le menționați"
 
 #: src/lib/media/save-video.ts:130
 msgid "Permission to access your media library was denied. Please enable it in your system settings."
-msgstr ""
+msgstr "Permisiunea de a accesa biblioteca media a fost refuzată. Vă rugăm să o activați în setările de sistem."
 
 #: src/lib/media/save-image.ios.ts:25
 #: src/lib/media/save-image.ts:69
@@ -11537,7 +11537,7 @@ msgstr "Fotografie"
 
 #: src/components/atmosphere/PhotoCard/PhotoCardListItem.tsx:81
 msgid "Photo gallery"
-msgstr ""
+msgstr "Galerie foto"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:163
 msgid "Photo options"
@@ -11589,7 +11589,7 @@ msgstr "Fixat {0} la pagina acasă"
 
 #: src/lib/hooks/useUpdateWidgets.ts:80
 msgid "Pinned feeds"
-msgstr ""
+msgstr "Fluxuri fixate"
 
 #: src/screens/SavedFeeds.tsx:156
 #: src/screens/SavedFeeds.tsx:354
@@ -12002,7 +12002,7 @@ msgstr "Număr de vizualizări ale postării"
 
 #: src/components/Post/Embed/index.tsx:442
 msgid "Post was edited after being quoted"
-msgstr ""
+msgstr "Postarea a fost editată după ce a fost citată"
 
 #. Shown in place of the text of a post that has no text, only images, video, a link or a quoted post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:214
@@ -12092,7 +12092,7 @@ msgstr "Contestație anterioară soluționată"
 
 #: src/screens/Post/PostEditHistory.tsx:81
 msgid "Previous edit"
-msgstr ""
+msgstr "Editarea anterioară"
 
 #: src/components/Lightbox/Lightbox.web.tsx:203
 msgid "Previous image"
@@ -12201,7 +12201,7 @@ msgstr "Pronume"
 
 #: src/components/TranslatorBadge.tsx:48
 msgid "Proofreader"
-msgstr ""
+msgstr "Corector"
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:163
@@ -12470,7 +12470,7 @@ msgstr "Recomandare"
 #. Eyebrow introducing an individual article recommendation in the Activity feed, optionally followed by a reason.
 #: src/screens/Atmosphere/ActivityTab/RecommendedEyebrow.tsx:36
 msgid "Recommended article"
-msgstr ""
+msgstr "Articol recomandat"
 
 #. Eyebrow introducing an individual recommendation in the Activity feed, optionally followed by a reason.
 #: src/screens/Atmosphere/ActivityTab/index.tsx:303
@@ -12481,7 +12481,7 @@ msgstr "Recomandat pentru dvs."
 #. Eyebrow introducing an individual photo gallery recommendation in the Activity feed, optionally followed by a reason.
 #: src/screens/Atmosphere/ActivityTab/RecommendedEyebrow.tsx:40
 msgid "Recommended gallery"
-msgstr ""
+msgstr "Galerie recomandată"
 
 #: src/screens/Atmosphere/ActivityTab/interstitials/RecommendedPublicationsInterstitial.tsx:38
 #: src/screens/Atmosphere/ActivityTab/interstitials/RecommendedPublicationsInterstitial.tsx:45
@@ -12824,7 +12824,7 @@ msgstr "Înlocuiți cu Descoperiți"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:217
 msgid "Replaces Home with Bluesky’s in-development version. Your place in the Following feed is saved between sessions, and new posts wait above you until you’re ready. Android and iOS only."
-msgstr ""
+msgstr "Înlocuiește secțiunea Acasă cu versiunea aflată în dezvoltare de la Bluesky. Poziția dvs. în fluxul Urmăriți este salvată între sesiuni, iar postările noi rămân deasupra, așteptând până când sunteți gata să le vedeți. Disponibil doar pe Android și iOS."
 
 #. In a notification, someone replied to another person’s post. {subject} is that person’s name, followed by a preview of their post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:253
@@ -13155,7 +13155,7 @@ msgstr "Repostat"
 #. placeholder {0}: account.handle
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:591
 msgid "Reposted as @{0}"
-msgstr ""
+msgstr "Repostat ca @{0}"
 
 #: src/screens/Post/PostRepostedBy.tsx:33
 msgid "Reposted By"
@@ -13314,12 +13314,12 @@ msgstr "Resetați parola"
 #: src/screens/Settings/BetaFeaturesSettings.tsx:448
 #: src/screens/Settings/BetaFeaturesSettings.tsx:456
 msgid "Reset sample data"
-msgstr ""
+msgstr "Resetare date eșantion"
 
 #: src/screens/Settings/NavigationBarSettings.tsx:183
 #: src/screens/Settings/NavigationBarSettings.tsx:187
 msgid "Reset to default"
-msgstr ""
+msgstr "Resetare la valorile implicite"
 
 #: src/screens/Login/LoginForm.tsx:407
 msgid "Reset your password by sending a code to your email"
@@ -13452,7 +13452,7 @@ msgstr "GIF-uri triste"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:453
 msgid "Sample data reset"
-msgstr ""
+msgstr "Date eșantion resetate"
 
 #. Share menu toggle that adds the post to saved posts
 #: src/components/dialogs/BirthDateSettings.tsx:200
@@ -13518,7 +13518,7 @@ msgstr "Salvați schița?"
 
 #: src/features/editPost/EditPostComposer.tsx:284
 msgid "Save edited post"
-msgstr ""
+msgstr "Salvați postarea editată"
 
 #: src/components/Lightbox/chrome/ImageMenu.tsx:142
 #: src/components/MediaPreview.tsx:237
@@ -13939,7 +13939,7 @@ msgstr "Selectare GIF „{0}”"
 
 #: src/components/dms/InitiateChatFlow.tsx:862
 msgid "Select group chat members"
-msgstr "Selectați membrii de conversație de grup"
+msgstr "Selectați membri de conversație de grup"
 
 #: src/components/dialogs/MutedWords.tsx:153
 msgid "Select how long to mute this word for."
@@ -14396,27 +14396,27 @@ msgstr "Afișare"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:614
 msgid "Show \"Like as…\" and \"Repost as…\" in the post menu for other signed-in accounts."
-msgstr ""
+msgstr "Afișează „Apreciere ca…” și „Repostare ca…” în meniul de postări pentru alte conturi conectate."
 
 #: src/screens/Settings/AppearanceSettings.tsx:267
 msgid "Show \"Mutuals\" instead of \"Following\""
-msgstr ""
+msgstr "Afișează „Prieteni” în loc de „Urmăriți\""
 
 #: src/screens/Settings/AppearanceSettings.tsx:272
 msgid "Show \"Mutuals\" instead of \"Following\" on profiles you mutually follow"
-msgstr ""
+msgstr "Afișează „Prieteni” în loc de „Urmăriți” pe profilurile pe care le urmăriți reciproc"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:575
 msgid "Show \"Open in PDSls\" in the post menu (developer tool for inspecting raw AT Protocol records)."
-msgstr ""
+msgstr "Afișează „Deschide în PDSls” în meniul de postare (instrument pentru dezvoltatori pentru inspectarea înregistrărilor brute ale protocolului AT)."
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:588
 msgid "Show \"Open on [instance]\" in the post menu when the author is a bridged fediverse account."
-msgstr ""
+msgstr "Afișează „Deschide pe [instanță]” în meniul postării atunci când autorul este un cont din Fediverse conectat prin punte."
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:335
 msgid "Show a \"Likes\" tab on other users' profiles, read from their public like records. Bluesky hides these by default, so use respectfully."
-msgstr ""
+msgstr "Afișează o filă „Aprecieri” pe profilurile altor utilizatori, citind din istoricul lor public de aprecieri. Bluesky ascunde aceste informații în mod implicit, așa că folosește caracterisitica cu respect."
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:160
 msgid "Show account status"
@@ -14880,7 +14880,7 @@ msgstr "Cineva a fost eliminat din grup"
 
 #: src/components/Post/Embed/GalleryFallbackEmbed.tsx:48
 msgid "Something new is here"
-msgstr ""
+msgstr "Ceva nou este aici"
 
 #: src/components/moderation/ReportDialog/index.tsx:156
 msgid "Something wasn't quite right with the data you're trying to report. Please contact support."
@@ -15127,7 +15127,7 @@ msgstr "Carduri extensibile"
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:417
 msgid "Strikes banner"
-msgstr ""
+msgstr "Banner strike-uri"
 
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:123
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:129
@@ -15724,7 +15724,7 @@ msgstr "Serviciul de moderare este temporar indisponibil. Vă rugăm să încerc
 
 #: src/screens/Post/PostEditHistory.tsx:66
 msgid "The post may have been deleted."
-msgstr ""
+msgstr "Este posibil ca postarea să fi fost ștearsă."
 
 #: src/view/com/composer/select-language/SuggestedLanguage.tsx:403
 msgid "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
@@ -15786,7 +15786,7 @@ msgstr "Termenii de Serviciului au fost mutați la"
 
 #: src/features/editPost/EditPostComposer.tsx:421
 msgid "The time for making edits has ended."
-msgstr ""
+msgstr "Timpul pentru efectuarea modificărilor s-a încheiat."
 
 #: src/components/Gallery/Storybook.tsx:816
 msgid "The two lines above should touch."
@@ -15812,7 +15812,7 @@ msgstr "Temă"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:115
 msgid "There are no restrictions on your account. Repeated or serious violations of our Community Guidelines will lead to suspension."
-msgstr ""
+msgstr "Nu există restricții asupra contului dvs. Încălcările repetate sau grave ale Regulilor Comunității vor duce la suspendare."
 
 #: src/components/dialogs/BirthDateSettings.tsx:106
 msgid "There is a limit to how often you can change your birthdate. You may need to wait a day or two before updating it again."
@@ -16267,7 +16267,7 @@ msgstr "Această postare nu poate fi partajată ca imagine."
 
 #: src/features/editPost/EditPostComposer.tsx:193
 msgid "This post changed since you started editing it. Close the editor and try again."
-msgstr ""
+msgstr "Această postare s-a modificat de când ați început să o editați. Închideți editorul și încercați din nou."
 
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
@@ -16451,7 +16451,7 @@ msgstr "Trei"
 #. placeholder {0}: formatTimeRemaining( timeRemaining, )
 #: src/features/editPost/EditPostComposer.tsx:271
 msgid "Time left to edit: {0}"
-msgstr ""
+msgstr "Timp rămas pentru editare: {0}"
 
 #. placeholder {0}: Number(time) || 0
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/TimeIndicator.tsx:34
@@ -16574,7 +16574,7 @@ msgstr "Se traduce…"
 
 #: src/lib/translation/index.tsx:315
 msgid "Translation to the same language is unavailable on your device."
-msgstr "Traducerea în aceeaşi limbă nu este disponibilă pe dispozitivul dvs."
+msgstr "Traducerea în aceeași limbă nu este disponibilă pe dispozitivul dvs."
 
 #: src/components/localization/LocalizationHelpDialog.tsx:46
 msgid "Translations are hosted on Crowdin Enterprise, so you will need a free Crowdin account and to be granted access to the project. Ask in the community Discord (unofficial) to get set up."
@@ -17514,7 +17514,7 @@ msgstr "Videoclipuri"
 
 #: src/lib/media/save-video.ts:122
 msgid "Videos cannot be saved unless permission is granted to access your media library."
-msgstr ""
+msgstr "Videoclipurile nu pot fi salvate decât dacă se acordă permisiunea de a accesa biblioteca media."
 
 #: src/view/com/composer/Composer.tsx:505
 #: src/view/com/composer/Composer.tsx:637
@@ -17686,7 +17686,7 @@ msgstr "Vedeți mai multe"
 
 #: src/screens/Atmosphere/ActivityTab/interstitials/FeaturedAppsInterstitial.tsx:241
 msgid "View more apps"
-msgstr ""
+msgstr "Vizualizați mai multe aplicații"
 
 #: src/components/interstitials/TrendingVideos.tsx:229
 msgid "View more trending videos"
@@ -17884,7 +17884,7 @@ msgstr "Nu am putut găsi această listă. Probabil că a fost ștearsă."
 
 #: src/features/editPost/EditPostComposer.tsx:198
 msgid "We couldn’t confirm your edit went through. Refresh in a moment to check whether it saved."
-msgstr ""
+msgstr "Nu am putut confirma dacă modificarea dvs. a fost aplicată. Reîmprospătați peste câteva momente pentru a verifica dacă s-a salvat."
 
 #: src/screens/Login/LoginForm.tsx:344
 msgid "We couldn't find an account with that username. Please check that you've typed it correctly, or <0>set your hosting provider manually</0>."
@@ -18558,7 +18558,7 @@ msgstr "Puteți selecta până la {MAX_GALLERY_IMAGES, plural, one {} few {# ima
 
 #: src/screens/Settings/NavigationBarSettings.tsx:164
 msgid "You can show up to {max} items. Remove one to add another."
-msgstr ""
+msgstr "Puteți afișa până la {max} elemente. Eliminați unul pentru a adăuga altul."
 
 #: src/screens/ModerationInbox/Notice.tsx:284
 msgid "You can submit one account appeal at a time. A different moderator will review the appeal."
@@ -19025,7 +19025,7 @@ msgstr "Contul dvs. este în pericol de suspendare permanentă"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:84
 msgid "Your account is in good standing"
-msgstr ""
+msgstr "Contul dvs. este în regulă"
 
 #: src/view/com/composer/state/video.ts:533
 msgid "Your account is not yet old enough to upload videos. Please try again later."
@@ -19038,7 +19038,7 @@ msgstr "Contul dvs. este suspendat"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:89
 msgid "Your account is suspended on Bluesky. See your notices for details and available appeal options."
-msgstr "Contul tău este suspendat pe Bluesky. Consultați notificările pentru detalii și opțiunile de contestație disponibile."
+msgstr "Contul dvs. este suspendat pe Bluesky. Consultați notificările pentru detalii și opțiunile de contestație disponibile."
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:78
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:59
@@ -19217,7 +19217,7 @@ msgstr "Cuvintele dvs. amuțite"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:209
 msgid "Your name, avatar, the name of the group chat, and the number of members will be visible to everyone."
-msgstr "Numele, avatarul dvs., numele conversației de grup și numărul de membrii vor fi vizibile pentru toată lumea."
+msgstr "Numele, avatarul dvs., numele conversației de grup și numărul de membri vor fi vizibile pentru toată lumea."
 
 #: src/screens/ModerationInbox/Report.tsx:207
 msgid "Your note:"
@@ -19233,7 +19233,7 @@ msgstr "Postarea dvs."
 
 #: src/features/editPost/EditPostComposer.tsx:187
 msgid "Your post was edited"
-msgstr ""
+msgstr "Postarea dvs. a fost editată"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
@@ -19250,11 +19250,11 @@ msgstr "Postarea dvs. a fost trimisă"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:1032
 msgid "Your post will be deleted and its text reopened in the composer. Images and videos won't be re-attached."
-msgstr ""
+msgstr "Postarea dvs. va fi ștearsă, iar textul acesteia va fi redeschis în editor. Imaginile și videoclipurile nu vor fi atașate din nou."
 
 #: src/features/editPost/EditPostComposer.tsx:402
 msgid "Your post will stay as it was."
-msgstr ""
+msgstr "Postarea dvs. va rămâne așa cum a fost."
 
 #: src/view/com/composer/Composer.tsx:1293
 msgid "Your posts were sent"
@@ -19335,3 +19335,4 @@ msgstr "Numele de utilizator și parola dvs. vor fi partajate cu <0>{host}</0>. 
 #: src/components/verification/VerificationsDialog.tsx:67
 msgid "Your verifications"
 msgstr "Verificările dvs."
+
