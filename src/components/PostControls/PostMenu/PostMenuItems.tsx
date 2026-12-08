@@ -194,7 +194,6 @@ let PostMenuItems = ({
   const isAuthor = postAuthor.did === currentAccount?.did
   const editPostState = useEditPostState(post)
   const editPostLabel = useEditPostMenuItemLabel(editPostState)
-  const {openComposer} = useOpenComposer()
   const isRootPostAuthor = new AtUri(rootUri).host === currentAccount?.did
   const threadgateHiddenReplies = useMergedThreadgateHiddenReplies({
     threadgateRecord,
