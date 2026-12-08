@@ -75,6 +75,7 @@ import * as Toast from '#/components/Toast'
 import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
 import {IS_INTERNAL, IS_IOS, IS_NATIVE} from '#/env'
+import {EditTimeUpPromptPreview} from '#/features/editPost/EditTimeUpPromptPreview'
 import {useActorStatus} from '#/features/liveNow'
 import {InviteFriendsDialog} from '#/features/inviteFriends'
 import {type app} from '#/lexicons'
@@ -430,6 +431,7 @@ function DevOptions() {
   } = useApplyPullRequestOTAUpdate()
   const [actyNotifNudged, setActyNotifNudged] = useActivitySubscriptionsNudged()
   const growthbookControl = useDialogControl()
+  const editTimeUpControl = Prompt.usePromptControl()
 
   const resetOnboarding = () => {
     navigation.dispatch(
@@ -636,6 +638,23 @@ function DevOptions() {
             </Button>
           </View>
         ))}
+        {/*
+         * Not a NUX: the prompt the post editor shows when the edit window
+         * runs out mid-edit. Listed here so it can be previewed on demand.
+         */}
+        <View style={[a.flex_row, a.align_center, a.justify_between, a.gap_sm]}>
+          <Text style={[a.text_sm, a.flex_1]} numberOfLines={1}>
+            EditPostTimeUp (prompt)
+          </Text>
+          <Button
+            onPress={() => editTimeUpControl.open()}
+            label="Show the post editing time-up prompt"
+            color="secondary"
+            size="tiny">
+            <ButtonText>Show</ButtonText>
+          </Button>
+        </View>
+        <EditTimeUpPromptPreview control={editTimeUpControl} />
         {Object.values(Nux).map(nuxId => (
           <View
             key={nuxId}
