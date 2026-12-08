@@ -720,6 +720,10 @@ msgstr "{count, plural, other {Plus de # demandes à rejoindre}}"
 msgid "{date} at {time}"
 msgstr "{date} à {time}"
 
+#: src/features/editPost/EditPostMenuItem.tsx:66
+msgid "{daysLeft, plural, one {You can edit posts in # day} other {You can edit posts in # days}}"
+msgstr ""
+
 #: src/screens/ModerationInbox/Notice.tsx:411
 msgid "{detailsLength} of {MAX_REPORT_REASON_GRAPHEME_LENGTH} characters used"
 msgstr "{detailsLength} sur {MAX_REPORT_REASON_GRAPHEME_LENGTH} caractères utilisés"
@@ -863,6 +867,7 @@ msgstr ""
 
 #. Accessibility label for a like count on a card.
 #: src/screens/Atmosphere/activity/components/CardStats.tsx:31
+#: src/screens/Post/PostEditHistory.tsx:253
 msgid "{likeCount, plural, one {# like} other {# likes}}"
 msgstr ""
 
@@ -878,7 +883,7 @@ msgstr ""
 msgid "{MAX_DISPLAY_NAME, plural, other {Name is too long. The maximum number of characters is #.}}"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:401
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:409
 msgid "{MAX_HIDDEN_REPLIES, plural, other {You can hide a maximum of # replies.}}"
 msgstr "{MAX_HIDDEN_REPLIES, plural, other {Vous ne pouvez masquer que # réponses maximum.}}"
 
@@ -1085,6 +1090,14 @@ msgstr "{replierDisplayName} a répondu à {originalName}"
 #: src/components/dms/MessageItem.tsx:823
 msgid "{replierDisplayName} replied to you"
 msgstr "{replierDisplayName} vous a répondu"
+
+#: src/screens/Post/PostEditHistory.tsx:241
+msgid "{replyCount, plural, one {# reply} other {# replies}}"
+msgstr ""
+
+#: src/screens/Post/PostEditHistory.tsx:247
+msgid "{repostCount, plural, one {# repost} other {# reposts}}"
+msgstr ""
 
 #. The number of requests to join a group chat.
 #: src/screens/Messages/ConversationSettings/MembersAndRequests.tsx:61
@@ -1296,21 +1309,21 @@ msgstr "<0>{0}</0> {1, plural, one {abonnement} other {abonnements}}"
 #. Quote count display, the <0> tags enclose the number of quotes in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.quoteCount)
 #. placeholder {1}: post.quoteCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:452
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:455
 msgid "<0>{0}</0> {1, plural, one {quote} other {quotes}}"
 msgstr "<0>{0}</0> {1, plural, one {citation} other {citations}}"
 
 #. Repost count display, the <0> tags enclose the number of reposts in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.repostCount)
 #. placeholder {1}: post.repostCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:431
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:434
 msgid "<0>{0}</0> {1, plural, one {repost} other {reposts}}"
 msgstr "<0>{0}</0> {1, plural, one {repost} other {reposts}}"
 
 #. Save count display, the <0> tags enclose the number of saves in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.bookmarkCount)
 #. placeholder {1}: post.bookmarkCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:471
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:474
 msgid "<0>{0}</0> {1, plural, one {save} other {saves}}"
 msgstr "<0>{0}</0> {1, plural, one {conservé} other {conservés}}"
 
@@ -1505,7 +1518,7 @@ msgid "A small kawaii scene with no ratio on record"
 msgstr "Une petite scène kawaii sans ratio enregistré"
 
 #: src/features/customNav/settingsCatalog.tsx:302
-#: src/Navigation.tsx:583
+#: src/Navigation.tsx:591
 #: src/screens/Settings/AboutSettings.tsx:89
 #: src/screens/Settings/Settings.tsx:300
 #: src/screens/Settings/Settings.tsx:303
@@ -1563,12 +1576,12 @@ msgstr "Accès demandé ! Le compte propriétaire du groupe examinera votre dem
 msgid "Accessibility"
 msgstr ""
 
-#: src/Navigation.tsx:474
+#: src/Navigation.tsx:482
 msgid "Accessibility Settings"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:80
-#: src/Navigation.tsx:506
+#: src/Navigation.tsx:514
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:22
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:23
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:74
@@ -1582,7 +1595,7 @@ msgstr "Compte"
 msgid "Account {authorName}"
 msgstr "Compte {authorName}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:434
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:442
 #: src/screens/Messages/components/RequestButtons.tsx:104
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:122
 #: src/view/com/profile/ProfileMenu.tsx:219
@@ -1616,7 +1629,7 @@ msgctxt "moderation-inbox-setting"
 msgid "Account labeling notifications"
 msgstr "Notifications d’étiquette sur votre compte"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:477
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:485
 #: src/view/com/profile/ProfileMenu.tsx:155
 msgctxt "toast"
 msgid "Account muted"
@@ -1643,7 +1656,7 @@ msgstr "Compte supprimé de l’accès rapide"
 msgid "Account restored"
 msgstr "Compte restauré"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:406
+#: src/screens/Settings/BetaFeaturesSettings.tsx:411
 msgid "Account standing banner"
 msgstr ""
 
@@ -1692,7 +1705,7 @@ msgstr "Compte désabonné"
 msgid "Account unknown"
 msgstr "Compte inconnu"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:457
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:465
 #: src/view/com/profile/ProfileMenu.tsx:142
 msgctxt "toast"
 msgid "Account unmuted"
@@ -1718,7 +1731,7 @@ msgstr "Mesure prise"
 msgid "Active index {0} (from {1}), {2} user navigation events"
 msgstr "Index actif {0} (depuis {1}), {2} événements de navigation"
 
-#: src/Navigation.tsx:213
+#: src/Navigation.tsx:214
 #: src/screens/Atmosphere/ActivityList/index.tsx:55
 #: src/screens/Atmosphere/index.tsx:53
 msgid "Activity"
@@ -1731,7 +1744,7 @@ msgid "Activity from others"
 msgstr "Activité des autres"
 
 #: src/features/customNav/settingsCatalog.tsx:188
-#: src/Navigation.tsx:559
+#: src/Navigation.tsx:567
 msgid "Activity notifications"
 msgstr "Notifications d’activité"
 
@@ -1758,8 +1771,8 @@ msgstr "Ajouter {displayName} au kit de démarrage"
 msgid "Add {label} to the bar"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:98
-#: src/view/com/composer/labels/LabelsBtn.tsx:103
+#: src/view/com/composer/labels/LabelsBtn.tsx:113
+#: src/view/com/composer/labels/LabelsBtn.tsx:118
 msgid "Add a content warning"
 msgstr "Ajouter un avertissement sur le contenu"
 
@@ -1783,6 +1796,7 @@ msgstr "Ajouter un compte à cette liste"
 msgid "Add account"
 msgstr "Ajouter un compte"
 
+#: src/features/editPost/EditPostComposer.tsx:523
 #: src/view/com/composer/GifAltText.tsx:84
 #: src/view/com/composer/GifAltText.tsx:167
 #: src/view/com/composer/GifAltText.tsx:237
@@ -1991,6 +2005,10 @@ msgstr "Détails supplémentaires (1000 caractères maximum)"
 msgid "Additional details (limit 300 characters)"
 msgstr "Détails supplémentaires (300 caractères maximum)"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:232
+msgid "Adds “Edit post” to the menu on your own posts for five minutes after posting, once per post. Your account must be at least a week old. Edited posts show “Edited” and their earlier version."
+msgstr ""
+
 #: src/screens/Settings/BetaFeaturesSettings.tsx:227
 msgid "Adds “Share as image” to the share menu, which turns a post into a picture you can save or post to an Instagram Story. Android and iOS only."
 msgstr ""
@@ -2004,7 +2022,7 @@ msgstr ""
 msgid "Admin"
 msgstr "Admin"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:150
+#: src/view/com/composer/labels/LabelsBtn.tsx:174
 msgid "Adult"
 msgstr "Adulte"
 
@@ -2015,7 +2033,7 @@ msgstr "Contenu pour adultes"
 #: src/components/moderation/ContentHider.tsx:118
 #: src/lib/moderation/useGlobalLabelStrings.ts:29
 #: src/lib/moderation/useModerationCauseDescription.ts:146
-#: src/view/com/composer/labels/LabelsBtn.tsx:116
+#: src/view/com/composer/labels/LabelsBtn.tsx:139
 msgid "Adult Content"
 msgstr "Contenu pour adultes"
 
@@ -2027,8 +2045,8 @@ msgstr "Le contenu pour adultes ne peut être activé que via le Web sur <0>bsky
 msgid "Adult content is disabled."
 msgstr "Le contenu pour adultes est désactivé."
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:119
-#: src/view/com/composer/labels/LabelsBtn.tsx:177
+#: src/view/com/composer/labels/LabelsBtn.tsx:142
+#: src/view/com/composer/labels/LabelsBtn.tsx:201
 msgid "Adult Content labels"
 msgstr "Étiquettes de contenu adulte"
 
@@ -2191,6 +2209,7 @@ msgstr "Déjà connecté·e en tant que @{0}"
 #: src/components/images/AutoSizedImage.tsx:218
 #: src/components/images/Gallery/index.tsx:443
 #: src/components/images/ImageLayoutGridItem.tsx:138
+#: src/features/editPost/EditPostComposer.tsx:533
 #: src/view/com/composer/GifAltText.tsx:108
 #: src/view/com/composer/photos/Gallery.tsx:213
 msgid "ALT"
@@ -2215,17 +2234,21 @@ msgstr "Texte alt"
 msgid "Alt text describes images for blind and low-vision users, and helps give context to everyone."
 msgstr "Le texte alt décrit les images pour les personnes aveugles et malvoyantes, et aide à donner un contexte à tout le monde."
 
+#: src/screens/Post/PostEditHistory.tsx:184
+msgid "ALT text edited"
+msgstr ""
+
 #. placeholder {0}: i18n.number(MAX_ALT_TEXT)
 #: src/view/com/composer/GifAltText.tsx:205
 #: src/view/com/composer/photos/ImageAltTextDialog.tsx:139
 msgid "Alt text will be truncated. {MAX_ALT_TEXT, plural, other {Limit: {0} characters.}}"
 msgstr "Le texte alt sera tronqué. Limite : {MAX_ALT_TEXT, plural, one {{0} caractère.}other {{0} caractères.}}"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:345
+#: src/screens/Settings/BetaFeaturesSettings.tsx:350
 msgid "Always use the Japan custom logo, regardless of your location. Takes precedence over the kawaii logo."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:359
+#: src/screens/Settings/BetaFeaturesSettings.tsx:364
 msgid "Always use the kawaii logo, regardless of kawaii mode."
 msgstr ""
 
@@ -2408,6 +2431,7 @@ msgstr "N’importe quelle date"
 msgid "Anyone"
 msgstr "N’importe qui"
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:38
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
 msgid "Anyone can interact"
 msgstr "N’importe qui peut interagir"
@@ -2441,7 +2465,7 @@ msgid "Anyone who has it will no longer be able to join or request to join. You 
 msgstr "Quiconque l’avait ne pourra plus rejoindre la discussion ou demander à la rejoindre. Vous pourrez toujours en créer un nouveau."
 
 #: src/features/customNav/settingsCatalog.tsx:265
-#: src/Navigation.tsx:591
+#: src/Navigation.tsx:599
 #: src/screens/Settings/AppIconSettings/index.tsx:65
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:19
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:24
@@ -2480,7 +2504,7 @@ msgstr "Les noms de mots de passe d’application doivent comporter au moins 4 c
 msgid "App passwords"
 msgstr "Mots de passe d’application"
 
-#: src/Navigation.tsx:442
+#: src/Navigation.tsx:450
 #: src/screens/Settings/AppPasswords.tsx:52
 msgid "App Passwords"
 msgstr "Mots de passe d’application"
@@ -2562,7 +2586,7 @@ msgid "Appeal under review"
 msgstr "Appel en cours d’examen"
 
 #: src/features/customNav/settingsCatalog.tsx:258
-#: src/Navigation.tsx:482
+#: src/Navigation.tsx:490
 #: src/screens/Settings/AppearanceSettings.tsx:91
 #: src/screens/Settings/Settings.tsx:262
 #: src/screens/Settings/Settings.tsx:265
@@ -2591,17 +2615,17 @@ msgstr "Appliquer la mise à jour venant de ce canal"
 msgid "Apps"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:637
+#: src/screens/Settings/BetaFeaturesSettings.tsx:642
 msgid "AppView DID override"
 msgstr ""
 
 #. placeholder {0}: niceDate(i18n, createdAt, 'medium')
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:659
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:673
 msgid "Archived from {0}"
 msgstr "Archive datée du {0}"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:630
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:668
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:644
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:682
 msgid "Archived post"
 msgstr "Post archivé"
 
@@ -2705,7 +2729,7 @@ msgstr ""
 msgid "Article: {0}"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:163
+#: src/view/com/composer/labels/LabelsBtn.tsx:187
 msgid "Artistic or non-erotic nudity."
 msgstr "Nudité artistique ou non érotique."
 
@@ -2719,8 +2743,8 @@ msgstr "Demander aux applis et sites de ne pas afficher mon compte aux personnes
 msgid "Ask apps to hide my posts from algorithmic recommendations"
 msgstr "Demander aux applis de masquer mes posts dans les algorithmes de recommandations"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:796
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:798
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:814
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:816
 msgid "Assign topic for algo"
 msgstr "Assigner un sujet pour l’algo"
 
@@ -2732,19 +2756,19 @@ msgstr "Au moins 8 caractères"
 msgid "AT Protocol FAQ"
 msgstr "FÀQ sur l’AT Protocol (en anglais)"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:413
+#: src/screens/Settings/BetaFeaturesSettings.tsx:418
 msgid "At-risk banner"
 msgstr ""
 
 #: src/features/customNav/catalog.tsx:230
-#: src/Navigation.tsx:208
+#: src/Navigation.tsx:209
 #: src/screens/Atmosphere/index.tsx:81
-#: src/screens/Settings/BetaFeaturesSettings.tsx:460
+#: src/screens/Settings/BetaFeaturesSettings.tsx:465
 #: src/view/shell/Drawer.tsx:649
 msgid "Atmosphere"
 msgstr "Atmosphère"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:231
+#: src/screens/Settings/BetaFeaturesSettings.tsx:236
 msgid "Atmosphere cards in posts"
 msgstr ""
 
@@ -2782,7 +2806,7 @@ msgstr "Automatique"
 msgid "Automation label"
 msgstr "Étiquette d’automatisation"
 
-#: src/Navigation.tsx:522
+#: src/Navigation.tsx:530
 #: src/screens/Settings/AutomationLabelSettings.tsx:104
 msgid "Automation Label"
 msgstr "Étiquette d’automatisation"
@@ -2949,8 +2973,8 @@ msgid "Beta Feature"
 msgstr "Fonction en bêta"
 
 #: src/features/customNav/settingsCatalog.tsx:295
-#: src/Navigation.tsx:514
-#: src/screens/Settings/BetaFeaturesSettings.tsx:245
+#: src/Navigation.tsx:522
+#: src/screens/Settings/BetaFeaturesSettings.tsx:250
 #: src/screens/Settings/Settings.tsx:284
 #: src/screens/Settings/Settings.tsx:287
 msgid "Beta features"
@@ -2962,12 +2986,12 @@ msgstr "Fonctionnalités bêta"
 msgid "Beta features enabled"
 msgstr "Fonctionnalités bêta activées"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:282
+#: src/screens/Settings/BetaFeaturesSettings.tsx:287
 msgctxt "web"
 msgid "Beta features may be unstable. Some changes may require reloading the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:287
+#: src/screens/Settings/BetaFeaturesSettings.tsx:292
 msgctxt "native"
 msgid "Beta features may be unstable. Some changes may require restarting the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr ""
@@ -2999,8 +3023,8 @@ msgstr "Bloquer {displayName}"
 
 #: src/components/dms/ConvoMenu.tsx:284
 #: src/components/dms/ConvoMenu.tsx:288
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:947
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:963
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:965
 #: src/screens/Messages/components/RequestButtons.tsx:154
 #: src/screens/Messages/components/RequestButtons.tsx:156
 #: src/view/com/profile/ProfileMenu.tsx:506
@@ -3061,7 +3085,7 @@ msgstr "Bloquer ce compte ou supprimer cette conversation"
 msgid "Block user and/or leave this conversation"
 msgstr "Bloquer ce compte ou partir de cette conversation"
 
-#: src/components/Post/Embed/index.tsx:281
+#: src/components/Post/Embed/index.tsx:282
 #: src/features/postImage/components/StoryImage.tsx:1193
 msgid "Blocked"
 msgstr "Bloqué"
@@ -3071,7 +3095,7 @@ msgstr "Bloqué"
 msgid "Blocked accounts"
 msgstr "Comptes bloqués"
 
-#: src/Navigation.tsx:258
+#: src/Navigation.tsx:259
 #: src/view/screens/ModerationBlockedAccounts.tsx:94
 msgid "Blocked Accounts"
 msgstr "Comptes bloqués"
@@ -3115,7 +3139,7 @@ msgstr "bloomscrolling booksky"
 msgid "Bluesky"
 msgstr "Bluesky"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:684
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:698
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
 msgstr "Bluesky ne peut pas confirmer l’authenticité de la date déclarée."
 
@@ -3215,8 +3239,8 @@ msgstr ""
 msgid "Breaking site rules"
 msgstr "Non-respect des règles du site"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:580
-#: src/screens/Settings/BetaFeaturesSettings.tsx:581
+#: src/screens/Settings/BetaFeaturesSettings.tsx:585
+#: src/screens/Settings/BetaFeaturesSettings.tsx:586
 msgid "Bridged fediverse links"
 msgstr ""
 
@@ -3416,6 +3440,8 @@ msgstr "Accès à l’appareil photo nécessaire"
 #: src/components/Prompt.tsx:154
 #: src/components/SendErrorReportDialog.tsx:98
 #: src/components/SendErrorReportDialog.tsx:102
+#: src/features/editPost/EditPostComposer.tsx:247
+#: src/features/editPost/EditPostComposer.tsx:258
 #: src/features/liveNow/components/GoLiveDialog.tsx:258
 #: src/features/liveNow/components/GoLiveDialog.tsx:264
 #: src/features/profileLinks/components/LinkFormDialog.tsx:273
@@ -3480,7 +3506,7 @@ msgstr "Annule la connexion pour que vous puissiez vérifier votre pseudo"
 #: src/components/PostControls/index.tsx:130
 #: src/components/PostControls/index.tsx:154
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:69
-#: src/state/shell/composer/index.tsx:134
+#: src/state/shell/composer/index.tsx:139
 #: src/view/com/composer/Composer.tsx:409
 msgid "Cannot interact with a blocked user"
 msgstr "Impossible d’interagir avec un compte bloqué"
@@ -3635,7 +3661,7 @@ msgstr "Canal"
 
 #: src/features/customNav/catalog.tsx:155
 #: src/lib/hooks/useNotificationHandler.ts:157
-#: src/Navigation.tsx:609
+#: src/Navigation.tsx:617
 #: src/view/shell/Drawer.tsx:593
 msgid "Chat"
 msgstr "Discussions"
@@ -3693,7 +3719,7 @@ msgstr "Les propriétaires d’une discussion ne peuvent pas en partir."
 msgid "Chat recipient is not followed by the sender."
 msgstr "Le compte destinataire de la discussion ne fait pas partie des abonnements du compte expéditeur."
 
-#: src/Navigation.tsx:629
+#: src/Navigation.tsx:637
 msgid "Chat request inbox"
 msgstr "Demandes de discussion en attente"
 
@@ -3703,7 +3729,7 @@ msgid "Chat requests"
 msgstr "Demandes de discussion"
 
 #: src/components/dms/ConvoMenu.tsx:88
-#: src/Navigation.tsx:624
+#: src/Navigation.tsx:632
 #: src/screens/Messages/ChatList.tsx:97
 #: src/screens/Messages/ChatList.tsx:101
 #: src/screens/Messages/ChatList.tsx:671
@@ -4083,6 +4109,10 @@ msgstr "Ferme la notification de mise à jour du mot de passe"
 msgid "Closes post composer and discards post draft"
 msgstr "Ferme la fenêtre de rédaction et abandonne le brouillon de post"
 
+#: src/features/editPost/EditPostComposer.tsx:256
+msgid "Closes the editor and discards your changes"
+msgstr ""
+
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
 msgid "Collapse list of users"
@@ -4118,7 +4148,7 @@ msgid "Communication sent"
 msgstr "Communication envoyée"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
-#: src/Navigation.tsx:432
+#: src/Navigation.tsx:440
 #: src/view/screens/CommunityGuidelines.tsx:28
 msgid "Community Guidelines"
 msgstr "Règles de bonne conduite"
@@ -4246,7 +4276,7 @@ msgstr "Contenu et médias"
 msgid "Content and media"
 msgstr "Contenu et médias"
 
-#: src/Navigation.tsx:567
+#: src/Navigation.tsx:575
 msgid "Content and Media"
 msgstr "Contenu et médias"
 
@@ -4303,7 +4333,7 @@ msgstr "Contenu indisponible"
 msgid "Content Warning"
 msgstr "Avertissement sur le contenu"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:58
+#: src/view/com/composer/labels/LabelsBtn.tsx:64
 msgid "Content warnings"
 msgstr "Avertissements sur le contenu"
 
@@ -4400,7 +4430,7 @@ msgstr "Lien copié dans le presse-papier"
 #: src/components/dms/ChatInvite/Root.tsx:100
 #: src/components/dms/MessageContextMenu.tsx:96
 #: src/components/PostControls/DiscoverDebug.tsx:36
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:288
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:296
 #: src/components/ShareDialog/ShareSheet.tsx:123
 #: src/lib/sharing.ts:42
 #: src/lib/sharing.ts:74
@@ -4524,8 +4554,8 @@ msgstr "Copier le texte du message"
 msgid "Copy post at:// URI"
 msgstr "Copier l’URI at:// du post"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:685
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:687
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:703
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:705
 msgid "Copy post text"
 msgstr "Copier le texte du post"
 
@@ -4543,7 +4573,7 @@ msgstr "Copier la valeur du registre TXT"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
-#: src/Navigation.tsx:437
+#: src/Navigation.tsx:445
 #: src/view/screens/CopyrightPolicy.tsx:25
 msgid "Copyright Policy"
 msgstr "Politique sur les droits d’auteur"
@@ -4727,7 +4757,7 @@ msgid "Country code"
 msgstr "Code du pays"
 
 #: src/features/customNav/settingsCatalog.tsx:227
-#: src/Navigation.tsx:498
+#: src/Navigation.tsx:506
 #: src/screens/Settings/ContentAndMediaSettings.tsx:87
 #: src/screens/Settings/ContentAndMediaSettings.tsx:90
 #: src/screens/Settings/CountsMetricsSettings.tsx:45
@@ -4767,7 +4797,7 @@ msgstr "Créer un code QR pour un kit de démarrage"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:206
 #: src/components/StarterPack/ProfileStarterPacks.tsx:315
-#: src/Navigation.tsx:670
+#: src/Navigation.tsx:678
 #: src/view/screens/Profile.tsx:631
 #: src/view/screens/Profile.tsx:632
 msgid "Create a Starter Pack"
@@ -4895,7 +4925,7 @@ msgstr "Identifiants révoqués"
 msgid "Culture"
 msgstr "Culture"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:681
+#: src/screens/Settings/BetaFeaturesSettings.tsx:686
 msgid "Current beta features"
 msgstr "Fonctionnalités bêta disponibles"
 
@@ -4916,7 +4946,7 @@ msgstr ""
 msgid "Custom"
 msgstr "Personnalisé"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:633
+#: src/screens/Settings/BetaFeaturesSettings.tsx:638
 msgid "Custom AppView DID"
 msgstr ""
 
@@ -4998,7 +5028,7 @@ msgid "Default icons"
 msgstr "Icônes par défaut"
 
 #: src/components/dms/MessageOverlays.tsx:184
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1008
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1026
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:331
 #: src/screens/Settings/AppPasswords.tsx:214
 #: src/screens/StarterPack/StarterPackScreen.tsx:632
@@ -5017,13 +5047,13 @@ msgstr "Supprimer le compte"
 msgid "Delete account \"{currentHandle}\""
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:985
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:987
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1016
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1003
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1034
 msgid "Delete and redraft"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1013
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1031
 msgid "Delete and redraft?"
 msgstr ""
 
@@ -5078,8 +5108,8 @@ msgstr "Supprimer le message pour moi"
 msgid "Delete my account"
 msgstr "Supprimer mon compte"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:992
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:994
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1010
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1012
 #: src/view/com/composer/Composer.tsx:1794
 msgid "Delete post"
 msgstr "Supprimer le post"
@@ -5097,11 +5127,11 @@ msgstr "Supprimer le kit de démarrage ?"
 msgid "Delete this list?"
 msgstr "Supprimer cette liste ?"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1023
 msgid "Delete this post?"
 msgstr "Supprimer ce post ?"
 
-#: src/components/Post/Embed/index.tsx:274
+#: src/components/Post/Embed/index.tsx:275
 #: src/features/postImage/components/StoryImage.tsx:1191
 msgid "Deleted"
 msgstr "Supprimé"
@@ -5149,12 +5179,12 @@ msgstr "Description : « {description} »"
 msgid "Descriptive alt text"
 msgstr "Texte alt descriptif"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:889
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:899
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:907
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:917
 msgid "Detach quote"
 msgstr "Détacher la citation"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1051
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1069
 msgid "Detach quote post?"
 msgstr "Détacher la citation ?"
 
@@ -5253,6 +5283,7 @@ msgid "Disabled"
 msgstr "Désactivé"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:102
+#: src/features/editPost/EditPostComposer.tsx:403
 #: src/screens/Profile/Header/EditProfileDialog.tsx:102
 #: src/view/com/composer/Composer.tsx:1572
 #: src/view/com/composer/Composer.tsx:1617
@@ -5263,6 +5294,7 @@ msgid "Discard"
 msgstr "Abandonner"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:99
+#: src/features/editPost/EditPostComposer.tsx:401
 #: src/screens/Profile/Header/EditProfileDialog.tsx:99
 msgid "Discard changes?"
 msgstr "Abandonner les changements ?"
@@ -5421,8 +5453,8 @@ msgstr "Pas d’inquiétude ! Tous les messages existants et vos paramètres so
 #: src/screens/Profile/Header/PronounsDialog.tsx:223
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:215
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:222
-#: src/view/com/composer/labels/LabelsBtn.tsx:207
-#: src/view/com/composer/labels/LabelsBtn.tsx:213
+#: src/view/com/composer/labels/LabelsBtn.tsx:232
+#: src/view/com/composer/labels/LabelsBtn.tsx:238
 #: src/view/com/composer/videos/SubtitleDialog.tsx:192
 #: src/view/com/composer/videos/SubtitleDialog.tsx:203
 msgid "Done"
@@ -5475,8 +5507,8 @@ msgctxt "button"
 msgid "Download profile data"
 msgstr "Télécharger les données de profil"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:694
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:696
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:712
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:714
 msgid "Download video"
 msgstr ""
 
@@ -5577,6 +5609,10 @@ msgstr "Modifier"
 msgid "Edit {0}"
 msgstr "Modifier {0}"
 
+#: src/features/editPost/EditPostComposer.tsx:523
+msgid "Edit alt text"
+msgstr ""
+
 #: src/view/com/util/UserAvatar.tsx:472
 #: src/view/com/util/UserBanner.tsx:132
 msgid "Edit avatar"
@@ -5591,14 +5627,18 @@ msgstr "Modifier les fils d’actu"
 msgid "Edit group name"
 msgstr "Modifier le nom du groupe"
 
+#: src/screens/Post/PostEditHistory.tsx:55
+msgid "Edit history"
+msgstr ""
+
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:86
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:90
 #: src/view/com/composer/photos/Gallery.tsx:220
 msgid "Edit image"
 msgstr "Modifier l’image"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:966
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:979
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:984
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:997
 msgid "Edit interaction settings"
 msgstr "Modifier les paramètres d’interaction"
 
@@ -5639,7 +5679,7 @@ msgstr "Modifier le statut « En direct »"
 msgid "Edit moderation list"
 msgstr "Modifier la liste de modération"
 
-#: src/Navigation.tsx:447
+#: src/Navigation.tsx:455
 #: src/view/screens/Feeds.tsx:512
 msgid "Edit My Feeds"
 msgstr "Modifier mes fils d’actu"
@@ -5657,10 +5697,36 @@ msgstr "Modifier les notifications de {0}"
 msgid "Edit People"
 msgstr "Modifier les personnes"
 
+#: src/features/editPost/EditPostMenuItem.tsx:20
+#: src/features/editPost/EditPostMenuItem.tsx:39
+#: src/features/editPost/EditPostMenuItem.tsx:48
+msgid "Edit post"
+msgstr ""
+
+#: src/features/editPost/EditPostComposer.tsx:290
+msgctxt "action"
+msgid "Edit post"
+msgstr ""
+
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
 msgid "Edit post interaction settings"
 msgstr "Modifier les paramètres d’interaction du post"
+
+#: src/features/editPost/EditPostComposer.tsx:330
+msgid "Edit post text"
+msgstr ""
+
+#. placeholder {0}: formatTimeRemaining(state.timeRemaining)
+#: src/features/editPost/EditPostMenuItem.tsx:18
+msgid "Edit post, {0} left"
+msgstr ""
+
+#. Name for a feature flag
+#: src/analytics/features/index.ts:148
+#: src/screens/Settings/BetaFeaturesSettings.tsx:231
+msgid "Edit posts"
+msgstr ""
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
@@ -5700,9 +5766,20 @@ msgstr "Modifier la liste de comptes"
 msgid "Edit who can reply"
 msgstr "Modifier qui peut répondre"
 
-#: src/Navigation.tsx:675
+#: src/Navigation.tsx:683
 msgid "Edit your Starter Pack"
 msgstr "Modifier votre kit de démarrage"
+
+#: src/components/Post/Edited.tsx:36
+#: src/components/Post/Edited.tsx:100
+#: src/screens/Post/PostEditHistory.tsx:79
+msgid "Edited"
+msgstr ""
+
+#: src/components/Post/Edited.tsx:47
+#: src/components/Post/Edited.tsx:76
+msgid "Edited, view edit history"
+msgstr ""
 
 #: src/lib/interests.ts:59
 msgid "Education"
@@ -5794,16 +5871,16 @@ msgstr "Activer {0} uniquement"
 msgid "Enable adult content"
 msgstr "Activer le contenu pour adultes"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:553
+#: src/screens/Settings/BetaFeaturesSettings.tsx:558
 msgid "Enable all Witchsky features - accent colors, square avatars, counts controls, PDSls links, and more. Disabling turns everything off and hides the controls."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:550
+#: src/screens/Settings/BetaFeaturesSettings.tsx:555
 msgid "Enable all Witchsky fork features"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:254
-#: src/screens/Settings/BetaFeaturesSettings.tsx:261
+#: src/screens/Settings/BetaFeaturesSettings.tsx:259
+#: src/screens/Settings/BetaFeaturesSettings.tsx:266
 msgid "Enable beta features"
 msgstr "Activer des fonctionnalités bêta"
 
@@ -6077,7 +6154,7 @@ msgstr "Développe la liste des comptes"
 msgid "Expands or collapses post text"
 msgstr "Développe ou réduit le texte du post"
 
-#: src/lib/api/index.ts:504
+#: src/lib/api/index.ts:508
 msgid "Expected uri to resolve to a record"
 msgstr "URI attendue pour résoudre un enregistrement"
 
@@ -6117,7 +6194,7 @@ msgid "Explicit sexual images."
 msgstr "Images sexuelles explicites."
 
 #: src/features/customNav/catalog.tsx:145
-#: src/Navigation.tsx:994
+#: src/Navigation.tsx:1002
 #: src/screens/Search/Shell.tsx:577
 #: src/view/shell/Drawer.tsx:541
 msgid "Explore"
@@ -6159,7 +6236,7 @@ msgstr "Média externe"
 msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
 msgstr "Les médias externes peuvent permettre à des sites web de collecter des informations sur vous et votre appareil. Aucune information n’est envoyée ou demandée tant que vous n’appuyez pas sur le bouton de lecture."
 
-#: src/Navigation.tsx:466
+#: src/Navigation.tsx:474
 #: src/screens/Settings/ExternalMediaPreferences.tsx:35
 msgid "External Media Preferences"
 msgstr "Préférences sur les médias externes"
@@ -6237,8 +6314,8 @@ msgstr "Échec de la suppression de la conversation"
 msgid "Failed to delete message"
 msgstr "Échec de la suppression du message"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:235
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:525
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:243
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:533
 msgid "Failed to delete post, please try again"
 msgstr "Échec de la suppression du post, veuillez réessayer"
 
@@ -6295,7 +6372,7 @@ msgid "Failed to leave group chat"
 msgstr "Échec du retrait de la discussion de groupe"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:565
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:573
 msgid "Failed to like as @{0}"
 msgstr ""
 
@@ -6419,7 +6496,7 @@ msgid "Failed to remove verification"
 msgstr "Échec du retrait de la vérification"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:595
 msgid "Failed to repost as @{0}"
 msgstr ""
 
@@ -6479,7 +6556,7 @@ msgstr "Échec de l’envoi de l’appel, veuillez réessayer."
 msgid "Failed to submit appeal. Please try again."
 msgstr "Échec de l’envoi de l’appel. Veuillez réessayer."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:267
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:275
 msgid "Failed to toggle thread mute, please try again"
 msgstr "Échec de l’activation ou désactivation du masquage du fil de discussion, veuillez réessayer"
 
@@ -6558,17 +6635,17 @@ msgstr ""
 msgid "Featured apps"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:527
+#: src/screens/Settings/BetaFeaturesSettings.tsx:532
 msgid "Features Bluesky is still building. They may be unfinished or change between updates."
 msgstr ""
 
 #: src/features/customNav/catalog.tsx:241
-#: src/Navigation.tsx:650
+#: src/Navigation.tsx:658
 #: src/screens/PlaceholderTimelines.tsx:61
 msgid "Federated"
 msgstr ""
 
-#: src/Navigation.tsx:372
+#: src/Navigation.tsx:380
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:86
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:52
@@ -6616,7 +6693,7 @@ msgid "Feed menu"
 msgstr "Menu du fil d’actu"
 
 #. Name for a feature flag
-#: src/analytics/features/index.ts:150
+#: src/analytics/features/index.ts:167
 msgid "Feed rendering improvements"
 msgstr ""
 
@@ -6637,14 +6714,14 @@ msgstr "Commentaires"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:274
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:289
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:319
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:337
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:327
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
 msgctxt "toast"
 msgid "Feedback sent to feed operator"
 msgstr "Commentaires envoyés au fournisseur du fil d’actu"
 
 #: src/features/customNav/catalog.tsx:188
-#: src/Navigation.tsx:645
+#: src/Navigation.tsx:653
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:13
 #: src/screens/SavedFeeds.tsx:116
 #: src/screens/SavedFeeds.tsx:314
@@ -6661,7 +6738,7 @@ msgid "Feeds ✨"
 msgstr "Fils d’actu ✨"
 
 #. Description of a feature flag (Feed rendering improvements)
-#: src/analytics/features/index.ts:156
+#: src/analytics/features/index.ts:173
 msgid "Feeds and lists keep only nearby posts in the page, so performance stays steady however far you scroll."
 msgstr ""
 
@@ -6686,11 +6763,11 @@ msgstr "Rechercher des mises à jour"
 msgid "File saved successfully!"
 msgstr "Fichier enregistré avec succès !"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:480
+#: src/screens/Settings/BetaFeaturesSettings.tsx:485
 msgid "Fills the Activity and Apps tabs with sample content. Likes, recommends and subscriptions only change on this device, and the Atmosphere welcome shows every time."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:389
+#: src/screens/Settings/BetaFeaturesSettings.tsx:394
 msgid "Fills the inbox with dozens of reports and notices, covering every status, action and appeal state."
 msgstr ""
 
@@ -6765,8 +6842,8 @@ msgstr "Trouver des abonnements"
 msgid "Find and invite friends"
 msgstr "Trouver et inviter des amis"
 
-#: src/Navigation.tsx:546
-#: src/Navigation.tsx:697
+#: src/Navigation.tsx:554
+#: src/Navigation.tsx:705
 msgid "Find Contacts"
 msgstr "Rechercher des contacts"
 
@@ -6775,8 +6852,8 @@ msgstr "Rechercher des contacts"
 msgid "Find friends"
 msgstr "Retrouver des amis"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:313
-#: src/screens/Settings/BetaFeaturesSettings.tsx:314
+#: src/screens/Settings/BetaFeaturesSettings.tsx:318
+#: src/screens/Settings/BetaFeaturesSettings.tsx:319
 msgid "Find friends experience"
 msgstr ""
 
@@ -6831,6 +6908,11 @@ msgstr "Recherche d’amis en cours…"
 #: src/screens/StarterPack/Wizard/index.tsx:205
 msgid "Finish"
 msgstr "Terminer"
+
+#. Description of a feature flag (Edit posts)
+#: src/analytics/features/index.ts:154
+msgid "Fix a typo or add alt text in the first five minutes after posting."
+msgstr ""
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:149
 msgctxt "Name of app icon variant"
@@ -6981,7 +7063,7 @@ msgid "Followers can join"
 msgstr "Accessible aux comptes abonnés"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:311
+#: src/Navigation.tsx:312
 msgid "Followers of @{0} that you know"
 msgstr "Abonné·e·s de @{0} que vous connaissez"
 
@@ -7035,7 +7117,7 @@ msgstr "Abonné·e désormais à {name}"
 msgid "Following feed preferences"
 msgstr "Préférences du fil Abonnements"
 
-#: src/Navigation.tsx:453
+#: src/Navigation.tsx:461
 #: src/screens/Settings/FollowingFeedPreferences.tsx:72
 msgid "Following Feed Preferences"
 msgstr "Préférences du fil Abonnements"
@@ -7089,13 +7171,13 @@ msgstr "Pour une meilleure expérience, nous vous recommandons d’utiliser la p
 msgid "For You"
 msgstr "Pour vous"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:342
-#: src/screens/Settings/BetaFeaturesSettings.tsx:343
+#: src/screens/Settings/BetaFeaturesSettings.tsx:347
+#: src/screens/Settings/BetaFeaturesSettings.tsx:348
 msgid "Force the Japan logo"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:356
-#: src/screens/Settings/BetaFeaturesSettings.tsx:357
+#: src/screens/Settings/BetaFeaturesSettings.tsx:361
+#: src/screens/Settings/BetaFeaturesSettings.tsx:362
 msgid "Force the kawaii logo"
 msgstr ""
 
@@ -7172,8 +7254,8 @@ msgstr "Galerie"
 msgid "Gallery by {authorName}"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:300
-#: src/screens/Settings/BetaFeaturesSettings.tsx:301
+#: src/screens/Settings/BetaFeaturesSettings.tsx:305
+#: src/screens/Settings/BetaFeaturesSettings.tsx:306
 msgid "Gallery fallback"
 msgstr ""
 
@@ -7231,7 +7313,7 @@ msgstr "Lien avec Germ DM"
 msgid "Germ DM reconnected"
 msgstr "Germ DM reconnecté"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:269
+#: src/screens/Settings/BetaFeaturesSettings.tsx:274
 msgid "Get early access to experimental features we're testing. Controls the fork toggles below."
 msgstr ""
 
@@ -7486,8 +7568,8 @@ msgstr "Autoriser l’accès"
 
 #: src/lib/moderation/useGlobalLabelStrings.ts:41
 #: src/lib/moderation/useGlobalLabelStrings.ts:45
-#: src/view/com/composer/labels/LabelsBtn.tsx:184
-#: src/view/com/composer/labels/LabelsBtn.tsx:190
+#: src/view/com/composer/labels/LabelsBtn.tsx:209
+#: src/view/com/composer/labels/LabelsBtn.tsx:215
 msgid "Graphic Media"
 msgstr "Médias crus"
 
@@ -7524,7 +7606,7 @@ msgctxt "toast"
 msgid "Group chat name updated"
 msgstr "Nom de la discussion de groupe modifié"
 
-#: src/Navigation.tsx:614
+#: src/Navigation.tsx:622
 #: src/screens/Messages/ConversationSettings/index.tsx:111
 msgid "Group chat settings"
 msgstr "Paramètres de la discussion de groupe"
@@ -7626,7 +7708,7 @@ msgstr "Activités néfastes ou à haut risque"
 msgid "Harming or endangering minors"
 msgstr "Contenu néfaste ou dangereux pour des mineurs"
 
-#: src/Navigation.tsx:598
+#: src/Navigation.tsx:606
 msgid "Hashtag"
 msgstr "Mot-clé"
 
@@ -7722,7 +7804,7 @@ msgstr "Post caché"
 #: src/components/moderation/ContentHider.tsx:208
 #: src/components/moderation/LabelPreference.tsx:141
 #: src/components/moderation/PostHider.tsx:137
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1042
 #: src/lib/moderation/useLabelBehaviorDescription.ts:18
 #: src/lib/moderation/useLabelBehaviorDescription.ts:23
 #: src/lib/moderation/useLabelBehaviorDescription.ts:28
@@ -7766,8 +7848,8 @@ msgstr "Masquer le mot de passe"
 msgid "Hide post engagement counts"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
 msgid "Hide post for me"
 msgstr "Cacher ce post pour moi"
 
@@ -7775,13 +7857,13 @@ msgstr "Cacher ce post pour moi"
 msgid "Hide profile counts"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:863
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:873
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:881
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:891
 msgid "Hide reply for everyone"
 msgstr "Cacher cette réponse pour tout le monde"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
 msgid "Hide reply for me"
 msgstr "Cacher cette réponse pour moi"
 
@@ -7812,19 +7894,19 @@ msgstr ""
 msgid "Hide this card"
 msgstr "Cacher cette carte"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1039
 msgid "Hide this post?"
 msgstr "Cacher ce post ?"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1058
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1039
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1076
 msgid "Hide this reply?"
 msgstr "Cacher cette réponse ?"
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:660
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:662
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:678
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:680
 msgid "Hide translation"
 msgstr "Masquer la traduction"
 
@@ -7895,8 +7977,8 @@ msgid "Hold up! We’re gradually giving access to video, and you’re still wai
 msgstr "Attendez ! Nous donnons progressivement accès à la vidéo et vous faites toujours la queue. Revenez bientôt !"
 
 #: src/features/customNav/catalog.tsx:134
-#: src/Navigation.tsx:989
-#: src/Navigation.tsx:1010
+#: src/Navigation.tsx:997
+#: src/Navigation.tsx:1018
 #: src/view/shell/Drawer.tsx:567
 msgid "Home"
 msgstr "Accueil"
@@ -7997,7 +8079,7 @@ msgstr "Si vous possédez votre propre domaine, vous pouvez l’utiliser comme p
 msgid "If you need to update your email, <0>click here</0>."
 msgstr "Si vous avez besoin de mettre à jour votre adresse e-mail, <0>cliquez ici</0>."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1006
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
 msgid "If you remove this post, you won't be able to recover it."
 msgstr "Si vous supprimez ce post, vous ne pourrez pas le récupérer."
 
@@ -8230,7 +8312,7 @@ msgstr "Pseudo ou mot de passe incorrect"
 msgid "Increment counter"
 msgstr "Incrémenter le compteur"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:622
+#: src/screens/Settings/BetaFeaturesSettings.tsx:627
 msgid "Inject a fake \"live event\" banner into the Explore screen so the live-events UI can be demoed without a real event."
 msgstr ""
 
@@ -8247,6 +8329,7 @@ msgstr ""
 msgid "Instagram Story"
 msgstr ""
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:39
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:137
 msgid "Interaction limited"
 msgstr "Interaction limitée"
@@ -8309,7 +8392,7 @@ msgstr "Code de discussion de groupe incorrect."
 msgid "Invalid handle. Please try a different one."
 msgstr "Votre pseudo est invalide. Veuillez utiliser un pseudo différent."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:407
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:415
 msgctxt "toast"
 msgid "Invalid interaction settings."
 msgstr "Paramètres d’interaction invalides."
@@ -8526,8 +8609,8 @@ msgstr "Étiquette appliquée"
 msgid "Label removed"
 msgstr "Étiquette retirée"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:804
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:806
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
 msgid "Label reply for algo"
 msgstr "Étiqueter cette réponse pour l’algo"
 
@@ -8545,12 +8628,12 @@ msgstr "Étiqueté par {0}."
 msgid "Labeled by the author."
 msgstr "Étiqueté par l’auteur·ice."
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:65
+#: src/view/com/composer/labels/LabelsBtn.tsx:71
 #: src/view/screens/Profile.tsx:269
 msgid "Labels"
 msgstr "Étiquettes"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:63
+#: src/view/com/composer/labels/LabelsBtn.tsx:69
 msgid "Labels added"
 msgstr "Étiquettes ajoutées"
 
@@ -8561,6 +8644,10 @@ msgstr "Étiquettes appliquées à ce post"
 #: src/screens/Profile/Sections/Labels.tsx:195
 msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
 msgstr "Les étiquettes sont des annotations sur les comptes et le contenu. Elles peuvent être utilisées pour masquer, avertir et catégoriser le réseau."
+
+#: src/view/com/composer/labels/LabelsBtn.tsx:130
+msgid "Labels can be added when editing a post, but not removed."
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:76
 msgid "Labels on your account"
@@ -8574,7 +8661,11 @@ msgstr "Cadre paysage"
 msgid "Language"
 msgstr "Langue"
 
-#: src/Navigation.tsx:284
+#: src/screens/Post/PostEditHistory.tsx:191
+msgid "Language changed"
+msgstr ""
+
+#: src/Navigation.tsx:285
 msgid "Language Settings"
 msgstr "Paramètres linguistiques"
 
@@ -8810,8 +8901,8 @@ msgid "Like 10 posts to train the Discover feed"
 msgstr "Aimez 10 posts afin de former le fil d’actu « Découvertes »"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:720
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:738
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:740
 msgid "Like as @{0}"
 msgstr ""
 
@@ -8824,12 +8915,12 @@ msgid "Like this labeler"
 msgstr "Aimer cet étiqueteur"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:561
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:569
 msgid "Liked as @{0}"
 msgstr ""
 
-#: src/Navigation.tsx:377
-#: src/Navigation.tsx:382
+#: src/Navigation.tsx:385
+#: src/Navigation.tsx:390
 msgid "Liked by"
 msgstr "Aimé par"
 
@@ -8884,8 +8975,8 @@ msgstr "Posts aimés"
 msgid "Likes of your reposts"
 msgstr "« J’aime » de vos reposts"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:327
-#: src/screens/Settings/BetaFeaturesSettings.tsx:328
+#: src/screens/Settings/BetaFeaturesSettings.tsx:332
+#: src/screens/Settings/BetaFeaturesSettings.tsx:333
 msgid "Likes on other profiles"
 msgstr ""
 
@@ -8939,7 +9030,7 @@ msgstr "Les liens s’affichent comme des boutons sous votre bio. Les liens vers
 msgid "Links to these sites show as a green support button."
 msgstr "Les liens vers ces sites apparaissent sous la forme d’un bouton vert de soutien."
 
-#: src/Navigation.tsx:317
+#: src/Navigation.tsx:318
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:50
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:91
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:50
@@ -9045,7 +9136,7 @@ msgstr "Liste réaffichée"
 
 #: src/features/customNav/catalog.tsx:197
 #: src/lib/hooks/useUpdateWidgets.ts:82
-#: src/Navigation.tsx:218
+#: src/Navigation.tsx:219
 #: src/view/screens/Lists.tsx:60
 #: src/view/screens/Profile.tsx:270
 #: src/view/screens/Profile.tsx:278
@@ -9210,7 +9301,7 @@ msgid "Loads the posts missing between here and the posts below"
 msgstr "Charge les posts manquants entre ici et les posts ci-dessous"
 
 #: src/features/customNav/catalog.tsx:248
-#: src/Navigation.tsx:655
+#: src/Navigation.tsx:663
 #: src/screens/PlaceholderTimelines.tsx:66
 msgid "Local"
 msgstr ""
@@ -9235,7 +9326,7 @@ msgstr "Verrouiller cette discussion de groupe"
 msgid "Locked"
 msgstr "Verrouillée"
 
-#: src/Navigation.tsx:412
+#: src/Navigation.tsx:420
 msgid "Log"
 msgstr "Journaux"
 
@@ -9402,7 +9493,7 @@ msgstr "Média stocké sur {0}"
 msgid "Media stored on another device"
 msgstr "Média stocké sur un autre appareil"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:198
+#: src/view/com/composer/labels/LabelsBtn.tsx:223
 msgid "Media that may be disturbing or inappropriate for some audiences."
 msgstr "Médias qui peuvent être perturbants ou inappropriés pour certains publics."
 
@@ -9515,7 +9606,7 @@ msgstr "Options de message"
 
 #. Share target that opens the iPhone’s Messages app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:184
-#: src/Navigation.tsx:1004
+#: src/Navigation.tsx:1012
 msgid "Messages"
 msgstr "Messages"
 
@@ -9548,11 +9639,11 @@ msgstr "Média manquant"
 msgid "Mixed content and sizes"
 msgstr "Contenu et tailles variés"
 
-#: src/Navigation.tsx:233
+#: src/Navigation.tsx:234
 msgid "Mod inbox settings"
 msgstr "Paramètres de la boîte de modération"
 
-#: src/Navigation.tsx:223
+#: src/Navigation.tsx:224
 #: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr "Modération"
@@ -9562,10 +9653,10 @@ msgid "Moderation details"
 msgstr "Détails de la modération"
 
 #: src/features/customNav/settingsCatalog.tsx:125
-#: src/Navigation.tsx:228
+#: src/Navigation.tsx:229
 #: src/screens/Moderation/index.tsx:291
 #: src/screens/ModerationInbox/index.tsx:109
-#: src/screens/Settings/BetaFeaturesSettings.tsx:369
+#: src/screens/Settings/BetaFeaturesSettings.tsx:374
 msgid "Moderation inbox"
 msgstr "Boîte de réception de modération"
 
@@ -9606,7 +9697,7 @@ msgstr "Liste de modération mise à jour"
 msgid "Moderation lists"
 msgstr "Listes de modération"
 
-#: src/Navigation.tsx:248
+#: src/Navigation.tsx:249
 #: src/view/screens/ModerationModlists.tsx:60
 msgid "Moderation Lists"
 msgstr "Listes de modération"
@@ -9620,7 +9711,7 @@ msgstr "Avis de modération"
 msgid "moderation settings"
 msgstr "paramètres de modération"
 
-#: src/Navigation.tsx:392
+#: src/Navigation.tsx:400
 msgid "Moderation states"
 msgstr "États de modération"
 
@@ -9686,8 +9777,8 @@ msgstr "Déplacer plus bas"
 msgid "Movies"
 msgstr "Cinéma"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:606
-#: src/screens/Settings/BetaFeaturesSettings.tsx:607
+#: src/screens/Settings/BetaFeaturesSettings.tsx:611
+#: src/screens/Settings/BetaFeaturesSettings.tsx:612
 msgid "Multi-account actions"
 msgstr ""
 
@@ -9711,8 +9802,8 @@ msgstr "Désactiver le son"
 msgid "Mute {0}"
 msgstr "Masquer {0}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:928
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:934
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:946
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:952
 #: src/view/com/profile/ProfileMenu.tsx:482
 #: src/view/com/profile/ProfileMenu.tsx:489
 msgid "Mute account"
@@ -9768,13 +9859,13 @@ msgstr "Masquer ce mot dans les mots-clés uniquement"
 msgid "Mute this word until you unmute it"
 msgstr "Masquer ce mot jusqu’à ce que vous le réaffichiez"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:837
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:840
 msgid "Mute thread"
 msgstr "Masquer ce fil de discussion"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:834
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:850
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
 msgid "Mute words & tags"
 msgstr "Masquer les mots et les mots-clés"
 
@@ -9791,7 +9882,7 @@ msgstr "En sourdine"
 msgid "Muted accounts"
 msgstr "Comptes masqués"
 
-#: src/Navigation.tsx:253
+#: src/Navigation.tsx:254
 #: src/view/screens/ModerationMutedAccounts.tsx:107
 msgid "Muted Accounts"
 msgstr "Comptes masqués"
@@ -9875,7 +9966,7 @@ msgid "Navigation"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:273
-#: src/Navigation.tsx:490
+#: src/Navigation.tsx:498
 #: src/screens/Settings/AppearanceSettings.tsx:249
 #: src/screens/Settings/AppearanceSettings.tsx:252
 msgid "Navigation bar"
@@ -10144,7 +10235,7 @@ msgstr ""
 msgid "No author filter"
 msgstr "Sans filtre d’auteur·rice"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:411
+#: src/screens/Settings/BetaFeaturesSettings.tsx:416
 msgid "No banner"
 msgstr ""
 
@@ -10464,7 +10555,7 @@ msgstr "Indisponible sur cette plateforme."
 msgid "Not followed by anyone you’re following"
 msgstr "N’a aucun abonné·e auquel vous êtes abonné·e"
 
-#: src/Navigation.tsx:203
+#: src/Navigation.tsx:204
 #: src/view/screens/Profile.tsx:155
 msgid "Not Found"
 msgstr "Introuvable"
@@ -10497,14 +10588,14 @@ msgstr ""
 msgid "Nothing saved yet"
 msgstr "Rien n’a encore été conservé"
 
-#: src/Navigation.tsx:243
+#: src/Navigation.tsx:244
 #: src/screens/ModerationInbox/Notice.tsx:130
 msgid "Notice"
 msgstr "Information"
 
 #: src/components/dialogs/NotificationSettingsDialog.tsx:72
-#: src/Navigation.tsx:553
-#: src/Navigation.tsx:640
+#: src/Navigation.tsx:561
+#: src/Navigation.tsx:648
 #: src/screens/Notifications/index.tsx:662
 msgid "Notification settings"
 msgstr "Paramètres de notification"
@@ -10520,8 +10611,8 @@ msgstr "Sons de notification"
 
 #: src/features/customNav/catalog.tsx:166
 #: src/features/customNav/settingsCatalog.tsx:181
-#: src/Navigation.tsx:635
-#: src/Navigation.tsx:999
+#: src/Navigation.tsx:643
+#: src/Navigation.tsx:1007
 #: src/screens/Messages/Settings.tsx:255
 #: src/screens/Notifications/ActivityList.tsx:29
 #: src/screens/Notifications/index.tsx:656
@@ -10536,8 +10627,8 @@ msgstr ""
 msgid "now"
 msgstr "maintenant"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:135
-#: src/view/com/composer/labels/LabelsBtn.tsx:140
+#: src/view/com/composer/labels/LabelsBtn.tsx:159
+#: src/view/com/composer/labels/LabelsBtn.tsx:164
 msgid "Nudity"
 msgstr "Nudité"
 
@@ -10571,8 +10662,9 @@ msgstr "OK"
 #: src/components/BotAccountAlert.tsx:57
 #: src/components/dms/InitiateChatFlow.tsx:870
 #: src/components/dms/MessageItem.tsx:758
+#: src/features/editPost/EditPostComposer.tsx:425
 #: src/screens/Login/PasswordUpdatedForm.tsx:35
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:690
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:704
 msgid "Okay"
 msgstr "OK"
 
@@ -10767,8 +10859,8 @@ msgstr "Ouvrir le compte"
 msgid "Open advanced search options"
 msgstr "Ouvrir les options de recherches avancées"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:493
 #: src/screens/Settings/BetaFeaturesSettings.tsx:498
+#: src/screens/Settings/BetaFeaturesSettings.tsx:503
 msgid "Open Atmosphere"
 msgstr ""
 
@@ -10856,13 +10948,13 @@ msgstr "Ouvrir la discussion de groupe"
 msgid "Open group chat settings"
 msgstr "Ouvrir les paramètres de discussion de groupe"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:676
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:694
 msgid "Open in Google Translate"
 msgstr "Ouvrir dans Google Traduction"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:749
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:751
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:767
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:769
 msgid "Open in PDSls"
 msgstr ""
 
@@ -10904,8 +10996,8 @@ msgstr "Ouvrir les options de message"
 msgid "Open moderation debug page"
 msgstr "Ouvrir la page de débogage de modération"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:433
 #: src/screens/Settings/BetaFeaturesSettings.tsx:438
+#: src/screens/Settings/BetaFeaturesSettings.tsx:443
 msgid "Open moderation inbox"
 msgstr ""
 
@@ -10913,8 +11005,8 @@ msgstr ""
 msgid "Open muted words and tags settings"
 msgstr "Ouvrir les paramètres des mots masqués et mots-clés"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:758
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:760
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:778
 msgid "Open on fediverse"
 msgstr ""
 
@@ -11003,7 +11095,7 @@ msgstr "Ouvre {0} hors de Bluesky"
 msgid "Opens {displayName} feed"
 msgstr "Ouvre le fil d’actu {displayName}"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:59
+#: src/view/com/composer/labels/LabelsBtn.tsx:65
 msgid "Opens a dialog to add a content warning to your post"
 msgstr "Ouvre une boîte de dialogue permettant d’ajouter un avertissement de contenu à votre post"
 
@@ -11011,6 +11103,7 @@ msgstr "Ouvre une boîte de dialogue permettant d’ajouter un avertissement de 
 msgid "Opens a dialog to change the hosting provider you sign in to"
 msgstr "Ouvre une boîte de dialogue pour changer l’hébergeur auquel vous vous connectez"
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:56
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:153
 msgid "Opens a dialog to choose who can interact with this post"
 msgstr "Ouvre une boîte de dialogue pour choisir qui peut interagir avec ce post"
@@ -11178,6 +11271,10 @@ msgstr "Ou continuer avec un autre compte."
 msgid "Or, sign in to one of your other accounts."
 msgstr "Ou connectez-vous à l’un de vos autres comptes."
 
+#: src/screens/Post/PostEditHistory.tsx:77
+msgid "Original"
+msgstr ""
+
 #: src/components/OTAChannelNotice.tsx:84
 msgid "OTA channel"
 msgstr "Canal OTA"
@@ -11200,7 +11297,7 @@ msgstr "État des MàJs : Aucune disponible"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:237
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:241
-#: src/view/com/composer/labels/LabelsBtn.tsx:174
+#: src/view/com/composer/labels/LabelsBtn.tsx:198
 msgid "Other"
 msgstr "Autre"
 
@@ -11261,7 +11358,7 @@ msgstr ""
 msgid "Our next app update will require iOS 16.4 or later. Your device supports it, so please open iOS Settings and update iOS to keep receiving new features and fixes."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:653
+#: src/screens/Settings/BetaFeaturesSettings.tsx:658
 msgid "Override the AppView DID used for AT Protocol proxying. Takes full effect after signing out and back in."
 msgstr ""
 
@@ -11327,13 +11424,13 @@ msgstr "Mettre en pause le GIF"
 msgid "Pause video"
 msgstr "Mettre en pause la vidéo"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:593
-#: src/screens/Settings/BetaFeaturesSettings.tsx:594
+#: src/screens/Settings/BetaFeaturesSettings.tsx:598
+#: src/screens/Settings/BetaFeaturesSettings.tsx:599
 msgid "PDS badge on profiles"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:567
-#: src/screens/Settings/BetaFeaturesSettings.tsx:568
+#: src/screens/Settings/BetaFeaturesSettings.tsx:572
+#: src/screens/Settings/BetaFeaturesSettings.tsx:573
 msgid "PDSls links in post menu"
 msgstr ""
 
@@ -11352,12 +11449,12 @@ msgid "People {ownerName} follows can request to join"
 msgstr "Les personnes à qui {ownerName} est abonné·e peuvent demander à rejoindre"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:304
+#: src/Navigation.tsx:305
 msgid "People followed by @{0}"
 msgstr "Abonnements de @{0}"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:297
+#: src/Navigation.tsx:298
 msgid "People following @{0}"
 msgstr "Personnes abonnées à @{0}"
 
@@ -11455,7 +11552,7 @@ msgstr "Photographie"
 msgid "Pick a color theme"
 msgstr "Choisir un thème de couleurs"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:159
+#: src/view/com/composer/labels/LabelsBtn.tsx:183
 msgid "Pictures meant for adults."
 msgstr "Images destinées aux adultes."
 
@@ -11475,8 +11572,8 @@ msgstr "Ajouter à l’accueil"
 msgid "Pin to Home"
 msgstr "Ajouter à l’accueil"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
 msgid "Pin to your profile"
 msgstr "Épingler à votre profil"
 
@@ -11542,7 +11639,7 @@ msgstr "Lance le GIF"
 msgid "Plays the video"
 msgstr "Lance la vidéo"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:107
+#: src/view/com/composer/labels/LabelsBtn.tsx:122
 msgid "Please add any content warning labels that are applicable for the media you are posting."
 msgstr "Veuillez ajouter toute étiquette d’avertissement de contenu pertinente pour le média que vous postez."
 
@@ -11731,7 +11828,7 @@ msgstr ""
 msgid "Popular with people you interact with"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:145
+#: src/view/com/composer/labels/LabelsBtn.tsx:169
 msgid "Porn"
 msgstr "Porno"
 
@@ -11806,10 +11903,11 @@ msgstr ""
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
 #: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:330
-#: src/Navigation.tsx:352
-#: src/Navigation.tsx:359
-#: src/Navigation.tsx:366
+#: src/Navigation.tsx:331
+#: src/Navigation.tsx:353
+#: src/Navigation.tsx:360
+#: src/Navigation.tsx:367
+#: src/Navigation.tsx:374
 msgid "Post by @{0}"
 msgstr ""
 
@@ -11819,7 +11917,7 @@ msgstr ""
 msgid "Post by @{0} on Bluesky"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:215
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
 msgctxt "toast"
 msgid "Post deleted"
 msgstr "Post supprimé"
@@ -11828,9 +11926,9 @@ msgstr "Post supprimé"
 msgid "Post failed to upload. Please check your Internet connection and try again."
 msgstr "Échec de l’envoi du post. Vérifiez votre connexion Internet et réessayez."
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
-#: src/screens/PostThread/components/ThreadItemPost.tsx:121
-#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:137
+#: src/screens/PostThread/components/ThreadItemPost.tsx:122
+#: src/screens/PostThread/components/ThreadItemTreePost.tsx:113
 #: src/screens/VideoFeed/index.tsx:593
 msgid "Post has been deleted"
 msgstr "Post supprimé"
@@ -11849,7 +11947,7 @@ msgstr "Post caché par vous"
 msgid "Post interaction settings"
 msgstr "Paramètres d’interaction du post"
 
-#: src/Navigation.tsx:264
+#: src/Navigation.tsx:265
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Post Interaction Settings"
 msgstr "Paramètres d’interaction du post"
@@ -11868,6 +11966,7 @@ msgstr "Sélection des langues du post"
 msgid "Post link"
 msgstr "Poster le lien"
 
+#: src/screens/Post/PostEditHistory.tsx:65
 #: src/screens/PostThread/components/ThreadError.tsx:33
 #: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
 msgid "Post not found"
@@ -11899,6 +11998,10 @@ msgstr "Post désépinglé"
 #. Name for a feature flag
 #: src/analytics/features/index.ts:132
 msgid "Post view counts"
+msgstr ""
+
+#: src/components/Post/Embed/index.tsx:442
+msgid "Post was edited after being quoted"
 msgstr ""
 
 #. Shown in place of the text of a post that has no text, only images, video, a link or a quoted post
@@ -11987,6 +12090,10 @@ msgstr ""
 msgid "Previous appeal resolved"
 msgstr ""
 
+#: src/screens/Post/PostEditHistory.tsx:81
+msgid "Previous edit"
+msgstr ""
+
 #: src/components/Lightbox/Lightbox.web.tsx:203
 msgid "Previous image"
 msgstr "Image précédente"
@@ -12007,8 +12114,8 @@ msgstr "Vie privée"
 msgid "Privacy and security"
 msgstr "Confidentialité et sécurité"
 
-#: src/Navigation.tsx:530
 #: src/Navigation.tsx:538
+#: src/Navigation.tsx:546
 #: src/screens/Settings/ActivityPrivacySettings.tsx:41
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:47
 msgid "Privacy and Security"
@@ -12021,7 +12128,7 @@ msgstr "Paramètres de confidentialité et sécurité"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
-#: src/Navigation.tsx:422
+#: src/Navigation.tsx:430
 #: src/screens/Settings/AboutSettings.tsx:114
 #: src/screens/Settings/AboutSettings.tsx:117
 #: src/view/screens/PrivacyPolicy.tsx:25
@@ -12181,11 +12288,11 @@ msgstr "Code QR enregistré dans votre photothèque !"
 msgid "Quote post"
 msgstr "Citer le post"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:357
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:365
 msgid "Quote post was re-attached"
 msgstr "La citation a été ré-attachée"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:356
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:364
 msgid "Quote post was successfully detached"
 msgstr "La citation a été détachée avec succès"
 
@@ -12204,7 +12311,7 @@ msgstr "Citations désactivées"
 msgid "Quotes"
 msgstr "Citations"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:448
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:451
 msgid "Quotes of this post"
 msgstr "Citations de ce post"
 
@@ -12216,8 +12323,8 @@ msgstr "Limite de changements dépassée – vous avez essayé de changer votre 
 msgid "Rate limit exceeded. Please try again later."
 msgstr "Limite dépassée. Veuillez réessayer plus tard."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:888
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:898
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:906
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:916
 msgid "Re-attach quote"
 msgstr "Réattacher la citation"
 
@@ -12495,9 +12602,9 @@ msgstr "Supprimer l’image d’en-tête"
 msgid "Remove caption file"
 msgstr "Supprimer le fichier de sous-titres"
 
-#: src/screens/Messages/components/MessageInputEmbed.tsx:246
-#: src/screens/Messages/components/MessageInputEmbed.tsx:301
-#: src/screens/Messages/components/MessageInputEmbed.tsx:356
+#: src/screens/Messages/components/MessageInputEmbed.tsx:247
+#: src/screens/Messages/components/MessageInputEmbed.tsx:302
+#: src/screens/Messages/components/MessageInputEmbed.tsx:357
 msgid "Remove embed"
 msgstr "Supprimer l’intégration"
 
@@ -12647,12 +12754,12 @@ msgstr ""
 msgid "Remove your verification for this account?"
 msgstr "Retirer votre vérification de ce compte ?"
 
-#: src/components/Post/Embed/index.tsx:309
+#: src/components/Post/Embed/index.tsx:310
 #: src/features/postImage/components/StoryImage.tsx:1195
 msgid "Removed by author"
 msgstr "Supprimé par l’auteur·ice"
 
-#: src/components/Post/Embed/index.tsx:307
+#: src/components/Post/Embed/index.tsx:308
 msgid "Removed by you"
 msgstr "Supprimé par vous"
 
@@ -12837,12 +12944,12 @@ msgstr "Réponse à {handle}"
 msgid "Reply to {parentName}"
 msgstr "Réponse à {parentName}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:395
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:403
 msgctxt "toast"
 msgid "Reply visibility updated"
 msgstr "Visibilité de la réponse mise à jour"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:394
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:402
 msgid "Reply was successfully hidden"
 msgstr "La réponse a été cachée avec succès"
 
@@ -12911,8 +13018,8 @@ msgstr "Signaler le message"
 msgid "Report photo"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:954
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:956
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:972
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:974
 msgid "Report post"
 msgstr "Signaler le post"
 
@@ -13023,8 +13130,8 @@ msgid "Repost ({0, plural, one {# repost} other {# reposts}})"
 msgstr "Republier ({0, plural, one {# repost} other {# reposts}})"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:730
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:733
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:748
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:751
 msgid "Repost as @{0}"
 msgstr ""
 
@@ -13046,7 +13153,7 @@ msgid "Reposted"
 msgstr "Reposté"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:583
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:591
 msgid "Reposted as @{0}"
 msgstr ""
 
@@ -13075,7 +13182,7 @@ msgstr "Reposts"
 msgid "Reposts Hidden"
 msgstr "Reposts masqués"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:427
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:430
 msgid "Reposts of this post"
 msgstr "Reposts de ce post"
 
@@ -13126,7 +13233,7 @@ msgstr "Demandée"
 msgid "Requests"
 msgstr "Demandes"
 
-#: src/Navigation.tsx:619
+#: src/Navigation.tsx:627
 #: src/screens/Messages/JoinRequests.tsx:57
 #: src/screens/Messages/JoinRequests.tsx:429
 msgid "Requests to join"
@@ -13204,8 +13311,8 @@ msgstr "Réinitialisation du didacticiel"
 msgid "Reset password"
 msgstr "Réinitialiser mot de passe"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:443
-#: src/screens/Settings/BetaFeaturesSettings.tsx:451
+#: src/screens/Settings/BetaFeaturesSettings.tsx:448
+#: src/screens/Settings/BetaFeaturesSettings.tsx:456
 msgid "Reset sample data"
 msgstr ""
 
@@ -13343,7 +13450,7 @@ msgstr "Examiné, aucune mesure prise"
 msgid "Sad GIFs"
 msgstr "GIFs tristes"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:448
+#: src/screens/Settings/BetaFeaturesSettings.tsx:453
 msgid "Sample data reset"
 msgstr ""
 
@@ -13409,6 +13516,10 @@ msgstr "Enregistrer le brouillon"
 msgid "Save draft?"
 msgstr "Enregistrer le brouillon ?"
 
+#: src/features/editPost/EditPostComposer.tsx:284
+msgid "Save edited post"
+msgstr ""
+
 #: src/components/Lightbox/chrome/ImageMenu.tsx:142
 #: src/components/MediaPreview.tsx:237
 #: src/components/Post/Embed/ImageContextMenu.tsx:70
@@ -13461,7 +13572,7 @@ msgid "Saved Feeds"
 msgstr "Fils d’actu enregistrés"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:689
+#: src/Navigation.tsx:697
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Posts"
 msgstr "Posts conservés"
@@ -13497,7 +13608,7 @@ msgstr "Scanner"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:86
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
-#: src/Navigation.tsx:397
+#: src/Navigation.tsx:405
 msgid "Scan QR code"
 msgstr "Scanner un QR code"
 
@@ -13543,7 +13654,7 @@ msgstr "Recherche"
 
 #. placeholder {0}: profile.handle
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:323
+#: src/Navigation.tsx:324
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s posts"
 msgstr "Rechercher dans les posts de @{0}"
@@ -14032,7 +14143,7 @@ msgid "Sets email for password reset"
 msgstr "Définit l’e-mail pour la réinitialisation du mot de passe"
 
 #: src/features/customNav/catalog.tsx:214
-#: src/Navigation.tsx:279
+#: src/Navigation.tsx:280
 #: src/screens/Settings/NavigationBarSettings.tsx:173
 #: src/screens/Settings/Settings.tsx:116
 #: src/view/shell/Drawer.tsx:767
@@ -14098,7 +14209,7 @@ msgctxt "toast"
 msgid "Settings saved"
 msgstr "Paramètres enregistrés"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:167
+#: src/view/com/composer/labels/LabelsBtn.tsx:191
 msgid "Sexual activity or erotic nudity."
 msgstr "Activité sexuelle ou nudité érotique."
 
@@ -14132,7 +14243,7 @@ msgstr "Partager quand même"
 
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:130
 #: src/features/postImage/PostImageScreen.tsx:325
-#: src/Navigation.tsx:337
+#: src/Navigation.tsx:338
 msgid "Share as image"
 msgstr ""
 
@@ -14141,8 +14252,8 @@ msgstr ""
 msgid "Share author DID"
 msgstr "Partager le DID de l’auteur"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:667
-#: src/screens/Settings/BetaFeaturesSettings.tsx:674
+#: src/screens/Settings/BetaFeaturesSettings.tsx:672
+#: src/screens/Settings/BetaFeaturesSettings.tsx:679
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:109
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:114
 msgid "Share feedback"
@@ -14253,7 +14364,7 @@ msgstr "Partager vos contacts pour retrouver des amis"
 msgid "Share your thoughts…"
 msgstr "Partagez-nous ce que vous avez sur le cœur…"
 
-#: src/Navigation.tsx:407
+#: src/Navigation.tsx:415
 msgid "Shared Preferences Tester"
 msgstr "Testeur de préférences partagées"
 
@@ -14283,7 +14394,7 @@ msgstr "Les liens courts ne peuvent pas être ajoutés. Utilisez le lien complet
 msgid "Show"
 msgstr "Afficher"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:609
+#: src/screens/Settings/BetaFeaturesSettings.tsx:614
 msgid "Show \"Like as…\" and \"Repost as…\" in the post menu for other signed-in accounts."
 msgstr ""
 
@@ -14295,15 +14406,15 @@ msgstr ""
 msgid "Show \"Mutuals\" instead of \"Following\" on profiles you mutually follow"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:570
+#: src/screens/Settings/BetaFeaturesSettings.tsx:575
 msgid "Show \"Open in PDSls\" in the post menu (developer tool for inspecting raw AT Protocol records)."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:583
+#: src/screens/Settings/BetaFeaturesSettings.tsx:588
 msgid "Show \"Open on [instance]\" in the post menu when the author is a bridged fediverse account."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:330
+#: src/screens/Settings/BetaFeaturesSettings.tsx:335
 msgid "Show a \"Likes\" tab on other users' profiles, read from their public like records. Bluesky hides these by default, so use respectfully."
 msgstr ""
 
@@ -14359,8 +14470,8 @@ msgstr ""
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:285
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:295
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:782
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:784
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:800
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:802
 msgid "Show less like this"
 msgstr "En montrer moins comme ça"
 
@@ -14384,8 +14495,8 @@ msgstr "Voir plus"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:270
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:280
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:774
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:792
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:794
 msgid "Show more like this"
 msgstr "En montrer plus comme ça"
 
@@ -14420,8 +14531,8 @@ msgstr "Afficher les réponses"
 msgid "Show replies as"
 msgstr "Type d’affichage des réponses"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:862
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:872
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:880
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:890
 msgid "Show reply for everyone"
 msgstr "Afficher la réponse pour tout le monde"
 
@@ -14440,11 +14551,11 @@ msgstr "Réafficher ses reposts dans les fils d’actu"
 msgid "Show samples of your saved feeds in your Following feed"
 msgstr "Afficher des extraits de vos fils d’actu enregistrés dans votre fil Abonnements"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:596
+#: src/screens/Settings/BetaFeaturesSettings.tsx:601
 msgid "Show the hosting PDS server as a small badge on profile headers."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:303
+#: src/screens/Settings/BetaFeaturesSettings.tsx:308
 msgid "Show the update-your-app fallback for galleries with 5+ photos instead of the carousel."
 msgstr ""
 
@@ -14479,11 +14590,11 @@ msgstr "Affiche {0} notifications"
 msgid "Shows how view counts work"
 msgstr ""
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:631
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:645
 msgid "Shows information about when this post was created"
 msgstr "Affiche plus d’informations sur la date de création de ce post"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:232
+#: src/screens/Settings/BetaFeaturesSettings.tsx:237
 msgid "Shows links to articles, publications and photo galleries in posts as Atmosphere cards, with recommend, subscribe and favorite buttons. Only works for links Bluesky has already loaded the details for."
 msgstr ""
 
@@ -14561,8 +14672,8 @@ msgstr "Connectez-vous à Bluesky ou créez un nouveau compte"
 msgid "Sign in to request access to this group chat."
 msgstr "Connectez-vous pour demander à rejoindre cette discussion de groupe."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:704
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:706
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:724
 msgid "Sign in to view post"
 msgstr "Se connecter pour voir le post"
 
@@ -14805,6 +14916,7 @@ msgid "Something went wrong. Please try again in a moment."
 msgstr "Quelque chose n’a pas marché. Veuillez réessayer plus tard."
 
 #: src/components/moderation/ReportDialog/index.tsx:326
+#: src/features/editPost/EditPostComposer.tsx:203
 msgid "Something went wrong. Please try again."
 msgstr "Quelque chose n’a pas marché. Veuillez réessayer."
 
@@ -14896,8 +15008,8 @@ msgstr "Démarrer une discussion avec {displayName}"
 msgid "Start exploring here"
 msgstr ""
 
-#: src/Navigation.tsx:660
-#: src/Navigation.tsx:665
+#: src/Navigation.tsx:668
+#: src/Navigation.tsx:673
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:122
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:56
@@ -15000,7 +15112,7 @@ msgid "Story"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:317
-#: src/Navigation.tsx:387
+#: src/Navigation.tsx:395
 #: src/screens/Settings/Settings.tsx:507
 msgid "Storybook"
 msgstr "Historique"
@@ -15013,7 +15125,7 @@ msgstr "Vous streamez sur Twitch ? Affichez le fait que vous êtes en direct su
 msgid "Stretching cards"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:412
+#: src/screens/Settings/BetaFeaturesSettings.tsx:417
 msgid "Strikes banner"
 msgstr ""
 
@@ -15145,8 +15257,8 @@ msgstr "Comptes suggérés"
 msgid "Suggested for you"
 msgstr "Suggérés pour vous"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:125
-#: src/view/com/composer/labels/LabelsBtn.tsx:130
+#: src/view/com/composer/labels/LabelsBtn.tsx:149
+#: src/view/com/composer/labels/LabelsBtn.tsx:154
 msgid "Suggestive"
 msgstr "Suggestif"
 
@@ -15164,7 +15276,7 @@ msgctxt "Name of app icon variant"
 msgid "Sunset"
 msgstr "Coucher du soleil"
 
-#: src/Navigation.tsx:417
+#: src/Navigation.tsx:425
 #: src/view/screens/Support.tsx:25
 #: src/view/screens/Support.tsx:28
 msgid "Support"
@@ -15393,7 +15505,7 @@ msgstr "Conditions générales"
 #: src/components/dialogs/BirthDateSettings.tsx:181
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
-#: src/Navigation.tsx:427
+#: src/Navigation.tsx:435
 #: src/screens/Settings/AboutSettings.tsx:106
 #: src/screens/Settings/AboutSettings.tsx:109
 #: src/view/screens/TermsOfService.tsx:25
@@ -15402,16 +15514,16 @@ msgstr "Conditions générales"
 msgid "Terms of Service"
 msgstr "Conditions générales"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:619
-#: src/screens/Settings/BetaFeaturesSettings.tsx:620
+#: src/screens/Settings/BetaFeaturesSettings.tsx:624
+#: src/screens/Settings/BetaFeaturesSettings.tsx:625
 msgid "Test live event banner"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:468
+#: src/screens/Settings/BetaFeaturesSettings.tsx:473
 msgid "Test the Atmosphere tab with sample articles, galleries, livestreams and apps instead of real ones. Nothing is sent to Bluesky while this is on."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:377
+#: src/screens/Settings/BetaFeaturesSettings.tsx:382
 msgid "Test the moderation inbox with sample reports and notices instead of your real ones. Nothing is sent to Bluesky while this is on."
 msgstr ""
 
@@ -15610,6 +15722,10 @@ msgstr "La limite du nombre de membres a été atteinte."
 msgid "The moderation service is temporarily unavailable. Please try again later."
 msgstr "Le service de modération est temporairement indisponible. Veuillez réessayer plus tard."
 
+#: src/screens/Post/PostEditHistory.tsx:66
+msgid "The post may have been deleted."
+msgstr ""
+
 #: src/view/com/composer/select-language/SuggestedLanguage.tsx:403
 msgid "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
 msgstr "Le post auquel vous répondez est marqué comme étant écrit en {suggestedLanguageName} par son auteur·ice. Voudriez-vous plutôt répondre en <0>{suggestedLanguageName}</0> ?"
@@ -15667,6 +15783,10 @@ msgstr "Le formulaire d’assistance a été déplacé. Si vous avez besoin d’
 #: src/view/screens/TermsOfService.tsx:29
 msgid "The Terms of Service have been moved to"
 msgstr "Nos conditions générales ont été déplacées vers"
+
+#: src/features/editPost/EditPostComposer.tsx:421
+msgid "The time for making edits has ended."
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:816
 msgid "The two lines above should touch."
@@ -15769,9 +15889,9 @@ msgid "There was an issue updating your feeds, please check your internet connec
 msgstr "Il y a eu un problème lors de la mise-à-jour de vos fils d’actu. Vérifiez votre connexion internet et réessayez."
 
 #. placeholder {0}: e.toString()
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:439
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:462
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:482
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:447
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:470
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:490
 #: src/screens/Messages/ConversationSettings/Member.tsx:71
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:114
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:127
@@ -16145,9 +16265,13 @@ msgstr "Cette personne vous a bloquée"
 msgid "This post can’t be shared as an image."
 msgstr ""
 
+#: src/features/editPost/EditPostComposer.tsx:193
+msgid "This post changed since you started editing it. Close the editor and try again."
+msgstr ""
+
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:671
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:685
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
 msgstr "Ce post déclare avoir été créé le <0>{0}</0>, mais a été vu pour la première fois par Bluesky le <1>{1}</1>."
 
@@ -16163,7 +16287,7 @@ msgstr "Ce post n’est visible qu’aux personnes connectées."
 msgid "This post was deleted by its author"
 msgstr "Ce post a été supprimé par son auteur·ice"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1022
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1040
 msgid "This post will be hidden from feeds and threads. This cannot be undone."
 msgstr "Ce post sera masqué des fils d’actu et des fils de discussion. C’est irréversible."
 
@@ -16180,7 +16304,7 @@ msgstr ""
 msgid "This profile is only visible to logged-in users. It won't be visible to people who aren't signed in."
 msgstr "Ce profil n’est visible que pour les personnes connectées. Il ne sera pas visible pour les personnes qui ne sont pas connectées."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1059
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1077
 msgid "This reply will be sorted into a hidden section at the bottom of your thread and will mute notifications for subsequent replies - both for yourself and others."
 msgstr "Cette réponse sera classée dans une section cachée au bas de votre fil de discussion et masquera les notifications pour les réponses suivantes – à la fois pour vous-même et pour les autres."
 
@@ -16288,7 +16412,7 @@ msgstr "Cela supprimera définitivement votre compte Bluesky <0>{currentHandle}<
 msgid "This will remove @{0} from the quick access list."
 msgstr "Cela supprimera @{0} de la liste d’accès rapide."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1052
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1070
 msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
 msgstr "Cela retirera votre post de cette citation pour tout le monde, et le remplacera par un espace vide."
 
@@ -16312,7 +16436,7 @@ msgstr "Préférences des fils de discussion"
 msgid "Threaded"
 msgstr "Sous forme de fils"
 
-#: src/Navigation.tsx:460
+#: src/Navigation.tsx:468
 msgid "Threads Preferences"
 msgstr "Préférences des fils de discussion"
 
@@ -16323,6 +16447,11 @@ msgstr "Menaces ou incitation à la haine"
 #: src/components/Gallery/Storybook.tsx:726
 msgid "Three"
 msgstr "Trois"
+
+#. placeholder {0}: formatTimeRemaining( timeRemaining, )
+#: src/features/editPost/EditPostComposer.tsx:271
+msgid "Time left to edit: {0}"
+msgstr ""
 
 #. placeholder {0}: Number(time) || 0
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/TimeIndicator.tsx:34
@@ -16417,7 +16546,7 @@ msgstr "Meilleur"
 msgid "Top replies first"
 msgstr "Meilleures réponses en premier"
 
-#: src/Navigation.tsx:603
+#: src/Navigation.tsx:611
 msgid "Topic"
 msgstr ""
 
@@ -16425,8 +16554,8 @@ msgstr ""
 #: src/components/dms/MessageContextMenu.tsx:193
 #: src/components/Post/Translated/index.tsx:147
 #: src/components/Post/Translated/index.tsx:154
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:671
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:689
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:695
 msgid "Translate"
 msgstr "Traduire"
 
@@ -16438,8 +16567,8 @@ msgstr "Traduction"
 msgid "Translating"
 msgstr "Traduction en cours"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:654
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:672
 msgid "Translating…"
 msgstr "Traduction en cours…"
 
@@ -16539,7 +16668,7 @@ msgstr "Essayer avec Google Traduction"
 msgid "Try it"
 msgstr "Essayer"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:509
+#: src/screens/Settings/BetaFeaturesSettings.tsx:514
 msgid "Turn on the Atmosphere tab under Upstream previews to open it."
 msgstr ""
 
@@ -16798,8 +16927,8 @@ msgstr "Rétablir le son"
 msgid "Unmute {0}"
 msgstr "Réafficher {0}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:927
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:933
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:951
 #: src/view/com/profile/ProfileMenu.tsx:481
 #: src/view/com/profile/ProfileMenu.tsx:487
 msgid "Unmute account"
@@ -16818,8 +16947,8 @@ msgstr "Réafficher la liste"
 msgid "Unmute this group chat"
 msgstr "Enlever la sourdine de cette discussion de groupe"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:837
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:840
 msgid "Unmute thread"
 msgstr "Réafficher ce fil de discussion"
 
@@ -16844,8 +16973,8 @@ msgstr "Désépingler le fil d’actu"
 msgid "Unpin from home"
 msgstr "Désépingler de l’accueil"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
 msgid "Unpin from profile"
 msgstr "Désépingler du profil"
 
@@ -16981,12 +17110,12 @@ msgstr "Mettre à jour votre position"
 msgid "Updated"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:362
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:370
 msgctxt "toast"
 msgid "Updating quote attachment failed"
 msgstr "La mise à jour de l’attachement de la citation a échoué"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:411
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:419
 msgctxt "toast"
 msgid "Updating reply visibility failed"
 msgstr "La mise à jour de la visibilité de la réponse a échoué"
@@ -17022,13 +17151,13 @@ msgstr "Envoyer à partir de la photothèque"
 msgid "Uploading GIF..."
 msgstr "Envoi du GIF en cours…"
 
-#: src/lib/api/index.ts:337
-#: src/lib/api/index.ts:364
+#: src/lib/api/index.ts:341
+#: src/lib/api/index.ts:368
 msgid "Uploading images..."
 msgstr "Envoi des images en cours…"
 
-#: src/lib/api/index.ts:437
-#: src/lib/api/index.ts:461
+#: src/lib/api/index.ts:441
+#: src/lib/api/index.ts:465
 msgid "Uploading link thumbnail..."
 msgstr "Envoi de la miniature du lien en cours…"
 
@@ -17036,7 +17165,7 @@ msgstr "Envoi de la miniature du lien en cours…"
 msgid "Uploading video..."
 msgstr "Envoi de la vidéo en cours…"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:519
+#: src/screens/Settings/BetaFeaturesSettings.tsx:524
 msgid "Upstream previews"
 msgstr ""
 
@@ -17071,10 +17200,10 @@ msgstr "Utiliser les recommandés"
 msgid "Use rectangular buttons instead of pill-shaped"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:386
-#: src/screens/Settings/BetaFeaturesSettings.tsx:387
-#: src/screens/Settings/BetaFeaturesSettings.tsx:477
-#: src/screens/Settings/BetaFeaturesSettings.tsx:478
+#: src/screens/Settings/BetaFeaturesSettings.tsx:391
+#: src/screens/Settings/BetaFeaturesSettings.tsx:392
+#: src/screens/Settings/BetaFeaturesSettings.tsx:482
+#: src/screens/Settings/BetaFeaturesSettings.tsx:483
 msgid "Use sample data"
 msgstr ""
 
@@ -17090,7 +17219,7 @@ msgstr ""
 msgid "Use square buttons"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:316
+#: src/screens/Settings/BetaFeaturesSettings.tsx:321
 msgid "Use the legacy \"Find friends from contacts\" instead of \"Find and invite friends\"."
 msgstr ""
 
@@ -17217,7 +17346,7 @@ msgstr "La vérification a échoué, veuillez réessayer."
 msgid "Verification settings"
 msgstr "Paramètres de vérification"
 
-#: src/Navigation.tsx:272
+#: src/Navigation.tsx:273
 #: src/screens/Moderation/VerificationSettings.tsx:34
 msgid "Verification Settings"
 msgstr "Paramètres de vérification"
@@ -17331,7 +17460,7 @@ msgstr "Vidéo"
 msgid "Video failed to process"
 msgstr "Le traitement de la vidéo a échoué"
 
-#: src/Navigation.tsx:681
+#: src/Navigation.tsx:689
 msgid "Video Feed"
 msgstr "Fil de vidéos"
 
@@ -17582,8 +17711,8 @@ msgstr ""
 #: src/components/ProfileHoverCard/index.web.tsx:546
 #: src/screens/Atmosphere/components/AppCard/index.tsx:96
 #: src/view/com/posts/PostFeedErrorMessage.tsx:181
-#: src/view/com/util/PostMeta.tsx:93
-#: src/view/com/util/PostMeta.tsx:121
+#: src/view/com/util/PostMeta.tsx:96
+#: src/view/com/util/PostMeta.tsx:124
 msgid "View profile"
 msgstr "Voir le profil"
 
@@ -17752,6 +17881,10 @@ msgstr "Nous ne pouvons pas nous connecter au service qui fournit ce fil d’act
 #: src/view/com/feeds/MissingFeed.tsx:147
 msgid "We could not find this list. It was probably deleted."
 msgstr "Nous n’avons pas pu retrouver cette liste. Elle a sans doute été supprimée."
+
+#: src/features/editPost/EditPostComposer.tsx:198
+msgid "We couldn’t confirm your edit went through. Refresh in a moment to check whether it saved."
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:344
 msgid "We couldn't find an account with that username. Please check that you've typed it correctly, or <0>set your hosting provider manually</0>."
@@ -18046,7 +18179,7 @@ msgstr ""
 msgid "What you reported"
 msgstr "Ce que vous avez signalé"
 
-#: src/Navigation.tsx:402
+#: src/Navigation.tsx:410
 #: src/screens/Settings/AboutSettings.tsx:97
 #: src/screens/Settings/AboutSettings.tsx:101
 msgid "What's new"
@@ -18061,6 +18194,7 @@ msgstr ""
 msgid "what’s up"
 msgstr "quoi de neuf"
 
+#: src/features/editPost/EditPostComposer.tsx:318
 #: src/lib/hooks/useUpdateWidgets.ts:70
 #: src/view/com/auth/SplashScreen.web.tsx:98
 #: src/view/com/composer/Composer.tsx:1683
@@ -18177,7 +18311,7 @@ msgstr "Large / étroit"
 msgid "Wide card"
 msgstr "Carte large"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:551
+#: src/screens/Settings/BetaFeaturesSettings.tsx:556
 msgid "Witchsky"
 msgstr ""
 
@@ -18254,11 +18388,11 @@ msgstr "Oui, supprimer mon compte"
 msgid "Yes, delete this Starter Pack"
 msgstr "Oui, supprimer ce kit de démarrage"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1054
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1072
 msgid "Yes, detach"
 msgstr "Oui, détacher"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1061
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1079
 msgid "Yes, hide"
 msgstr "Oui, cacher"
 
@@ -18713,11 +18847,11 @@ msgstr "Vous n’apparaîtrez plus dans ce kit de démarrage. La personne géran
 msgid "You will no longer receive notifications for {0}"
 msgstr "Vous ne recevrez plus de notifications concernant {0}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:261
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:269
 msgid "You will no longer receive notifications for this thread"
 msgstr "Vous ne recevrez plus de notifications pour ce fil de discussion"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:252
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:260
 msgid "You will now receive notifications for this thread"
 msgstr "Vous recevrez désormais des notifications pour ce fil de discussion"
 
@@ -19056,7 +19190,7 @@ msgid "Your hosting provider is detected automatically from the username you ent
 msgstr "Votre hébergeur est détecté automatiquement à partir du pseudo que vous saisissez."
 
 #: src/features/customNav/settingsCatalog.tsx:243
-#: src/Navigation.tsx:575
+#: src/Navigation.tsx:583
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
 #: src/screens/Settings/ContentAndMediaSettings.tsx:103
 #: src/screens/Settings/ContentAndMediaSettings.tsx:106
@@ -19097,6 +19231,10 @@ msgstr "Votre mot de passe doit comporter au moins 8 caractères."
 msgid "Your post"
 msgstr "Votre post"
 
+#: src/features/editPost/EditPostComposer.tsx:187
+msgid "Your post was edited"
+msgstr ""
+
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
 msgid "Your post was removed"
@@ -19110,8 +19248,12 @@ msgstr ""
 msgid "Your post was sent"
 msgstr "Votre post a été envoyé"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1014
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1032
 msgid "Your post will be deleted and its text reopened in the composer. Images and videos won't be re-attached."
+msgstr ""
+
+#: src/features/editPost/EditPostComposer.tsx:402
+msgid "Your post will stay as it was."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1293
@@ -19147,7 +19289,7 @@ msgstr ""
 msgid "Your reply was sent"
 msgstr "Votre réponse a été envoyée"
 
-#: src/Navigation.tsx:238
+#: src/Navigation.tsx:239
 #: src/screens/ModerationInbox/Report.tsx:113
 msgid "Your report"
 msgstr "Votre signalement"

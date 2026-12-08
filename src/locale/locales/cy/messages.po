@@ -720,6 +720,10 @@ msgstr "{count, plural, zero {} one {#+ cais i ymuno} two {#+ cais i ymuno} few 
 msgid "{date} at {time}"
 msgstr "{date} am {time}"
 
+#: src/features/editPost/EditPostMenuItem.tsx:66
+msgid "{daysLeft, plural, one {You can edit posts in # day} other {You can edit posts in # days}}"
+msgstr ""
+
 #: src/screens/ModerationInbox/Notice.tsx:411
 msgid "{detailsLength} of {MAX_REPORT_REASON_GRAPHEME_LENGTH} characters used"
 msgstr "{detailsLength} o {MAX_REPORT_REASON_GRAPHEME_LENGTH} nod wedi'u defnyddio"
@@ -863,6 +867,7 @@ msgstr ""
 
 #. Accessibility label for a like count on a card.
 #: src/screens/Atmosphere/activity/components/CardStats.tsx:31
+#: src/screens/Post/PostEditHistory.tsx:253
 msgid "{likeCount, plural, one {# like} other {# likes}}"
 msgstr "{likeCount, plural, zero {# hoffi} one {# hoffi} two {# hoffi} few {# hoffi} many {# hoffi} other {# hoffi}}"
 
@@ -878,7 +883,7 @@ msgstr "{MAX_DESCRIPTION, plural, zero {Mae'r bio yn rhy hir. Uchafswm y nifer o
 msgid "{MAX_DISPLAY_NAME, plural, other {Name is too long. The maximum number of characters is #.}}"
 msgstr "{MAX_DISPLAY_NAME, plural, zero {Mae'r enw yn rhy hir. Uchafswm y nifer o nodau yw #.} one {Mae'r enw yn rhy hir. Uchafswm y nifer o nodau yw #.} two {Mae'r enw yn rhy hir. Uchafswm y nifer o nodau yw #.} few {Mae'r enw yn rhy hir. Uchafswm y nifer o nodau yw #.} many {Mae'r enw yn rhy hir. Uchafswm y nifer o nodau yw #.} other {Mae'r enw yn rhy hir. Uchafswm y nifer o nodau yw #.}}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:401
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:409
 msgid "{MAX_HIDDEN_REPLIES, plural, other {You can hide a maximum of # replies.}}"
 msgstr "{MAX_HIDDEN_REPLIES, plural, zero {} one {Gallwch guddio hyd at # ateb.} two {Gallwch guddio hyd at # ateb.} few {Gallwch guddio hyd at # ateb.} many {Gallwch guddio hyd at # ateb.} other {Gallwch guddio hyd at # ateb.}}"
 
@@ -1085,6 +1090,14 @@ msgstr "Atebodd {replierDisplayName} i {originalName}"
 #: src/components/dms/MessageItem.tsx:823
 msgid "{replierDisplayName} replied to you"
 msgstr "Atebodd {replierDisplayName} i chi"
+
+#: src/screens/Post/PostEditHistory.tsx:241
+msgid "{replyCount, plural, one {# reply} other {# replies}}"
+msgstr ""
+
+#: src/screens/Post/PostEditHistory.tsx:247
+msgid "{repostCount, plural, one {# repost} other {# reposts}}"
+msgstr ""
 
 #. The number of requests to join a group chat.
 #: src/screens/Messages/ConversationSettings/MembersAndRequests.tsx:61
@@ -1296,21 +1309,21 @@ msgstr "<0>{0}</0> {1, plural, one {yn dilyn} other {yn dilyn}}Crybwyll"
 #. Quote count display, the <0> tags enclose the number of quotes in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.quoteCount)
 #. placeholder {1}: post.quoteCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:452
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:455
 msgid "<0>{0}</0> {1, plural, one {quote} other {quotes}}"
 msgstr "<0>{0}</0> {1, plural, zero {}one {yn dyfynnu} two {yn dyfynnu} few {yn dyfynnu} many {yn dyfynnu} other {yn dyfynnu}}"
 
 #. Repost count display, the <0> tags enclose the number of reposts in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.repostCount)
 #. placeholder {1}: post.repostCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:431
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:434
 msgid "<0>{0}</0> {1, plural, one {repost} other {reposts}}"
 msgstr "<0>{0}</0> {1, plural, zero {}one {yn ailbostio} two {yn ailbostio} few {yn ailbostio} many {yn ailbostio} other {yn ailbostio}}"
 
 #. Save count display, the <0> tags enclose the number of saves in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.bookmarkCount)
 #. placeholder {1}: post.bookmarkCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:471
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:474
 msgid "<0>{0}</0> {1, plural, one {save} other {saves}}"
 msgstr "<0>{0}</0> {1, plural, zero {}one {yn cadw} two {yn cadw} few {yn cadw} many {yn cadw} other {yn cadw}}"
 
@@ -1505,7 +1518,7 @@ msgid "A small kawaii scene with no ratio on record"
 msgstr "Golygfa kawaii fach heb gymhareb ar gofnod"
 
 #: src/features/customNav/settingsCatalog.tsx:302
-#: src/Navigation.tsx:583
+#: src/Navigation.tsx:591
 #: src/screens/Settings/AboutSettings.tsx:89
 #: src/screens/Settings/Settings.tsx:300
 #: src/screens/Settings/Settings.tsx:303
@@ -1563,12 +1576,12 @@ msgstr "Cais am fynediad! Bydd perchennog y grŵp yn adolygu eich cais."
 msgid "Accessibility"
 msgstr "Hygyrchedd"
 
-#: src/Navigation.tsx:474
+#: src/Navigation.tsx:482
 msgid "Accessibility Settings"
 msgstr "Gosodiadau Hygyrchedd"
 
 #: src/features/customNav/settingsCatalog.tsx:80
-#: src/Navigation.tsx:506
+#: src/Navigation.tsx:514
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:22
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:23
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:74
@@ -1582,7 +1595,7 @@ msgstr "Cyfrif"
 msgid "Account {authorName}"
 msgstr "Cyfrif {authorName}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:434
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:442
 #: src/screens/Messages/components/RequestButtons.tsx:104
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:122
 #: src/view/com/profile/ProfileMenu.tsx:219
@@ -1616,7 +1629,7 @@ msgctxt "moderation-inbox-setting"
 msgid "Account labeling notifications"
 msgstr "Hysbysiadau labelu cyfrifon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:477
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:485
 #: src/view/com/profile/ProfileMenu.tsx:155
 msgctxt "toast"
 msgid "Account muted"
@@ -1643,7 +1656,7 @@ msgstr "Cyfrif wedi'i dynnu o fynediad cyflym"
 msgid "Account restored"
 msgstr "Cyfrif wedi'i adfer"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:406
+#: src/screens/Settings/BetaFeaturesSettings.tsx:411
 msgid "Account standing banner"
 msgstr ""
 
@@ -1692,7 +1705,7 @@ msgstr "Peidio dilyn y cyfrif"
 msgid "Account unknown"
 msgstr "Cyfrif anhysbys"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:457
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:465
 #: src/view/com/profile/ProfileMenu.tsx:142
 msgctxt "toast"
 msgid "Account unmuted"
@@ -1718,7 +1731,7 @@ msgstr "Camau wedi'u cymryd"
 msgid "Active index {0} (from {1}), {2} user navigation events"
 msgstr "Mynegai gweithredol {0} (o {1}), {2} digwyddiad llywio defnyddiwr"
 
-#: src/Navigation.tsx:213
+#: src/Navigation.tsx:214
 #: src/screens/Atmosphere/ActivityList/index.tsx:55
 #: src/screens/Atmosphere/index.tsx:53
 msgid "Activity"
@@ -1731,7 +1744,7 @@ msgid "Activity from others"
 msgstr "Gweithgaredd gan eraill"
 
 #: src/features/customNav/settingsCatalog.tsx:188
-#: src/Navigation.tsx:559
+#: src/Navigation.tsx:567
 msgid "Activity notifications"
 msgstr "Hysbysiadau gweithgaredd"
 
@@ -1758,8 +1771,8 @@ msgstr "Ychwanegu {displayName} at y Pecyn Cychwyn"
 msgid "Add {label} to the bar"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:98
-#: src/view/com/composer/labels/LabelsBtn.tsx:103
+#: src/view/com/composer/labels/LabelsBtn.tsx:113
+#: src/view/com/composer/labels/LabelsBtn.tsx:118
 msgid "Add a content warning"
 msgstr "Ychwanegu rhybudd cynnwys"
 
@@ -1783,6 +1796,7 @@ msgstr "Ychwanegu defnyddiwr at y rhestr hon"
 msgid "Add account"
 msgstr "Ychwanegu cyfrif"
 
+#: src/features/editPost/EditPostComposer.tsx:523
 #: src/view/com/composer/GifAltText.tsx:84
 #: src/view/com/composer/GifAltText.tsx:167
 #: src/view/com/composer/GifAltText.tsx:237
@@ -1991,6 +2005,10 @@ msgstr "Manylion ychwanegol (terfyn o 1000 nod)"
 msgid "Additional details (limit 300 characters)"
 msgstr "Manylion ychwanegol (terfyn o 300 nod)"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:232
+msgid "Adds “Edit post” to the menu on your own posts for five minutes after posting, once per post. Your account must be at least a week old. Edited posts show “Edited” and their earlier version."
+msgstr ""
+
 #: src/screens/Settings/BetaFeaturesSettings.tsx:227
 msgid "Adds “Share as image” to the share menu, which turns a post into a picture you can save or post to an Instagram Story. Android and iOS only."
 msgstr ""
@@ -2004,7 +2022,7 @@ msgstr ""
 msgid "Admin"
 msgstr "Gwein"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:150
+#: src/view/com/composer/labels/LabelsBtn.tsx:174
 msgid "Adult"
 msgstr "Oedolyn"
 
@@ -2015,7 +2033,7 @@ msgstr "Cynnwys oedolion"
 #: src/components/moderation/ContentHider.tsx:118
 #: src/lib/moderation/useGlobalLabelStrings.ts:29
 #: src/lib/moderation/useModerationCauseDescription.ts:146
-#: src/view/com/composer/labels/LabelsBtn.tsx:116
+#: src/view/com/composer/labels/LabelsBtn.tsx:139
 msgid "Adult Content"
 msgstr "Cynnwys Oedolion"
 
@@ -2027,8 +2045,8 @@ msgstr "Dim ond trwy'r We yn <0>bsky.app</0> y mae modd galluogi cynnwys oedolio
 msgid "Adult content is disabled."
 msgstr "Mae cynnwys oedolion wedi'i analluogi."
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:119
-#: src/view/com/composer/labels/LabelsBtn.tsx:177
+#: src/view/com/composer/labels/LabelsBtn.tsx:142
+#: src/view/com/composer/labels/LabelsBtn.tsx:201
 msgid "Adult Content labels"
 msgstr "Labeli Cynnwys Oedolion"
 
@@ -2191,6 +2209,7 @@ msgstr "Eisoes wedi mewngofnodi fel @{0}"
 #: src/components/images/AutoSizedImage.tsx:218
 #: src/components/images/Gallery/index.tsx:443
 #: src/components/images/ImageLayoutGridItem.tsx:138
+#: src/features/editPost/EditPostComposer.tsx:533
 #: src/view/com/composer/GifAltText.tsx:108
 #: src/view/com/composer/photos/Gallery.tsx:213
 msgid "ALT"
@@ -2215,17 +2234,21 @@ msgstr "Testun Amgen"
 msgid "Alt text describes images for blind and low-vision users, and helps give context to everyone."
 msgstr "Mae testun amgan yn disgrifio delweddau ar gyfer defnyddwyr dall a rhai â golwg gwan, ac yn helpu i roi cyd-destun i bawb."
 
+#: src/screens/Post/PostEditHistory.tsx:184
+msgid "ALT text edited"
+msgstr ""
+
 #. placeholder {0}: i18n.number(MAX_ALT_TEXT)
 #: src/view/com/composer/GifAltText.tsx:205
 #: src/view/com/composer/photos/ImageAltTextDialog.tsx:139
 msgid "Alt text will be truncated. {MAX_ALT_TEXT, plural, other {Limit: {0} characters.}}"
 msgstr "Bydd testun amgen yn cael ei gwtogi. {MAX_ALT_TEXT, plural, other {Limit: {0} nod.}}"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:345
+#: src/screens/Settings/BetaFeaturesSettings.tsx:350
 msgid "Always use the Japan custom logo, regardless of your location. Takes precedence over the kawaii logo."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:359
+#: src/screens/Settings/BetaFeaturesSettings.tsx:364
 msgid "Always use the kawaii logo, regardless of kawaii mode."
 msgstr ""
 
@@ -2408,6 +2431,7 @@ msgstr "Unrhyw ddyddiad"
 msgid "Anyone"
 msgstr "Unrhyw un"
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:38
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
 msgid "Anyone can interact"
 msgstr "Gall unrhyw un ryngweithio"
@@ -2441,7 +2465,7 @@ msgid "Anyone who has it will no longer be able to join or request to join. You 
 msgstr "Fydd neb sydd ganddo'n barod ddim yn gallu ymuno neu ofyn i ymuno. Gallwch bob amser greu un newydd."
 
 #: src/features/customNav/settingsCatalog.tsx:265
-#: src/Navigation.tsx:591
+#: src/Navigation.tsx:599
 #: src/screens/Settings/AppIconSettings/index.tsx:65
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:19
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:24
@@ -2480,7 +2504,7 @@ msgstr "Rhaid i enwau cyfrinair ap fod o leiaf 4 nod"
 msgid "App passwords"
 msgstr "Cyfrineiriau apiau"
 
-#: src/Navigation.tsx:442
+#: src/Navigation.tsx:450
 #: src/screens/Settings/AppPasswords.tsx:52
 msgid "App Passwords"
 msgstr "Cyfrineiriau Apiau"
@@ -2562,7 +2586,7 @@ msgid "Appeal under review"
 msgstr "Apêl yn cael ei hadolygu"
 
 #: src/features/customNav/settingsCatalog.tsx:258
-#: src/Navigation.tsx:482
+#: src/Navigation.tsx:490
 #: src/screens/Settings/AppearanceSettings.tsx:91
 #: src/screens/Settings/Settings.tsx:262
 #: src/screens/Settings/Settings.tsx:265
@@ -2591,17 +2615,17 @@ msgstr "Gosod y diweddariad o'r sianel hon"
 msgid "Apps"
 msgstr "Apiau"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:637
+#: src/screens/Settings/BetaFeaturesSettings.tsx:642
 msgid "AppView DID override"
 msgstr ""
 
 #. placeholder {0}: niceDate(i18n, createdAt, 'medium')
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:659
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:673
 msgid "Archived from {0}"
 msgstr "Wedi'i archifo o {0}"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:630
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:668
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:644
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:682
 msgid "Archived post"
 msgstr "Post wedi'i archifo"
 
@@ -2705,7 +2729,7 @@ msgstr "Dewisiadau erthygl"
 msgid "Article: {0}"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:163
+#: src/view/com/composer/labels/LabelsBtn.tsx:187
 msgid "Artistic or non-erotic nudity."
 msgstr "Noethni artistig neu anerotig."
 
@@ -2719,8 +2743,8 @@ msgstr "Gofynnwch i apiau a gwefannau i beidio â dangos fy nghyfrif i ddefnyddw
 msgid "Ask apps to hide my posts from algorithmic recommendations"
 msgstr "Gofyn i apiau guddio fy mhostiadau rhag argymhellion algorithmig"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:796
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:798
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:814
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:816
 msgid "Assign topic for algo"
 msgstr "Neilltuo pwnc ar gyfer algo"
 
@@ -2732,19 +2756,19 @@ msgstr "O leiaf 8 nod"
 msgid "AT Protocol FAQ"
 msgstr "Cwestiynnau Cyffredin Protocol AT"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:413
+#: src/screens/Settings/BetaFeaturesSettings.tsx:418
 msgid "At-risk banner"
 msgstr ""
 
 #: src/features/customNav/catalog.tsx:230
-#: src/Navigation.tsx:208
+#: src/Navigation.tsx:209
 #: src/screens/Atmosphere/index.tsx:81
-#: src/screens/Settings/BetaFeaturesSettings.tsx:460
+#: src/screens/Settings/BetaFeaturesSettings.tsx:465
 #: src/view/shell/Drawer.tsx:649
 msgid "Atmosphere"
 msgstr "Amgylchedd"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:231
+#: src/screens/Settings/BetaFeaturesSettings.tsx:236
 msgid "Atmosphere cards in posts"
 msgstr ""
 
@@ -2782,7 +2806,7 @@ msgstr "Awtomatig"
 msgid "Automation label"
 msgstr "Label awtomatiaeth"
 
-#: src/Navigation.tsx:522
+#: src/Navigation.tsx:530
 #: src/screens/Settings/AutomationLabelSettings.tsx:104
 msgid "Automation Label"
 msgstr "Label Awtomatiaeth"
@@ -2949,8 +2973,8 @@ msgid "Beta Feature"
 msgstr "Nodwedd Beta"
 
 #: src/features/customNav/settingsCatalog.tsx:295
-#: src/Navigation.tsx:514
-#: src/screens/Settings/BetaFeaturesSettings.tsx:245
+#: src/Navigation.tsx:522
+#: src/screens/Settings/BetaFeaturesSettings.tsx:250
 #: src/screens/Settings/Settings.tsx:284
 #: src/screens/Settings/Settings.tsx:287
 msgid "Beta features"
@@ -2962,12 +2986,12 @@ msgstr "Nodweddion beta"
 msgid "Beta features enabled"
 msgstr "Nodweddion beta wedi'u galluogi"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:282
+#: src/screens/Settings/BetaFeaturesSettings.tsx:287
 msgctxt "web"
 msgid "Beta features may be unstable. Some changes may require reloading the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr "Gall nodweddion beta fod yn ansefydlog. Gall rhai newidiadau ei gwneud yn ofynnol ail-lwytho'r ap. Efallai na fydd rhai nodweddion beta yn gweithio'n iawn gyda rhwystrwyr hysbysebion neu VPNs wedi'u galluogi."
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:287
+#: src/screens/Settings/BetaFeaturesSettings.tsx:292
 msgctxt "native"
 msgid "Beta features may be unstable. Some changes may require restarting the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr "Mae'n bosib y bydd nodweddion beta yn ansefydlog. Efallai y bydd angen ailgychwyn yr ap ar gyfer rhai newidiadau. Mae'n bosib na fydd rhai nodweddion beta yn gweithio'n iawn gydag ataliwyr hysbysebion neu VPNs wedi'u galluogi."
@@ -2999,8 +3023,8 @@ msgstr "Rhwystro {displayName}"
 
 #: src/components/dms/ConvoMenu.tsx:284
 #: src/components/dms/ConvoMenu.tsx:288
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:947
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:963
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:965
 #: src/screens/Messages/components/RequestButtons.tsx:154
 #: src/screens/Messages/components/RequestButtons.tsx:156
 #: src/view/com/profile/ProfileMenu.tsx:506
@@ -3061,7 +3085,7 @@ msgstr "Rhwystro'r defnyddiwr a/neu ddileu'r sgwrs hon"
 msgid "Block user and/or leave this conversation"
 msgstr "Rhwystro defnyddiwr a/neu adael y sgwrs hon"
 
-#: src/components/Post/Embed/index.tsx:281
+#: src/components/Post/Embed/index.tsx:282
 #: src/features/postImage/components/StoryImage.tsx:1193
 msgid "Blocked"
 msgstr "Ddim ar gael"
@@ -3071,7 +3095,7 @@ msgstr "Ddim ar gael"
 msgid "Blocked accounts"
 msgstr "Cyfrifon wedi'u rhwystro"
 
-#: src/Navigation.tsx:258
+#: src/Navigation.tsx:259
 #: src/view/screens/ModerationBlockedAccounts.tsx:94
 msgid "Blocked Accounts"
 msgstr "Cyfrifon wedi'u Rhwystro"
@@ -3115,7 +3139,7 @@ msgstr "bloomscrolling booksky"
 msgid "Bluesky"
 msgstr "Bluesky"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:684
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:698
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
 msgstr "Dyw Bluesky ddim yn gallu cadarnhau dilysrwydd y dyddiad honedig."
 
@@ -3215,8 +3239,8 @@ msgstr ""
 msgid "Breaking site rules"
 msgstr "Torri rheolau gwefan"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:580
-#: src/screens/Settings/BetaFeaturesSettings.tsx:581
+#: src/screens/Settings/BetaFeaturesSettings.tsx:585
+#: src/screens/Settings/BetaFeaturesSettings.tsx:586
 msgid "Bridged fediverse links"
 msgstr ""
 
@@ -3416,6 +3440,8 @@ msgstr "Mae angen mynediad i'r camera"
 #: src/components/Prompt.tsx:154
 #: src/components/SendErrorReportDialog.tsx:98
 #: src/components/SendErrorReportDialog.tsx:102
+#: src/features/editPost/EditPostComposer.tsx:247
+#: src/features/editPost/EditPostComposer.tsx:258
 #: src/features/liveNow/components/GoLiveDialog.tsx:258
 #: src/features/liveNow/components/GoLiveDialog.tsx:264
 #: src/features/profileLinks/components/LinkFormDialog.tsx:273
@@ -3480,7 +3506,7 @@ msgstr "Yn diddymu mewngofnodi fel y gallwch wirio'ch enw defnyddiwr"
 #: src/components/PostControls/index.tsx:130
 #: src/components/PostControls/index.tsx:154
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:69
-#: src/state/shell/composer/index.tsx:134
+#: src/state/shell/composer/index.tsx:139
 #: src/view/com/composer/Composer.tsx:409
 msgid "Cannot interact with a blocked user"
 msgstr "Methu rhyngweithio â defnyddiwr sydd wedi'i rwystro"
@@ -3635,7 +3661,7 @@ msgstr "Sianel"
 
 #: src/features/customNav/catalog.tsx:155
 #: src/lib/hooks/useNotificationHandler.ts:157
-#: src/Navigation.tsx:609
+#: src/Navigation.tsx:617
 #: src/view/shell/Drawer.tsx:593
 msgid "Chat"
 msgstr "Sgyrsiau"
@@ -3693,7 +3719,7 @@ msgstr "Gall perchnogion sgwrs ddim gadael sgwrs grŵp."
 msgid "Chat recipient is not followed by the sender."
 msgstr "Dyw derbynnydd y sgwrs ddim yn cael ei ddilyn gan yr anfonwr."
 
-#: src/Navigation.tsx:629
+#: src/Navigation.tsx:637
 msgid "Chat request inbox"
 msgstr "Dewch derbyn cais am sgwrs"
 
@@ -3703,7 +3729,7 @@ msgid "Chat requests"
 msgstr "Ceisiadau am sgyrsiau"
 
 #: src/components/dms/ConvoMenu.tsx:88
-#: src/Navigation.tsx:624
+#: src/Navigation.tsx:632
 #: src/screens/Messages/ChatList.tsx:97
 #: src/screens/Messages/ChatList.tsx:101
 #: src/screens/Messages/ChatList.tsx:671
@@ -4083,6 +4109,10 @@ msgstr "Yn cau'r rhybudd diweddaru cyfrinair"
 msgid "Closes post composer and discards post draft"
 msgstr "Yn cau cyfansoddwr postiad ac yn dileu postiad drafft"
 
+#: src/features/editPost/EditPostComposer.tsx:256
+msgid "Closes the editor and discards your changes"
+msgstr ""
+
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
 msgid "Collapse list of users"
@@ -4118,7 +4148,7 @@ msgid "Communication sent"
 msgstr "Cyfathrebiad wedi'i anfon"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
-#: src/Navigation.tsx:432
+#: src/Navigation.tsx:440
 #: src/view/screens/CommunityGuidelines.tsx:28
 msgid "Community Guidelines"
 msgstr "Canllawiau Cymunedol"
@@ -4246,7 +4276,7 @@ msgstr "Cynnwys a Chyfryngau"
 msgid "Content and media"
 msgstr "Cynnwys a chyfryngau"
 
-#: src/Navigation.tsx:567
+#: src/Navigation.tsx:575
 msgid "Content and Media"
 msgstr "Cynnwys a Chyfryngau"
 
@@ -4303,7 +4333,7 @@ msgstr "Cynnwys ddim ar gael"
 msgid "Content Warning"
 msgstr "Rhybudd Cynnwys"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:58
+#: src/view/com/composer/labels/LabelsBtn.tsx:64
 msgid "Content warnings"
 msgstr "Rhybuddion cynnwys"
 
@@ -4400,7 +4430,7 @@ msgstr "Wedi copïo'r ddolen i'r clipfwrdd"
 #: src/components/dms/ChatInvite/Root.tsx:100
 #: src/components/dms/MessageContextMenu.tsx:96
 #: src/components/PostControls/DiscoverDebug.tsx:36
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:288
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:296
 #: src/components/ShareDialog/ShareSheet.tsx:123
 #: src/lib/sharing.ts:42
 #: src/lib/sharing.ts:74
@@ -4524,8 +4554,8 @@ msgstr "Copïo testun neges"
 msgid "Copy post at:// URI"
 msgstr "Copïo postiad yn: // URI"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:685
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:687
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:703
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:705
 msgid "Copy post text"
 msgstr "Copïo testun postiad"
 
@@ -4543,7 +4573,7 @@ msgstr "Copïo gwerth cofnod TXT"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
-#: src/Navigation.tsx:437
+#: src/Navigation.tsx:445
 #: src/view/screens/CopyrightPolicy.tsx:25
 msgid "Copyright Policy"
 msgstr "Polisi Hawlfraint"
@@ -4727,7 +4757,7 @@ msgid "Country code"
 msgstr "Cod gwlad"
 
 #: src/features/customNav/settingsCatalog.tsx:227
-#: src/Navigation.tsx:498
+#: src/Navigation.tsx:506
 #: src/screens/Settings/ContentAndMediaSettings.tsx:87
 #: src/screens/Settings/ContentAndMediaSettings.tsx:90
 #: src/screens/Settings/CountsMetricsSettings.tsx:45
@@ -4767,7 +4797,7 @@ msgstr "Creu cod QR ar gyfer Pecyn Cychwyn"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:206
 #: src/components/StarterPack/ProfileStarterPacks.tsx:315
-#: src/Navigation.tsx:670
+#: src/Navigation.tsx:678
 #: src/view/screens/Profile.tsx:631
 #: src/view/screens/Profile.tsx:632
 msgid "Create a Starter Pack"
@@ -4895,7 +4925,7 @@ msgstr "Tystlythyrau wedi'u diddymu"
 msgid "Culture"
 msgstr "Diwylliant"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:681
+#: src/screens/Settings/BetaFeaturesSettings.tsx:686
 msgid "Current beta features"
 msgstr "Nodweddion beta cyfredol"
 
@@ -4916,7 +4946,7 @@ msgstr "Fersiwn gyfredol o'r postiad"
 msgid "Custom"
 msgstr "Cyfaddas"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:633
+#: src/screens/Settings/BetaFeaturesSettings.tsx:638
 msgid "Custom AppView DID"
 msgstr ""
 
@@ -4998,7 +5028,7 @@ msgid "Default icons"
 msgstr "Eiconau rhagosodedig"
 
 #: src/components/dms/MessageOverlays.tsx:184
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1008
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1026
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:331
 #: src/screens/Settings/AppPasswords.tsx:214
 #: src/screens/StarterPack/StarterPackScreen.tsx:632
@@ -5017,13 +5047,13 @@ msgstr "Dileu cyfrif"
 msgid "Delete account \"{currentHandle}\""
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:985
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:987
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1016
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1003
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1034
 msgid "Delete and redraft"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1013
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1031
 msgid "Delete and redraft?"
 msgstr ""
 
@@ -5078,8 +5108,8 @@ msgstr "Dileu neges i mi"
 msgid "Delete my account"
 msgstr "Dileu fy ngyfrif"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:992
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:994
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1010
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1012
 #: src/view/com/composer/Composer.tsx:1794
 msgid "Delete post"
 msgstr "Dileu postiad"
@@ -5097,11 +5127,11 @@ msgstr "Dileu Pecyn Cychwyn?"
 msgid "Delete this list?"
 msgstr "Dileu'r rhestr hon?"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1023
 msgid "Delete this post?"
 msgstr "Dileu'r postiad hwn?"
 
-#: src/components/Post/Embed/index.tsx:274
+#: src/components/Post/Embed/index.tsx:275
 #: src/features/postImage/components/StoryImage.tsx:1191
 msgid "Deleted"
 msgstr "Dilëwyd"
@@ -5149,12 +5179,12 @@ msgstr "Disgrifiad: \"{description}\""
 msgid "Descriptive alt text"
 msgstr "Testun amgen disgrifiadol"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:889
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:899
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:907
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:917
 msgid "Detach quote"
 msgstr "Datgysylltu dyfyniad"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1051
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1069
 msgid "Detach quote post?"
 msgstr "Datgysylltu postiad dyfyniad?"
 
@@ -5253,6 +5283,7 @@ msgid "Disabled"
 msgstr "Analluogwyd"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:102
+#: src/features/editPost/EditPostComposer.tsx:403
 #: src/screens/Profile/Header/EditProfileDialog.tsx:102
 #: src/view/com/composer/Composer.tsx:1572
 #: src/view/com/composer/Composer.tsx:1617
@@ -5263,6 +5294,7 @@ msgid "Discard"
 msgstr "Dileu"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:99
+#: src/features/editPost/EditPostComposer.tsx:401
 #: src/screens/Profile/Header/EditProfileDialog.tsx:99
 msgid "Discard changes?"
 msgstr "Dileu'r newidiadau?"
@@ -5421,8 +5453,8 @@ msgstr "Peidiwch â phoeni! Mae'r holl negeseuon a gosodiadau wedi'u cadw a bydd
 #: src/screens/Profile/Header/PronounsDialog.tsx:223
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:215
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:222
-#: src/view/com/composer/labels/LabelsBtn.tsx:207
-#: src/view/com/composer/labels/LabelsBtn.tsx:213
+#: src/view/com/composer/labels/LabelsBtn.tsx:232
+#: src/view/com/composer/labels/LabelsBtn.tsx:238
 #: src/view/com/composer/videos/SubtitleDialog.tsx:192
 #: src/view/com/composer/videos/SubtitleDialog.tsx:203
 msgid "Done"
@@ -5475,8 +5507,8 @@ msgctxt "button"
 msgid "Download profile data"
 msgstr "Llwytho data proffil i lawr"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:694
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:696
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:712
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:714
 msgid "Download video"
 msgstr ""
 
@@ -5577,6 +5609,10 @@ msgstr "Golygu"
 msgid "Edit {0}"
 msgstr "Golygu {0}"
 
+#: src/features/editPost/EditPostComposer.tsx:523
+msgid "Edit alt text"
+msgstr ""
+
 #: src/view/com/util/UserAvatar.tsx:472
 #: src/view/com/util/UserBanner.tsx:132
 msgid "Edit avatar"
@@ -5591,14 +5627,18 @@ msgstr "Golygu Ffrydiau"
 msgid "Edit group name"
 msgstr "Golygu enw grŵp"
 
+#: src/screens/Post/PostEditHistory.tsx:55
+msgid "Edit history"
+msgstr ""
+
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:86
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:90
 #: src/view/com/composer/photos/Gallery.tsx:220
 msgid "Edit image"
 msgstr "Golygu delwedd"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:966
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:979
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:984
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:997
 msgid "Edit interaction settings"
 msgstr "Golygu gosodiadau rhyngweithio"
 
@@ -5639,7 +5679,7 @@ msgstr "Golygu statws byw"
 msgid "Edit moderation list"
 msgstr "Golygu rhestr cymedroli"
 
-#: src/Navigation.tsx:447
+#: src/Navigation.tsx:455
 #: src/view/screens/Feeds.tsx:512
 msgid "Edit My Feeds"
 msgstr "Golygu Fy Ffrydiau"
@@ -5657,10 +5697,36 @@ msgstr "Golygu hysbysiadau gan {0}"
 msgid "Edit People"
 msgstr "Golygu Pobl"
 
+#: src/features/editPost/EditPostMenuItem.tsx:20
+#: src/features/editPost/EditPostMenuItem.tsx:39
+#: src/features/editPost/EditPostMenuItem.tsx:48
+msgid "Edit post"
+msgstr ""
+
+#: src/features/editPost/EditPostComposer.tsx:290
+msgctxt "action"
+msgid "Edit post"
+msgstr ""
+
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
 msgid "Edit post interaction settings"
 msgstr "Golygu gosodiadau rhyngweithio postiad"
+
+#: src/features/editPost/EditPostComposer.tsx:330
+msgid "Edit post text"
+msgstr ""
+
+#. placeholder {0}: formatTimeRemaining(state.timeRemaining)
+#: src/features/editPost/EditPostMenuItem.tsx:18
+msgid "Edit post, {0} left"
+msgstr ""
+
+#. Name for a feature flag
+#: src/analytics/features/index.ts:148
+#: src/screens/Settings/BetaFeaturesSettings.tsx:231
+msgid "Edit posts"
+msgstr ""
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
@@ -5700,9 +5766,20 @@ msgstr "Golygu rhestr defnyddwyr"
 msgid "Edit who can reply"
 msgstr "Golygu pwy all ateb"
 
-#: src/Navigation.tsx:675
+#: src/Navigation.tsx:683
 msgid "Edit your Starter Pack"
 msgstr "Golygu eich Pecyn Cychwyn"
+
+#: src/components/Post/Edited.tsx:36
+#: src/components/Post/Edited.tsx:100
+#: src/screens/Post/PostEditHistory.tsx:79
+msgid "Edited"
+msgstr ""
+
+#: src/components/Post/Edited.tsx:47
+#: src/components/Post/Edited.tsx:76
+msgid "Edited, view edit history"
+msgstr ""
 
 #: src/lib/interests.ts:59
 msgid "Education"
@@ -5794,16 +5871,16 @@ msgstr "Galluogi dim ond {0}"
 msgid "Enable adult content"
 msgstr "Galluogi cynnwys oedolion"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:553
+#: src/screens/Settings/BetaFeaturesSettings.tsx:558
 msgid "Enable all Witchsky features - accent colors, square avatars, counts controls, PDSls links, and more. Disabling turns everything off and hides the controls."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:550
+#: src/screens/Settings/BetaFeaturesSettings.tsx:555
 msgid "Enable all Witchsky fork features"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:254
-#: src/screens/Settings/BetaFeaturesSettings.tsx:261
+#: src/screens/Settings/BetaFeaturesSettings.tsx:259
+#: src/screens/Settings/BetaFeaturesSettings.tsx:266
 msgid "Enable beta features"
 msgstr "Galluogi nodweddion beta"
 
@@ -6077,7 +6154,7 @@ msgstr "Ehangu rhestr o ddefnyddwyr"
 msgid "Expands or collapses post text"
 msgstr "Yn ehangu neu'n lleihau testun postiad"
 
-#: src/lib/api/index.ts:504
+#: src/lib/api/index.ts:508
 msgid "Expected uri to resolve to a record"
 msgstr "Yr uri disgwyliedig i ddatrys i gofnod"
 
@@ -6117,7 +6194,7 @@ msgid "Explicit sexual images."
 msgstr "Delweddau di-noethol amlwg."
 
 #: src/features/customNav/catalog.tsx:145
-#: src/Navigation.tsx:994
+#: src/Navigation.tsx:1002
 #: src/screens/Search/Shell.tsx:577
 #: src/view/shell/Drawer.tsx:541
 msgid "Explore"
@@ -6159,7 +6236,7 @@ msgstr "Cyfryngau Allanol"
 msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
 msgstr "Gall cyfryngau allanol ganiatáu i wefannau gasglu gwybodaeth amdanoch chi a'ch dyfais. Does dim gwybodaeth yn cael ei anfon na gofyn amdano nes i chi bwyso'r botwm \"chwarae\"."
 
-#: src/Navigation.tsx:466
+#: src/Navigation.tsx:474
 #: src/screens/Settings/ExternalMediaPreferences.tsx:35
 msgid "External Media Preferences"
 msgstr "Dewisiadau Cyfryngau Allanol"
@@ -6237,8 +6314,8 @@ msgstr "Wedi methu dileu'r sgwrs"
 msgid "Failed to delete message"
 msgstr "Wedi methu dileu'r neges"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:235
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:525
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:243
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:533
 msgid "Failed to delete post, please try again"
 msgstr "Wedi methu dileu postiad, ceisiwch eto"
 
@@ -6295,7 +6372,7 @@ msgid "Failed to leave group chat"
 msgstr "Wedi methu gadael grŵp sgwrsio"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:565
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:573
 msgid "Failed to like as @{0}"
 msgstr ""
 
@@ -6419,7 +6496,7 @@ msgid "Failed to remove verification"
 msgstr "Wedi methu dileu'r dilysiad"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:595
 msgid "Failed to repost as @{0}"
 msgstr ""
 
@@ -6479,7 +6556,7 @@ msgstr "Wedi methu cyflwyno apêl, ceisiwch eto."
 msgid "Failed to submit appeal. Please try again."
 msgstr "Wedi methu cyflwyno apêl. Ceisiwch eto."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:267
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:275
 msgid "Failed to toggle thread mute, please try again"
 msgstr "Wedi methu toglo tewi'r edefyn, ceisiwch eto"
 
@@ -6558,17 +6635,17 @@ msgstr ""
 msgid "Featured apps"
 msgstr "Apiau dan sylw"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:527
+#: src/screens/Settings/BetaFeaturesSettings.tsx:532
 msgid "Features Bluesky is still building. They may be unfinished or change between updates."
 msgstr ""
 
 #: src/features/customNav/catalog.tsx:241
-#: src/Navigation.tsx:650
+#: src/Navigation.tsx:658
 #: src/screens/PlaceholderTimelines.tsx:61
 msgid "Federated"
 msgstr ""
 
-#: src/Navigation.tsx:372
+#: src/Navigation.tsx:380
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:86
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:52
@@ -6616,7 +6693,7 @@ msgid "Feed menu"
 msgstr "Dewislen ffrwd"
 
 #. Name for a feature flag
-#: src/analytics/features/index.ts:150
+#: src/analytics/features/index.ts:167
 msgid "Feed rendering improvements"
 msgstr "Gwelliannau i rendro ffrydiau"
 
@@ -6637,14 +6714,14 @@ msgstr "Adborth"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:274
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:289
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:319
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:337
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:327
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
 msgctxt "toast"
 msgid "Feedback sent to feed operator"
 msgstr "Adborth wedi'i anfon at weithredwr ffrwd"
 
 #: src/features/customNav/catalog.tsx:188
-#: src/Navigation.tsx:645
+#: src/Navigation.tsx:653
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:13
 #: src/screens/SavedFeeds.tsx:116
 #: src/screens/SavedFeeds.tsx:314
@@ -6661,7 +6738,7 @@ msgid "Feeds ✨"
 msgstr "Ffrydiau ✨"
 
 #. Description of a feature flag (Feed rendering improvements)
-#: src/analytics/features/index.ts:156
+#: src/analytics/features/index.ts:173
 msgid "Feeds and lists keep only nearby posts in the page, so performance stays steady however far you scroll."
 msgstr "Mae ffrydiau a rhestrau'n cadw dim ond postiadau cyfagos ar y dudalen, felly mae perfformiad yn aros yn gyson pa mor bell bynnag y byddwch yn sgrolio."
 
@@ -6686,11 +6763,11 @@ msgstr "Estyn diweddariad"
 msgid "File saved successfully!"
 msgstr "Ffeil wedi'i chadw'n llwyddiannus!"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:480
+#: src/screens/Settings/BetaFeaturesSettings.tsx:485
 msgid "Fills the Activity and Apps tabs with sample content. Likes, recommends and subscriptions only change on this device, and the Atmosphere welcome shows every time."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:389
+#: src/screens/Settings/BetaFeaturesSettings.tsx:394
 msgid "Fills the inbox with dozens of reports and notices, covering every status, action and appeal state."
 msgstr ""
 
@@ -6765,8 +6842,8 @@ msgstr "Chwilio am gyfrifon i'w dilyn"
 msgid "Find and invite friends"
 msgstr "Dewch o hyd i ffrindiau a'u gwahodd"
 
-#: src/Navigation.tsx:546
-#: src/Navigation.tsx:697
+#: src/Navigation.tsx:554
+#: src/Navigation.tsx:705
 msgid "Find Contacts"
 msgstr "Chwilio am Gysylltiadau"
 
@@ -6775,8 +6852,8 @@ msgstr "Chwilio am Gysylltiadau"
 msgid "Find friends"
 msgstr "Dod o hyd i ffrindiau"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:313
-#: src/screens/Settings/BetaFeaturesSettings.tsx:314
+#: src/screens/Settings/BetaFeaturesSettings.tsx:318
+#: src/screens/Settings/BetaFeaturesSettings.tsx:319
 msgid "Find friends experience"
 msgstr ""
 
@@ -6831,6 +6908,11 @@ msgstr "Yn chwilio am ffrindiau..."
 #: src/screens/StarterPack/Wizard/index.tsx:205
 msgid "Finish"
 msgstr "Gorffen"
+
+#. Description of a feature flag (Edit posts)
+#: src/analytics/features/index.ts:154
+msgid "Fix a typo or add alt text in the first five minutes after posting."
+msgstr ""
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:149
 msgctxt "Name of app icon variant"
@@ -6981,7 +7063,7 @@ msgid "Followers can join"
 msgstr "Gall dilynwyr ymuno"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:311
+#: src/Navigation.tsx:312
 msgid "Followers of @{0} that you know"
 msgstr "Dilynwyr @{0} rydych chi'n eu hadnabod"
 
@@ -7035,7 +7117,7 @@ msgstr "Yn dilyn {name}"
 msgid "Following feed preferences"
 msgstr "Dewisiadau ffrydio Yn dilyn"
 
-#: src/Navigation.tsx:453
+#: src/Navigation.tsx:461
 #: src/screens/Settings/FollowingFeedPreferences.tsx:72
 msgid "Following Feed Preferences"
 msgstr "Dewisiadau Ffrydio Yn Dilyn"
@@ -7089,13 +7171,13 @@ msgstr "I gael y profiad gorau, rydym yn argymell defnyddio ffont y thema."
 msgid "For You"
 msgstr "I Chi"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:342
-#: src/screens/Settings/BetaFeaturesSettings.tsx:343
+#: src/screens/Settings/BetaFeaturesSettings.tsx:347
+#: src/screens/Settings/BetaFeaturesSettings.tsx:348
 msgid "Force the Japan logo"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:356
-#: src/screens/Settings/BetaFeaturesSettings.tsx:357
+#: src/screens/Settings/BetaFeaturesSettings.tsx:361
+#: src/screens/Settings/BetaFeaturesSettings.tsx:362
 msgid "Force the kawaii logo"
 msgstr ""
 
@@ -7172,8 +7254,8 @@ msgstr "Oriel"
 msgid "Gallery by {authorName}"
 msgstr "Oriel gan {authorName}"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:300
-#: src/screens/Settings/BetaFeaturesSettings.tsx:301
+#: src/screens/Settings/BetaFeaturesSettings.tsx:305
+#: src/screens/Settings/BetaFeaturesSettings.tsx:306
 msgid "Gallery fallback"
 msgstr ""
 
@@ -7231,7 +7313,7 @@ msgstr "Dolen Germ DM"
 msgid "Germ DM reconnected"
 msgstr "Germ DM wedi'i ail gysylltu"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:269
+#: src/screens/Settings/BetaFeaturesSettings.tsx:274
 msgid "Get early access to experimental features we're testing. Controls the fork toggles below."
 msgstr ""
 
@@ -7486,8 +7568,8 @@ msgstr "Darparu mynediad"
 
 #: src/lib/moderation/useGlobalLabelStrings.ts:41
 #: src/lib/moderation/useGlobalLabelStrings.ts:45
-#: src/view/com/composer/labels/LabelsBtn.tsx:184
-#: src/view/com/composer/labels/LabelsBtn.tsx:190
+#: src/view/com/composer/labels/LabelsBtn.tsx:209
+#: src/view/com/composer/labels/LabelsBtn.tsx:215
 msgid "Graphic Media"
 msgstr "Cyfryngau Graffig"
 
@@ -7524,7 +7606,7 @@ msgctxt "toast"
 msgid "Group chat name updated"
 msgstr "Diweddarwyd enw grŵp sgwrsio"
 
-#: src/Navigation.tsx:614
+#: src/Navigation.tsx:622
 #: src/screens/Messages/ConversationSettings/index.tsx:111
 msgid "Group chat settings"
 msgstr "Gosodiadau grwpiau sgwrsio"
@@ -7626,7 +7708,7 @@ msgstr "Gweithgareddau niweidiol neu risg uchel"
 msgid "Harming or endangering minors"
 msgstr "Niweidio neu beryglu plant dan oed"
 
-#: src/Navigation.tsx:598
+#: src/Navigation.tsx:606
 msgid "Hashtag"
 msgstr "Hashnod"
 
@@ -7722,7 +7804,7 @@ msgstr "Postiad cudd"
 #: src/components/moderation/ContentHider.tsx:208
 #: src/components/moderation/LabelPreference.tsx:141
 #: src/components/moderation/PostHider.tsx:137
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1042
 #: src/lib/moderation/useLabelBehaviorDescription.ts:18
 #: src/lib/moderation/useLabelBehaviorDescription.ts:23
 #: src/lib/moderation/useLabelBehaviorDescription.ts:28
@@ -7766,8 +7848,8 @@ msgstr "Cuddio cyfrinair"
 msgid "Hide post engagement counts"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
 msgid "Hide post for me"
 msgstr "Cuddio postiad drosof fi"
 
@@ -7775,13 +7857,13 @@ msgstr "Cuddio postiad drosof fi"
 msgid "Hide profile counts"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:863
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:873
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:881
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:891
 msgid "Hide reply for everyone"
 msgstr "Cuddio ateb i bawb"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
 msgid "Hide reply for me"
 msgstr "Cuddio ateb i mi"
 
@@ -7812,19 +7894,19 @@ msgstr ""
 msgid "Hide this card"
 msgstr "Cuddio'r cerdyn hwn"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1039
 msgid "Hide this post?"
 msgstr "Cuddio'r postiad hwn?"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1058
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1039
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1076
 msgid "Hide this reply?"
 msgstr "Cuddio'r ateb hwn?"
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:660
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:662
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:678
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:680
 msgid "Hide translation"
 msgstr "Cuddio'r cyfieithiad"
 
@@ -7895,8 +7977,8 @@ msgid "Hold up! We’re gradually giving access to video, and you’re still wai
 msgstr "Daliwch ati! Rydyn ni'n rhoi mynediad i fideo yn raddol, ac rydych chi'n dal i aros yn unol. Dewch nôl cyn hir!"
 
 #: src/features/customNav/catalog.tsx:134
-#: src/Navigation.tsx:989
-#: src/Navigation.tsx:1010
+#: src/Navigation.tsx:997
+#: src/Navigation.tsx:1018
 #: src/view/shell/Drawer.tsx:567
 msgid "Home"
 msgstr "Cartref"
@@ -7997,7 +8079,7 @@ msgstr "Os oes gennych chi'ch parth eich hun, gallwch chi ei ddefnyddio fel eich
 msgid "If you need to update your email, <0>click here</0>."
 msgstr "Os oes angen i chi ddiweddaru eich e-bost, <0>cliciwch yma</0>."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1006
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
 msgid "If you remove this post, you won't be able to recover it."
 msgstr "Os byddwch yn dileu'r postiad hwn, fyddwch chi ddim yn gallu ei gael yn ôl."
 
@@ -8230,7 +8312,7 @@ msgstr "Enw defnyddiwr neu gyfrinair anghywir"
 msgid "Increment counter"
 msgstr "Cynyddu'r cyfrif"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:622
+#: src/screens/Settings/BetaFeaturesSettings.tsx:627
 msgid "Inject a fake \"live event\" banner into the Explore screen so the live-events UI can be demoed without a real event."
 msgstr ""
 
@@ -8247,6 +8329,7 @@ msgstr ""
 msgid "Instagram Story"
 msgstr ""
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:39
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:137
 msgid "Interaction limited"
 msgstr "Rhyngweithio yn gyfyngedig"
@@ -8309,7 +8392,7 @@ msgstr "Cod sgwrs grŵp annilys."
 msgid "Invalid handle. Please try a different one."
 msgstr "Enw dangos annilys. Rhowch gynnig ar un arall."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:407
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:415
 msgctxt "toast"
 msgid "Invalid interaction settings."
 msgstr "Gosodiadau rhyngweithio annilys."
@@ -8526,8 +8609,8 @@ msgstr "Label wedi'i osod"
 msgid "Label removed"
 msgstr "Label wedi'i dynnu"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:804
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:806
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
 msgid "Label reply for algo"
 msgstr "Labelu ateb ar gyfer algo"
 
@@ -8545,12 +8628,12 @@ msgstr "Wedi'i labelu gan {0}."
 msgid "Labeled by the author."
 msgstr "Wedi'i labelu gan yr awdur."
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:65
+#: src/view/com/composer/labels/LabelsBtn.tsx:71
 #: src/view/screens/Profile.tsx:269
 msgid "Labels"
 msgstr "Labeli"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:63
+#: src/view/com/composer/labels/LabelsBtn.tsx:69
 msgid "Labels added"
 msgstr "Labeli wedi'u hychwanegu"
 
@@ -8561,6 +8644,10 @@ msgstr "Labeli wedi'u gosodi i'r postiad yma"
 #: src/screens/Profile/Sections/Labels.tsx:195
 msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
 msgstr "Anodiadau ar ddefnyddwyr a chynnwys yw labeli. Mae modd eu defnyddio i guddio, rhybuddio, a chategoreiddio'r rhwydwaith."
+
+#: src/view/com/composer/labels/LabelsBtn.tsx:130
+msgid "Labels can be added when editing a post, but not removed."
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:76
 msgid "Labels on your account"
@@ -8574,7 +8661,11 @@ msgstr "Ffrâm dirlun"
 msgid "Language"
 msgstr "Iaith"
 
-#: src/Navigation.tsx:284
+#: src/screens/Post/PostEditHistory.tsx:191
+msgid "Language changed"
+msgstr ""
+
+#: src/Navigation.tsx:285
 msgid "Language Settings"
 msgstr "Gosodiadau Iaith"
 
@@ -8810,8 +8901,8 @@ msgid "Like 10 posts to train the Discover feed"
 msgstr "Yn hoffi 10 postiad i hyfforddi'r ffrwd Darganfod"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:720
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:738
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:740
 msgid "Like as @{0}"
 msgstr ""
 
@@ -8824,12 +8915,12 @@ msgid "Like this labeler"
 msgstr "Yn hoffi'r labelwr hwn"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:561
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:569
 msgid "Liked as @{0}"
 msgstr ""
 
-#: src/Navigation.tsx:377
-#: src/Navigation.tsx:382
+#: src/Navigation.tsx:385
+#: src/Navigation.tsx:390
 msgid "Liked by"
 msgstr "Wedi'i hoffi gan"
 
@@ -8884,8 +8975,8 @@ msgstr "Yn hoffi"
 msgid "Likes of your reposts"
 msgstr "Yn hoffi eich ail bostiadau"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:327
-#: src/screens/Settings/BetaFeaturesSettings.tsx:328
+#: src/screens/Settings/BetaFeaturesSettings.tsx:332
+#: src/screens/Settings/BetaFeaturesSettings.tsx:333
 msgid "Likes on other profiles"
 msgstr ""
 
@@ -8939,7 +9030,7 @@ msgstr "Mae dolenni'n ymddangos fel botymau o dan eich bywgraffiad. Mae dolenni 
 msgid "Links to these sites show as a green support button."
 msgstr "Mae dolenni i'r gwefannau hyn yn ymddangos fel botwm cefnogi gwyrdd."
 
-#: src/Navigation.tsx:317
+#: src/Navigation.tsx:318
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:50
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:91
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:50
@@ -9045,7 +9136,7 @@ msgstr "Rhestr heb ei thewi"
 
 #: src/features/customNav/catalog.tsx:197
 #: src/lib/hooks/useUpdateWidgets.ts:82
-#: src/Navigation.tsx:218
+#: src/Navigation.tsx:219
 #: src/view/screens/Lists.tsx:60
 #: src/view/screens/Profile.tsx:270
 #: src/view/screens/Profile.tsx:278
@@ -9210,7 +9301,7 @@ msgid "Loads the posts missing between here and the posts below"
 msgstr "Yn llwytho'r postiadau sydd ar goll rhwng fan hyn a'r pyst isod"
 
 #: src/features/customNav/catalog.tsx:248
-#: src/Navigation.tsx:655
+#: src/Navigation.tsx:663
 #: src/screens/PlaceholderTimelines.tsx:66
 msgid "Local"
 msgstr ""
@@ -9235,7 +9326,7 @@ msgstr "Cloi'r grŵp sgwrsio hwn"
 msgid "Locked"
 msgstr "Wedi cloi"
 
-#: src/Navigation.tsx:412
+#: src/Navigation.tsx:420
 msgid "Log"
 msgstr "Cofnod"
 
@@ -9402,7 +9493,7 @@ msgstr "Cyfryngau wedi'u cadw ar {0}"
 msgid "Media stored on another device"
 msgstr "Cyfryngau wedi'u cadw ar ddyfais arall"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:198
+#: src/view/com/composer/labels/LabelsBtn.tsx:223
 msgid "Media that may be disturbing or inappropriate for some audiences."
 msgstr "Cyfryngau a all fod yn annymunol neu'n amhriodol i rai cynulleidfaoedd."
 
@@ -9515,7 +9606,7 @@ msgstr "Dewisiadau negeseuon"
 
 #. Share target that opens the iPhone’s Messages app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:184
-#: src/Navigation.tsx:1004
+#: src/Navigation.tsx:1012
 msgid "Messages"
 msgstr "Negeseuon"
 
@@ -9548,11 +9639,11 @@ msgstr "Cyfryngau coll"
 msgid "Mixed content and sizes"
 msgstr "Cynnwys a meintiau cymysg"
 
-#: src/Navigation.tsx:233
+#: src/Navigation.tsx:234
 msgid "Mod inbox settings"
 msgstr "Gosodiadau blwch derbyn cymedroli"
 
-#: src/Navigation.tsx:223
+#: src/Navigation.tsx:224
 #: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr "Cymedroli"
@@ -9562,10 +9653,10 @@ msgid "Moderation details"
 msgstr "Manylion cymedroli"
 
 #: src/features/customNav/settingsCatalog.tsx:125
-#: src/Navigation.tsx:228
+#: src/Navigation.tsx:229
 #: src/screens/Moderation/index.tsx:291
 #: src/screens/ModerationInbox/index.tsx:109
-#: src/screens/Settings/BetaFeaturesSettings.tsx:369
+#: src/screens/Settings/BetaFeaturesSettings.tsx:374
 msgid "Moderation inbox"
 msgstr "Blwch derbyn cymedroli"
 
@@ -9606,7 +9697,7 @@ msgstr "Rhestr cymedroli wedi'i diweddaru"
 msgid "Moderation lists"
 msgstr "Rhestrau cymedroli"
 
-#: src/Navigation.tsx:248
+#: src/Navigation.tsx:249
 #: src/view/screens/ModerationModlists.tsx:60
 msgid "Moderation Lists"
 msgstr "Rhestrau Cymedroli"
@@ -9620,7 +9711,7 @@ msgstr "Manylion cymedroli"
 msgid "moderation settings"
 msgstr "gosodiadau cymedroli"
 
-#: src/Navigation.tsx:392
+#: src/Navigation.tsx:400
 msgid "Moderation states"
 msgstr "Cyflyrau cymedroli"
 
@@ -9686,8 +9777,8 @@ msgstr "Symud yn ddiweddarach"
 msgid "Movies"
 msgstr "Ffilmiau"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:606
-#: src/screens/Settings/BetaFeaturesSettings.tsx:607
+#: src/screens/Settings/BetaFeaturesSettings.tsx:611
+#: src/screens/Settings/BetaFeaturesSettings.tsx:612
 msgid "Multi-account actions"
 msgstr ""
 
@@ -9711,8 +9802,8 @@ msgstr "Tewi"
 msgid "Mute {0}"
 msgstr "Tewi {0}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:928
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:934
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:946
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:952
 #: src/view/com/profile/ProfileMenu.tsx:482
 #: src/view/com/profile/ProfileMenu.tsx:489
 msgid "Mute account"
@@ -9768,13 +9859,13 @@ msgstr "Dim ond tewi'r gair hwn mewn tagiau"
 msgid "Mute this word until you unmute it"
 msgstr "Tewi'r gair hwn nes i chi ei ddad-dewi"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:837
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:840
 msgid "Mute thread"
 msgstr "Tewi edefyn"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:834
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:850
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
 msgid "Mute words & tags"
 msgstr "Tewi geiriau a thagiau"
 
@@ -9791,7 +9882,7 @@ msgstr "Wedi'i dewi"
 msgid "Muted accounts"
 msgstr "Cyfrifon wedi'u tewi"
 
-#: src/Navigation.tsx:253
+#: src/Navigation.tsx:254
 #: src/view/screens/ModerationMutedAccounts.tsx:107
 msgid "Muted Accounts"
 msgstr "Cyfrifon Wedi'u Tewi"
@@ -9875,7 +9966,7 @@ msgid "Navigation"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:273
-#: src/Navigation.tsx:490
+#: src/Navigation.tsx:498
 #: src/screens/Settings/AppearanceSettings.tsx:249
 #: src/screens/Settings/AppearanceSettings.tsx:252
 msgid "Navigation bar"
@@ -10144,7 +10235,7 @@ msgstr "Dim apiau yn y categori hwn eto."
 msgid "No author filter"
 msgstr "Dim hidlydd awdur"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:411
+#: src/screens/Settings/BetaFeaturesSettings.tsx:416
 msgid "No banner"
 msgstr ""
 
@@ -10464,7 +10555,7 @@ msgstr "Nid yw ar gael ar y platfform yma."
 msgid "Not followed by anyone you’re following"
 msgstr "Ddim yn cael ei ddilyn gan neb rydych chi'n ei ddilyn"
 
-#: src/Navigation.tsx:203
+#: src/Navigation.tsx:204
 #: src/view/screens/Profile.tsx:155
 msgid "Not Found"
 msgstr "Heb ei Ganfod"
@@ -10497,14 +10588,14 @@ msgstr ""
 msgid "Nothing saved yet"
 msgstr "Dim wedi'i gadw eto"
 
-#: src/Navigation.tsx:243
+#: src/Navigation.tsx:244
 #: src/screens/ModerationInbox/Notice.tsx:130
 msgid "Notice"
 msgstr "Hysbysiad"
 
 #: src/components/dialogs/NotificationSettingsDialog.tsx:72
-#: src/Navigation.tsx:553
-#: src/Navigation.tsx:640
+#: src/Navigation.tsx:561
+#: src/Navigation.tsx:648
 #: src/screens/Notifications/index.tsx:662
 msgid "Notification settings"
 msgstr "Gosodiadau hysbysu"
@@ -10520,8 +10611,8 @@ msgstr "Seiniau hysbysu"
 
 #: src/features/customNav/catalog.tsx:166
 #: src/features/customNav/settingsCatalog.tsx:181
-#: src/Navigation.tsx:635
-#: src/Navigation.tsx:999
+#: src/Navigation.tsx:643
+#: src/Navigation.tsx:1007
 #: src/screens/Messages/Settings.tsx:255
 #: src/screens/Notifications/ActivityList.tsx:29
 #: src/screens/Notifications/index.tsx:656
@@ -10536,8 +10627,8 @@ msgstr "Hysbysiadau"
 msgid "now"
 msgstr "nawr"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:135
-#: src/view/com/composer/labels/LabelsBtn.tsx:140
+#: src/view/com/composer/labels/LabelsBtn.tsx:159
+#: src/view/com/composer/labels/LabelsBtn.tsx:164
 msgid "Nudity"
 msgstr "Noethni"
 
@@ -10571,8 +10662,9 @@ msgstr "Iawn"
 #: src/components/BotAccountAlert.tsx:57
 #: src/components/dms/InitiateChatFlow.tsx:870
 #: src/components/dms/MessageItem.tsx:758
+#: src/features/editPost/EditPostComposer.tsx:425
 #: src/screens/Login/PasswordUpdatedForm.tsx:35
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:690
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:704
 msgid "Okay"
 msgstr "Iawn"
 
@@ -10767,8 +10859,8 @@ msgstr "Agor cyfrif"
 msgid "Open advanced search options"
 msgstr "Agor y dewisiadau chwilio uwch"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:493
 #: src/screens/Settings/BetaFeaturesSettings.tsx:498
+#: src/screens/Settings/BetaFeaturesSettings.tsx:503
 msgid "Open Atmosphere"
 msgstr ""
 
@@ -10856,13 +10948,13 @@ msgstr "Agor grŵp sgwrsio"
 msgid "Open group chat settings"
 msgstr "Agor gosodiadau grŵp sgwrsio"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:676
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:694
 msgid "Open in Google Translate"
 msgstr "Agor yn Google Translate"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:749
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:751
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:767
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:769
 msgid "Open in PDSls"
 msgstr ""
 
@@ -10904,8 +10996,8 @@ msgstr "Agor dewisiadau neges"
 msgid "Open moderation debug page"
 msgstr "Agor tudalen dadfygio cymedroli"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:433
 #: src/screens/Settings/BetaFeaturesSettings.tsx:438
+#: src/screens/Settings/BetaFeaturesSettings.tsx:443
 msgid "Open moderation inbox"
 msgstr ""
 
@@ -10913,8 +11005,8 @@ msgstr ""
 msgid "Open muted words and tags settings"
 msgstr "Agor gosodiadau geiriau wedi'u tewi a thagiau"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:758
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:760
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:778
 msgid "Open on fediverse"
 msgstr ""
 
@@ -11003,7 +11095,7 @@ msgstr "Yn agor {0} tu allan i Bluesky"
 msgid "Opens {displayName} feed"
 msgstr "Yn agor ffrwd {displayName}"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:59
+#: src/view/com/composer/labels/LabelsBtn.tsx:65
 msgid "Opens a dialog to add a content warning to your post"
 msgstr "Yn agor deialog i ychwanegu rhybudd cynnwys at eich postiad"
 
@@ -11011,6 +11103,7 @@ msgstr "Yn agor deialog i ychwanegu rhybudd cynnwys at eich postiad"
 msgid "Opens a dialog to change the hosting provider you sign in to"
 msgstr "Yn agor deialog i newid y darparwr gwesteio rydych yn mewngofnodi iddo"
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:56
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:153
 msgid "Opens a dialog to choose who can interact with this post"
 msgstr "Yn agor deialog i ddewis pwy all ryngweithio gyda'r postiad hwn"
@@ -11178,6 +11271,10 @@ msgstr "Neu, parhau â chyfrif arall."
 msgid "Or, sign in to one of your other accounts."
 msgstr "Neu, mewngofnodi i un o'ch cyfrifon eraill."
 
+#: src/screens/Post/PostEditHistory.tsx:77
+msgid "Original"
+msgstr ""
+
 #: src/components/OTAChannelNotice.tsx:84
 msgid "OTA channel"
 msgstr "Sianel OTA"
@@ -11200,7 +11297,7 @@ msgstr "Statws OTA: Dim ar gael"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:237
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:241
-#: src/view/com/composer/labels/LabelsBtn.tsx:174
+#: src/view/com/composer/labels/LabelsBtn.tsx:198
 msgid "Other"
 msgstr "Arall"
 
@@ -11261,7 +11358,7 @@ msgstr ""
 msgid "Our next app update will require iOS 16.4 or later. Your device supports it, so please open iOS Settings and update iOS to keep receiving new features and fixes."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:653
+#: src/screens/Settings/BetaFeaturesSettings.tsx:658
 msgid "Override the AppView DID used for AT Protocol proxying. Takes full effect after signing out and back in."
 msgstr ""
 
@@ -11327,13 +11424,13 @@ msgstr "Oedi GIF"
 msgid "Pause video"
 msgstr "Oedi fideo"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:593
-#: src/screens/Settings/BetaFeaturesSettings.tsx:594
+#: src/screens/Settings/BetaFeaturesSettings.tsx:598
+#: src/screens/Settings/BetaFeaturesSettings.tsx:599
 msgid "PDS badge on profiles"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:567
-#: src/screens/Settings/BetaFeaturesSettings.tsx:568
+#: src/screens/Settings/BetaFeaturesSettings.tsx:572
+#: src/screens/Settings/BetaFeaturesSettings.tsx:573
 msgid "PDSls links in post menu"
 msgstr ""
 
@@ -11352,12 +11449,12 @@ msgid "People {ownerName} follows can request to join"
 msgstr "Mae'r rhai mae {ownerName} yn eu dilyn yn gallu gofyn i ymuno"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:304
+#: src/Navigation.tsx:305
 msgid "People followed by @{0}"
 msgstr "Pobl yn cael eu dilyn gan @{0}"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:297
+#: src/Navigation.tsx:298
 msgid "People following @{0}"
 msgstr "Pobl yn dilyn @{0}"
 
@@ -11455,7 +11552,7 @@ msgstr "Ffotograffiaeth"
 msgid "Pick a color theme"
 msgstr "Dewiswch thema lliw"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:159
+#: src/view/com/composer/labels/LabelsBtn.tsx:183
 msgid "Pictures meant for adults."
 msgstr "Lluniau ar gyfer oedolion."
 
@@ -11475,8 +11572,8 @@ msgstr "Pinio i cartref"
 msgid "Pin to Home"
 msgstr "Pinio i Cartref"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
 msgid "Pin to your profile"
 msgstr "Pinio i'ch proffil"
 
@@ -11542,7 +11639,7 @@ msgstr "Yn chwarae'r GIF"
 msgid "Plays the video"
 msgstr "Yn chwarae'r fideo"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:107
+#: src/view/com/composer/labels/LabelsBtn.tsx:122
 msgid "Please add any content warning labels that are applicable for the media you are posting."
 msgstr "Ychwanegwch unrhyw labeli rhybudd cynnwys sy'n berthnasol i'r cyfryngau rydych chi'n eu postio."
 
@@ -11731,7 +11828,7 @@ msgstr ""
 msgid "Popular with people you interact with"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:145
+#: src/view/com/composer/labels/LabelsBtn.tsx:169
 msgid "Porn"
 msgstr "Pornograffi"
 
@@ -11806,10 +11903,11 @@ msgstr "Postiad gan {authorName}"
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
 #: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:330
-#: src/Navigation.tsx:352
-#: src/Navigation.tsx:359
-#: src/Navigation.tsx:366
+#: src/Navigation.tsx:331
+#: src/Navigation.tsx:353
+#: src/Navigation.tsx:360
+#: src/Navigation.tsx:367
+#: src/Navigation.tsx:374
 msgid "Post by @{0}"
 msgstr "Postiad gan @{0}"
 
@@ -11819,7 +11917,7 @@ msgstr "Postiad gan @{0}"
 msgid "Post by @{0} on Bluesky"
 msgstr "Postiad gan @{0} ar Bluesky"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:215
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
 msgctxt "toast"
 msgid "Post deleted"
 msgstr "Dilëwyd y postiad"
@@ -11828,9 +11926,9 @@ msgstr "Dilëwyd y postiad"
 msgid "Post failed to upload. Please check your Internet connection and try again."
 msgstr "Methodd y postiad a llwytho i fyny. Gwiriwch eich cysylltiad rhyngrwyd a rhowch gynnig arall arni."
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
-#: src/screens/PostThread/components/ThreadItemPost.tsx:121
-#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:137
+#: src/screens/PostThread/components/ThreadItemPost.tsx:122
+#: src/screens/PostThread/components/ThreadItemTreePost.tsx:113
 #: src/screens/VideoFeed/index.tsx:593
 msgid "Post has been deleted"
 msgstr "Mae'r postiad wedi'i ddileu"
@@ -11849,7 +11947,7 @@ msgstr "Postiad Wedi'i Guddio Gennych Chi"
 msgid "Post interaction settings"
 msgstr "Gosodiadau rhyngweithio postiadau"
 
-#: src/Navigation.tsx:264
+#: src/Navigation.tsx:265
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Post Interaction Settings"
 msgstr "Gosodiadau Rhyngweithio Postiadau"
@@ -11868,6 +11966,7 @@ msgstr "Dewis ieithoedd postiadau"
 msgid "Post link"
 msgstr "Postio dolen"
 
+#: src/screens/Post/PostEditHistory.tsx:65
 #: src/screens/PostThread/components/ThreadError.tsx:33
 #: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
 msgid "Post not found"
@@ -11900,6 +11999,10 @@ msgstr "Postiad wedi ei ddadbinio"
 #: src/analytics/features/index.ts:132
 msgid "Post view counts"
 msgstr "Nifer o weithiau y gwelwyd y postiad"
+
+#: src/components/Post/Embed/index.tsx:442
+msgid "Post was edited after being quoted"
+msgstr ""
 
 #. Shown in place of the text of a post that has no text, only images, video, a link or a quoted post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:214
@@ -11987,6 +12090,10 @@ msgstr "Gwrthodwyd apêl flaenorol"
 msgid "Previous appeal resolved"
 msgstr "Apêl flaenorol wedi'i datrys"
 
+#: src/screens/Post/PostEditHistory.tsx:81
+msgid "Previous edit"
+msgstr ""
+
 #: src/components/Lightbox/Lightbox.web.tsx:203
 msgid "Previous image"
 msgstr "Delwedd flaenorol"
@@ -12007,8 +12114,8 @@ msgstr "Preifatrwydd"
 msgid "Privacy and security"
 msgstr "Preifatrwydd a diogelwch"
 
-#: src/Navigation.tsx:530
 #: src/Navigation.tsx:538
+#: src/Navigation.tsx:546
 #: src/screens/Settings/ActivityPrivacySettings.tsx:41
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:47
 msgid "Privacy and Security"
@@ -12021,7 +12128,7 @@ msgstr "Gosodiadau Preifatrwydd a Diogelwch"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
-#: src/Navigation.tsx:422
+#: src/Navigation.tsx:430
 #: src/screens/Settings/AboutSettings.tsx:114
 #: src/screens/Settings/AboutSettings.tsx:117
 #: src/view/screens/PrivacyPolicy.tsx:25
@@ -12181,11 +12288,11 @@ msgstr "Mae'r cod QR wedi'i gadw ar rolyn eich ffolder lluniau!"
 msgid "Quote post"
 msgstr "Dyfyniad postiad"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:357
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:365
 msgid "Quote post was re-attached"
 msgstr "Ail-atodwyd postiad dyfyniad"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:356
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:364
 msgid "Quote post was successfully detached"
 msgstr "Datgysylltwyd post dyfyniad yn llwyddiannus"
 
@@ -12204,7 +12311,7 @@ msgstr "Analluogwyd postiadau dyfyniad"
 msgid "Quotes"
 msgstr "Dyfyniadau"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:448
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:451
 msgid "Quotes of this post"
 msgstr "Dyfyniadau'r postiad hwn"
 
@@ -12216,8 +12323,8 @@ msgstr "Wedi mynd y tu hwnt i derfyn y gyfradd – rydych wedi ceisio newid eich
 msgid "Rate limit exceeded. Please try again later."
 msgstr "Wedi mynd dros derfyn y raddfa. Ceisiwch eto."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:888
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:898
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:906
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:916
 msgid "Re-attach quote"
 msgstr "Ail-atodi dyfyniad"
 
@@ -12495,9 +12602,9 @@ msgstr "Tynnu Baner"
 msgid "Remove caption file"
 msgstr "Tynnu ffeil capsiynau"
 
-#: src/screens/Messages/components/MessageInputEmbed.tsx:246
-#: src/screens/Messages/components/MessageInputEmbed.tsx:301
-#: src/screens/Messages/components/MessageInputEmbed.tsx:356
+#: src/screens/Messages/components/MessageInputEmbed.tsx:247
+#: src/screens/Messages/components/MessageInputEmbed.tsx:302
+#: src/screens/Messages/components/MessageInputEmbed.tsx:357
 msgid "Remove embed"
 msgstr "Tynnu mewblaniad"
 
@@ -12647,12 +12754,12 @@ msgstr ""
 msgid "Remove your verification for this account?"
 msgstr "Dileu eich dilysiad ar gyfer y cyfrif hwn?"
 
-#: src/components/Post/Embed/index.tsx:309
+#: src/components/Post/Embed/index.tsx:310
 #: src/features/postImage/components/StoryImage.tsx:1195
 msgid "Removed by author"
 msgstr "Wedi'i dynnu gan yr awdur"
 
-#: src/components/Post/Embed/index.tsx:307
+#: src/components/Post/Embed/index.tsx:308
 msgid "Removed by you"
 msgstr "Wedi'i ddileu gennych chi"
 
@@ -12837,12 +12944,12 @@ msgstr "Ateb {handle}"
 msgid "Reply to {parentName}"
 msgstr "Ateb {parentName}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:395
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:403
 msgctxt "toast"
 msgid "Reply visibility updated"
 msgstr "Gwelededd ateb wedi'i ddiweddaru"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:394
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:402
 msgid "Reply was successfully hidden"
 msgstr "Cafodd yr ateb ei guddio'n llwyddiannus"
 
@@ -12911,8 +13018,8 @@ msgstr "Adrodd ar neges"
 msgid "Report photo"
 msgstr "Adrodd ar lun"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:954
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:956
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:972
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:974
 msgid "Report post"
 msgstr "Adrodd ar bostiad"
 
@@ -13023,8 +13130,8 @@ msgid "Repost ({0, plural, one {# repost} other {# reposts}})"
 msgstr "Ail-bostio ({0, plural, one {# ail-bostio} other {# ail-bostio}})"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:730
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:733
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:748
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:751
 msgid "Repost as @{0}"
 msgstr ""
 
@@ -13046,7 +13153,7 @@ msgid "Reposted"
 msgstr "Ail-bostiwyd"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:583
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:591
 msgid "Reposted as @{0}"
 msgstr ""
 
@@ -13075,7 +13182,7 @@ msgstr "Ail bostiadau"
 msgid "Reposts Hidden"
 msgstr "Ailbostiadau wedi'u cuddio"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:427
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:430
 msgid "Reposts of this post"
 msgstr "Ail-bostiadau'r postiad hwn"
 
@@ -13126,7 +13233,7 @@ msgstr "Gofynnwyd"
 msgid "Requests"
 msgstr "Ceisiadau"
 
-#: src/Navigation.tsx:619
+#: src/Navigation.tsx:627
 #: src/screens/Messages/JoinRequests.tsx:57
 #: src/screens/Messages/JoinRequests.tsx:429
 msgid "Requests to join"
@@ -13204,8 +13311,8 @@ msgstr "Ailosod cyflwr cyflwyno"
 msgid "Reset password"
 msgstr "Ailosod cyfrinair"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:443
-#: src/screens/Settings/BetaFeaturesSettings.tsx:451
+#: src/screens/Settings/BetaFeaturesSettings.tsx:448
+#: src/screens/Settings/BetaFeaturesSettings.tsx:456
 msgid "Reset sample data"
 msgstr ""
 
@@ -13343,7 +13450,7 @@ msgstr "Adolygwyd, dim gweithredu"
 msgid "Sad GIFs"
 msgstr "GIFau trist"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:448
+#: src/screens/Settings/BetaFeaturesSettings.tsx:453
 msgid "Sample data reset"
 msgstr ""
 
@@ -13409,6 +13516,10 @@ msgstr "Cadw drafft"
 msgid "Save draft?"
 msgstr "Cadw drafft?"
 
+#: src/features/editPost/EditPostComposer.tsx:284
+msgid "Save edited post"
+msgstr ""
+
 #: src/components/Lightbox/chrome/ImageMenu.tsx:142
 #: src/components/MediaPreview.tsx:237
 #: src/components/Post/Embed/ImageContextMenu.tsx:70
@@ -13461,7 +13572,7 @@ msgid "Saved Feeds"
 msgstr "Ffrydiau wedi'u Cadw"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:689
+#: src/Navigation.tsx:697
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Posts"
 msgstr "Postiadau Wedi'u Cadw"
@@ -13497,7 +13608,7 @@ msgstr "Sganio"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:86
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
-#: src/Navigation.tsx:397
+#: src/Navigation.tsx:405
 msgid "Scan QR code"
 msgstr "Sganio cod QR"
 
@@ -13543,7 +13654,7 @@ msgstr "Chwilio"
 
 #. placeholder {0}: profile.handle
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:323
+#: src/Navigation.tsx:324
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s posts"
 msgstr "Chwilio postiadau @{0}"
@@ -14032,7 +14143,7 @@ msgid "Sets email for password reset"
 msgstr "Yn gosod e-bost ar gyfer ailosod cyfrinair"
 
 #: src/features/customNav/catalog.tsx:214
-#: src/Navigation.tsx:279
+#: src/Navigation.tsx:280
 #: src/screens/Settings/NavigationBarSettings.tsx:173
 #: src/screens/Settings/Settings.tsx:116
 #: src/view/shell/Drawer.tsx:767
@@ -14098,7 +14209,7 @@ msgctxt "toast"
 msgid "Settings saved"
 msgstr "Gosodiadau wedi'u cadw"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:167
+#: src/view/com/composer/labels/LabelsBtn.tsx:191
 msgid "Sexual activity or erotic nudity."
 msgstr "Gweithgaredd rhywiol neu noethni erotig."
 
@@ -14132,7 +14243,7 @@ msgstr "Rhannwch beth bynnag"
 
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:130
 #: src/features/postImage/PostImageScreen.tsx:325
-#: src/Navigation.tsx:337
+#: src/Navigation.tsx:338
 msgid "Share as image"
 msgstr ""
 
@@ -14141,8 +14252,8 @@ msgstr ""
 msgid "Share author DID"
 msgstr "Rhanwch DID awdur"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:667
-#: src/screens/Settings/BetaFeaturesSettings.tsx:674
+#: src/screens/Settings/BetaFeaturesSettings.tsx:672
+#: src/screens/Settings/BetaFeaturesSettings.tsx:679
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:109
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:114
 msgid "Share feedback"
@@ -14253,7 +14364,7 @@ msgstr "Rhannwch eich cysylltiadau er mwyn darganfod ffrindiau"
 msgid "Share your thoughts…"
 msgstr "Rhannu eich meddyliau…"
 
-#: src/Navigation.tsx:407
+#: src/Navigation.tsx:415
 msgid "Shared Preferences Tester"
 msgstr "Profwr Dewisiadau Rhannu"
 
@@ -14283,7 +14394,7 @@ msgstr "Nid oes modd ychwanegu dolenni byr. Defnyddiwch y ddolen lawn yn lle hyn
 msgid "Show"
 msgstr "Dangos"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:609
+#: src/screens/Settings/BetaFeaturesSettings.tsx:614
 msgid "Show \"Like as…\" and \"Repost as…\" in the post menu for other signed-in accounts."
 msgstr ""
 
@@ -14295,15 +14406,15 @@ msgstr ""
 msgid "Show \"Mutuals\" instead of \"Following\" on profiles you mutually follow"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:570
+#: src/screens/Settings/BetaFeaturesSettings.tsx:575
 msgid "Show \"Open in PDSls\" in the post menu (developer tool for inspecting raw AT Protocol records)."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:583
+#: src/screens/Settings/BetaFeaturesSettings.tsx:588
 msgid "Show \"Open on [instance]\" in the post menu when the author is a bridged fediverse account."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:330
+#: src/screens/Settings/BetaFeaturesSettings.tsx:335
 msgid "Show a \"Likes\" tab on other users' profiles, read from their public like records. Bluesky hides these by default, so use respectfully."
 msgstr ""
 
@@ -14359,8 +14470,8 @@ msgstr "Dangos eitem {0} o {count}"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:285
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:295
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:782
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:784
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:800
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:802
 msgid "Show less like this"
 msgstr "Dangos llai fel hyn"
 
@@ -14384,8 +14495,8 @@ msgstr "Dangos rhagor"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:270
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:280
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:774
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:792
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:794
 msgid "Show more like this"
 msgstr "Dangos rhagor fel hyn"
 
@@ -14420,8 +14531,8 @@ msgstr "Dangos atebion"
 msgid "Show replies as"
 msgstr "Dangos atebion fel"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:862
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:872
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:880
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:890
 msgid "Show reply for everyone"
 msgstr "Dangos ateb i bawb"
 
@@ -14440,11 +14551,11 @@ msgstr "Dangos ailbostiadau mewn ffrydiau"
 msgid "Show samples of your saved feeds in your Following feed"
 msgstr "Dangos samplau o'ch ffrydiau sydd wedi'u cadw yn eich ffrydiau Dilyn"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:596
+#: src/screens/Settings/BetaFeaturesSettings.tsx:601
 msgid "Show the hosting PDS server as a small badge on profile headers."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:303
+#: src/screens/Settings/BetaFeaturesSettings.tsx:308
 msgid "Show the update-your-app fallback for galleries with 5+ photos instead of the carousel."
 msgstr ""
 
@@ -14479,11 +14590,11 @@ msgstr "Dangos hysbysiadau {0}"
 msgid "Shows how view counts work"
 msgstr "Yn dangos sut mae nifer y golygiadau'n gweithio"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:631
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:645
 msgid "Shows information about when this post was created"
 msgstr "Yn dangos manylion pryd cafodd y postiad hwn ei chreu"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:232
+#: src/screens/Settings/BetaFeaturesSettings.tsx:237
 msgid "Shows links to articles, publications and photo galleries in posts as Atmosphere cards, with recommend, subscribe and favorite buttons. Only works for links Bluesky has already loaded the details for."
 msgstr ""
 
@@ -14561,8 +14672,8 @@ msgstr "Mewngofnodwch i Bluesky neu crëwch gyfrif newydd"
 msgid "Sign in to request access to this group chat."
 msgstr "Mewngofnodwch i ofyn am fynediad i'r sgwrs grŵp hon."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:704
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:706
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:724
 msgid "Sign in to view post"
 msgstr "Mewngofnodwch i weld y postiad"
 
@@ -14805,6 +14916,7 @@ msgid "Something went wrong. Please try again in a moment."
 msgstr "Aeth rhywbeth o'i le. Ceisiwch eto cyn bo hir."
 
 #: src/components/moderation/ReportDialog/index.tsx:326
+#: src/features/editPost/EditPostComposer.tsx:203
 msgid "Something went wrong. Please try again."
 msgstr "Aeth rhywbeth o'i le. Ceisiwch eto."
 
@@ -14896,8 +15008,8 @@ msgstr "Dechreuwch sgwrs gyda {displayName}"
 msgid "Start exploring here"
 msgstr ""
 
-#: src/Navigation.tsx:660
-#: src/Navigation.tsx:665
+#: src/Navigation.tsx:668
+#: src/Navigation.tsx:673
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:122
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:56
@@ -15000,7 +15112,7 @@ msgid "Story"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:317
-#: src/Navigation.tsx:387
+#: src/Navigation.tsx:395
 #: src/screens/Settings/Settings.tsx:507
 msgid "Storybook"
 msgstr "Llyfr stori"
@@ -15013,7 +15125,7 @@ msgstr "Ffrydio ar Twitch? Gosodwch eich statws ar Bluesky i ychwanegu bathodyn 
 msgid "Stretching cards"
 msgstr "Cardiau ymestyn"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:412
+#: src/screens/Settings/BetaFeaturesSettings.tsx:417
 msgid "Strikes banner"
 msgstr ""
 
@@ -15145,8 +15257,8 @@ msgstr "Cyfrifon wedi'u hawgrymu"
 msgid "Suggested for you"
 msgstr "Awgrymiadau i chi"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:125
-#: src/view/com/composer/labels/LabelsBtn.tsx:130
+#: src/view/com/composer/labels/LabelsBtn.tsx:149
+#: src/view/com/composer/labels/LabelsBtn.tsx:154
 msgid "Suggestive"
 msgstr "Awgrymiadol"
 
@@ -15164,7 +15276,7 @@ msgctxt "Name of app icon variant"
 msgid "Sunset"
 msgstr "Machlud Haul"
 
-#: src/Navigation.tsx:417
+#: src/Navigation.tsx:425
 #: src/view/screens/Support.tsx:25
 #: src/view/screens/Support.tsx:28
 msgid "Support"
@@ -15393,7 +15505,7 @@ msgstr "Telerau"
 #: src/components/dialogs/BirthDateSettings.tsx:181
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
-#: src/Navigation.tsx:427
+#: src/Navigation.tsx:435
 #: src/screens/Settings/AboutSettings.tsx:106
 #: src/screens/Settings/AboutSettings.tsx:109
 #: src/view/screens/TermsOfService.tsx:25
@@ -15402,16 +15514,16 @@ msgstr "Telerau"
 msgid "Terms of Service"
 msgstr "Telerau Gwasanaeth"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:619
-#: src/screens/Settings/BetaFeaturesSettings.tsx:620
+#: src/screens/Settings/BetaFeaturesSettings.tsx:624
+#: src/screens/Settings/BetaFeaturesSettings.tsx:625
 msgid "Test live event banner"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:468
+#: src/screens/Settings/BetaFeaturesSettings.tsx:473
 msgid "Test the Atmosphere tab with sample articles, galleries, livestreams and apps instead of real ones. Nothing is sent to Bluesky while this is on."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:377
+#: src/screens/Settings/BetaFeaturesSettings.tsx:382
 msgid "Test the moderation inbox with sample reports and notices instead of your real ones. Nothing is sent to Bluesky while this is on."
 msgstr ""
 
@@ -15610,6 +15722,10 @@ msgstr "Mae'r uchafswm aelodau wedi'i gyrraedd."
 msgid "The moderation service is temporarily unavailable. Please try again later."
 msgstr "Dyw'r gwasanaeth cymedroli ddim ar gael dros dro. Ceisiwch eto yn nes ymlaen."
 
+#: src/screens/Post/PostEditHistory.tsx:66
+msgid "The post may have been deleted."
+msgstr ""
+
 #: src/view/com/composer/select-language/SuggestedLanguage.tsx:403
 msgid "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
 msgstr "Mae'r postiad rydych yn ateb iddo wedi ei farcio fel wedi ei ysgrifennu yn {suggestedLanguageName} gan ei awdur. Hoffech chi ateb yn <0>{suggestedLanguageName}</0>?"
@@ -15667,6 +15783,10 @@ msgstr "Mae'r ffurflen cymorth wedi'i symud. Os oes angen help arnoch, <0/> neu 
 #: src/view/screens/TermsOfService.tsx:29
 msgid "The Terms of Service have been moved to"
 msgstr "Mae'r Telerau Gwasanaeth wedi'u symud i"
+
+#: src/features/editPost/EditPostComposer.tsx:421
+msgid "The time for making edits has ended."
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:816
 msgid "The two lines above should touch."
@@ -15769,9 +15889,9 @@ msgid "There was an issue updating your feeds, please check your internet connec
 msgstr "Bu anhawster wrth ddiweddaru'ch ffrydiau, gwiriwch eich cysylltiad rhyngrwyd a rhowch gynnig arall arni."
 
 #. placeholder {0}: e.toString()
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:439
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:462
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:482
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:447
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:470
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:490
 #: src/screens/Messages/ConversationSettings/Member.tsx:71
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:114
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:127
@@ -16145,9 +16265,13 @@ msgstr "Mae'r person yma'n eich rhwystro"
 msgid "This post can’t be shared as an image."
 msgstr ""
 
+#: src/features/editPost/EditPostComposer.tsx:193
+msgid "This post changed since you started editing it. Close the editor and try again."
+msgstr ""
+
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:671
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:685
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
 msgstr "Mae'r postiad hwn yn honni iddo gael ei greu ar <0>{0}</0>, ond fe'i gwelwyd gyntaf gan Bluesky ar <1>{1}</1>."
 
@@ -16163,7 +16287,7 @@ msgstr "Dim ond ar gyfer aelodau sydd wedi mewngofnodi mae'r postiad hwn yn wela
 msgid "This post was deleted by its author"
 msgstr "Cafodd y postiad hwn ei ddileu gan yr awdur"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1022
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1040
 msgid "This post will be hidden from feeds and threads. This cannot be undone."
 msgstr "Bydd y postiad hwn yn cael ei guddio rhag ffrydiau ac edafedd. Does dim modd dadwneud hyn."
 
@@ -16180,7 +16304,7 @@ msgstr "Dim ond ar gyfer defnyddwyr sydd wedi mewngofnodi mae'r proffil hwn yn w
 msgid "This profile is only visible to logged-in users. It won't be visible to people who aren't signed in."
 msgstr "Mae'r proffil hwn yn weladwy dim ond i ddefnyddwyr sydd wedi mewngofnodi. Ni fydd yn weladwy i bobl nad ydyn nhw wedi mewngofnodi."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1059
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1077
 msgid "This reply will be sorted into a hidden section at the bottom of your thread and will mute notifications for subsequent replies - both for yourself and others."
 msgstr "Bydd yr ateb hwn yn cael ei drefnu mewn adran gudd ar waelod eich edefyn a bydd yn tewi hysbysiadau ar gyfer atebion dilynol - i chi'ch hun ac i eraill."
 
@@ -16288,7 +16412,7 @@ msgstr "Bydd hyn yn dileu eich cyfrif Bluesky <0>{currentHandle}</0> ac unrhyw d
 msgid "This will remove @{0} from the quick access list."
 msgstr "Bydd hyn yn tynnu @{0} o'r rhestr mynediad cyflym."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1052
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1070
 msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
 msgstr "Bydd hyn yn tynnu'ch postiad o'r postiad dyfynnu hwn ar gyfer pob defnyddiwr, ac yn rhoi dalfan yn ei le."
 
@@ -16312,7 +16436,7 @@ msgstr "Dewisiadau Edafedd"
 msgid "Threaded"
 msgstr "Edafwyd"
 
-#: src/Navigation.tsx:460
+#: src/Navigation.tsx:468
 msgid "Threads Preferences"
 msgstr "Dewisiadau Edafedd"
 
@@ -16323,6 +16447,11 @@ msgstr "Bygythiadau neu anogaethau"
 #: src/components/Gallery/Storybook.tsx:726
 msgid "Three"
 msgstr "Tri"
+
+#. placeholder {0}: formatTimeRemaining( timeRemaining, )
+#: src/features/editPost/EditPostComposer.tsx:271
+msgid "Time left to edit: {0}"
+msgstr ""
 
 #. placeholder {0}: Number(time) || 0
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/TimeIndicator.tsx:34
@@ -16417,7 +16546,7 @@ msgstr "Brig"
 msgid "Top replies first"
 msgstr "Prif atebion yn gyntaf"
 
-#: src/Navigation.tsx:603
+#: src/Navigation.tsx:611
 msgid "Topic"
 msgstr "Pwnc"
 
@@ -16425,8 +16554,8 @@ msgstr "Pwnc"
 #: src/components/dms/MessageContextMenu.tsx:193
 #: src/components/Post/Translated/index.tsx:147
 #: src/components/Post/Translated/index.tsx:154
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:671
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:689
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:695
 msgid "Translate"
 msgstr "Cyfieithu"
 
@@ -16438,8 +16567,8 @@ msgstr "Wedi cyfieithu"
 msgid "Translating"
 msgstr "Yn cyfieithu"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:654
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:672
 msgid "Translating…"
 msgstr "Yn cyfieithu…"
 
@@ -16539,7 +16668,7 @@ msgstr "Rhowch gynnig ar Google Translate"
 msgid "Try it"
 msgstr "Rhowch gynnig arni"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:509
+#: src/screens/Settings/BetaFeaturesSettings.tsx:514
 msgid "Turn on the Atmosphere tab under Upstream previews to open it."
 msgstr ""
 
@@ -16798,8 +16927,8 @@ msgstr "Dad-dewi"
 msgid "Unmute {0}"
 msgstr "Dad-dewi {0}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:927
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:933
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:951
 #: src/view/com/profile/ProfileMenu.tsx:481
 #: src/view/com/profile/ProfileMenu.tsx:487
 msgid "Unmute account"
@@ -16818,8 +16947,8 @@ msgstr "Dad-dewi rhestr"
 msgid "Unmute this group chat"
 msgstr "Dad-dewi'r grŵp sgwrsio hwn"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:837
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:840
 msgid "Unmute thread"
 msgstr "Dad-dewi'r edefyn"
 
@@ -16844,8 +16973,8 @@ msgstr "Dad-binio ffrwd"
 msgid "Unpin from home"
 msgstr "Dad-bioio o'r cartref"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
 msgid "Unpin from profile"
 msgstr "Dad-binio o'r proffil"
 
@@ -16981,12 +17110,12 @@ msgstr "Diweddarwch eich lleoliad"
 msgid "Updated"
 msgstr "Wedi'i ddiweddaru"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:362
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:370
 msgctxt "toast"
 msgid "Updating quote attachment failed"
 msgstr "Wedi methu diweddaru atodiad dyfyniad"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:411
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:419
 msgctxt "toast"
 msgid "Updating reply visibility failed"
 msgstr "Wedi methu diweddaru gwelededd ateb"
@@ -17022,13 +17151,13 @@ msgstr "Llwytho i fyny o'r Llyfrgell"
 msgid "Uploading GIF..."
 msgstr "Yn llwytho'r GIF..."
 
-#: src/lib/api/index.ts:337
-#: src/lib/api/index.ts:364
+#: src/lib/api/index.ts:341
+#: src/lib/api/index.ts:368
 msgid "Uploading images..."
 msgstr "Wrthi'n lwytho lluniau i fyny..."
 
-#: src/lib/api/index.ts:437
-#: src/lib/api/index.ts:461
+#: src/lib/api/index.ts:441
+#: src/lib/api/index.ts:465
 msgid "Uploading link thumbnail..."
 msgstr "Wrthi'n lwytho dolen llun bach i fyny..."
 
@@ -17036,7 +17165,7 @@ msgstr "Wrthi'n lwytho dolen llun bach i fyny..."
 msgid "Uploading video..."
 msgstr "Wrthi'n llwytho fideo i fyny..."
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:519
+#: src/screens/Settings/BetaFeaturesSettings.tsx:524
 msgid "Upstream previews"
 msgstr ""
 
@@ -17071,10 +17200,10 @@ msgstr "Rydym yn argymell y rhain"
 msgid "Use rectangular buttons instead of pill-shaped"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:386
-#: src/screens/Settings/BetaFeaturesSettings.tsx:387
-#: src/screens/Settings/BetaFeaturesSettings.tsx:477
-#: src/screens/Settings/BetaFeaturesSettings.tsx:478
+#: src/screens/Settings/BetaFeaturesSettings.tsx:391
+#: src/screens/Settings/BetaFeaturesSettings.tsx:392
+#: src/screens/Settings/BetaFeaturesSettings.tsx:482
+#: src/screens/Settings/BetaFeaturesSettings.tsx:483
 msgid "Use sample data"
 msgstr ""
 
@@ -17090,7 +17219,7 @@ msgstr ""
 msgid "Use square buttons"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:316
+#: src/screens/Settings/BetaFeaturesSettings.tsx:321
 msgid "Use the legacy \"Find friends from contacts\" instead of \"Find and invite friends\"."
 msgstr ""
 
@@ -17217,7 +17346,7 @@ msgstr "Methodd y dilysu, ceisiwch eto."
 msgid "Verification settings"
 msgstr "Gosodiadau dilysu"
 
-#: src/Navigation.tsx:272
+#: src/Navigation.tsx:273
 #: src/screens/Moderation/VerificationSettings.tsx:34
 msgid "Verification Settings"
 msgstr "Gosodiadau Dilysu"
@@ -17331,7 +17460,7 @@ msgstr "Fideo"
 msgid "Video failed to process"
 msgstr "Methodd y fideo â phrosesu"
 
-#: src/Navigation.tsx:681
+#: src/Navigation.tsx:689
 msgid "Video Feed"
 msgstr "Ffrwd Fideo"
 
@@ -17582,8 +17711,8 @@ msgstr "Edrych ar y postiad"
 #: src/components/ProfileHoverCard/index.web.tsx:546
 #: src/screens/Atmosphere/components/AppCard/index.tsx:96
 #: src/view/com/posts/PostFeedErrorMessage.tsx:181
-#: src/view/com/util/PostMeta.tsx:93
-#: src/view/com/util/PostMeta.tsx:121
+#: src/view/com/util/PostMeta.tsx:96
+#: src/view/com/util/PostMeta.tsx:124
 msgid "View profile"
 msgstr "Gweld proffil"
 
@@ -17752,6 +17881,10 @@ msgstr "Doedd dim modd i ni gysylltu â'r gwasanaeth sy'n darparu'r ffrwd gyfadd
 #: src/view/com/feeds/MissingFeed.tsx:147
 msgid "We could not find this list. It was probably deleted."
 msgstr "Doedd dim modd i ni ganfod y rhestr hon. Bosib ei bod wedi'i dileu."
+
+#: src/features/editPost/EditPostComposer.tsx:198
+msgid "We couldn’t confirm your edit went through. Refresh in a moment to check whether it saved."
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:344
 msgid "We couldn't find an account with that username. Please check that you've typed it correctly, or <0>set your hosting provider manually</0>."
@@ -18046,7 +18179,7 @@ msgstr "Beth yw'r Atmosphere?"
 msgid "What you reported"
 msgstr "Yr hyn a adroddwyd gennych"
 
-#: src/Navigation.tsx:402
+#: src/Navigation.tsx:410
 #: src/screens/Settings/AboutSettings.tsx:97
 #: src/screens/Settings/AboutSettings.tsx:101
 msgid "What's new"
@@ -18061,6 +18194,7 @@ msgstr ""
 msgid "what’s up"
 msgstr "beth sy'n digwydd"
 
+#: src/features/editPost/EditPostComposer.tsx:318
 #: src/lib/hooks/useUpdateWidgets.ts:70
 #: src/view/com/auth/SplashScreen.web.tsx:98
 #: src/view/com/composer/Composer.tsx:1683
@@ -18177,7 +18311,7 @@ msgstr "Llydan / cul"
 msgid "Wide card"
 msgstr "Cerdyn llydan"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:551
+#: src/screens/Settings/BetaFeaturesSettings.tsx:556
 msgid "Witchsky"
 msgstr ""
 
@@ -18254,11 +18388,11 @@ msgstr "Iawn, dileu fy nghyfrif"
 msgid "Yes, delete this Starter Pack"
 msgstr "Iawn, dilëu'r Pecyn Cychwyn hwn"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1054
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1072
 msgid "Yes, detach"
 msgstr "Iawn, datgysylltu"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1061
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1079
 msgid "Yes, hide"
 msgstr "Iawn, cuddio"
 
@@ -18713,11 +18847,11 @@ msgstr "Fyddwch chi ddim yn ymddangos yn y Pecyn Cychwyn hwn mwyach. Bydd y crë
 msgid "You will no longer receive notifications for {0}"
 msgstr "Byddwch chi ddim yn derbyn hysbysiad gan {0} eto"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:261
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:269
 msgid "You will no longer receive notifications for this thread"
 msgstr "Fyddwch chi ddim yn derbyn hysbysiadau ar gyfer y trywydd hwn bellach"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:252
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:260
 msgid "You will now receive notifications for this thread"
 msgstr "Byddwch nawr yn derbyn hysbysiadau ar gyfer yr edefyn hwn"
 
@@ -19056,7 +19190,7 @@ msgid "Your hosting provider is detected automatically from the username you ent
 msgstr "Mae eich darparwr gwesteia yn cael ei ganfod yn awtomatig o'r enw defnyddiwr rydych yn ei nodi."
 
 #: src/features/customNav/settingsCatalog.tsx:243
-#: src/Navigation.tsx:575
+#: src/Navigation.tsx:583
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
 #: src/screens/Settings/ContentAndMediaSettings.tsx:103
 #: src/screens/Settings/ContentAndMediaSettings.tsx:106
@@ -19097,6 +19231,10 @@ msgstr "Rhaid i'ch cyfrinair fod o leiaf 8 nod."
 msgid "Your post"
 msgstr "Eich postiad"
 
+#: src/features/editPost/EditPostComposer.tsx:187
+msgid "Your post was edited"
+msgstr ""
+
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
 msgid "Your post was removed"
@@ -19110,8 +19248,12 @@ msgstr "Mae eich postiad wedi'i adfer"
 msgid "Your post was sent"
 msgstr "Mae eich postiad wedi'i anfon"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1014
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1032
 msgid "Your post will be deleted and its text reopened in the composer. Images and videos won't be re-attached."
+msgstr ""
+
+#: src/features/editPost/EditPostComposer.tsx:402
+msgid "Your post will stay as it was."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1293
@@ -19147,7 +19289,7 @@ msgstr ""
 msgid "Your reply was sent"
 msgstr "Mae eich ateb wedi'i anfon"
 
-#: src/Navigation.tsx:238
+#: src/Navigation.tsx:239
 #: src/screens/ModerationInbox/Report.tsx:113
 msgid "Your report"
 msgstr "Eich adroddiad"

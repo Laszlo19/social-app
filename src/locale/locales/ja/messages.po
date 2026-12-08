@@ -720,6 +720,10 @@ msgstr "{count, plural, other {#件以上の新規参加リクエスト}}"
 msgid "{date} at {time}"
 msgstr "{date} {time}"
 
+#: src/features/editPost/EditPostMenuItem.tsx:66
+msgid "{daysLeft, plural, one {You can edit posts in # day} other {You can edit posts in # days}}"
+msgstr ""
+
 #: src/screens/ModerationInbox/Notice.tsx:411
 msgid "{detailsLength} of {MAX_REPORT_REASON_GRAPHEME_LENGTH} characters used"
 msgstr "{detailsLength}文字（最大{MAX_REPORT_REASON_GRAPHEME_LENGTH}文字）"
@@ -863,6 +867,7 @@ msgstr "{likeCount, plural, other {{count}人がおすすめ}}"
 
 #. Accessibility label for a like count on a card.
 #: src/screens/Atmosphere/activity/components/CardStats.tsx:31
+#: src/screens/Post/PostEditHistory.tsx:253
 msgid "{likeCount, plural, one {# like} other {# likes}}"
 msgstr "{likeCount, plural, other {# いいね}}"
 
@@ -878,7 +883,7 @@ msgstr "{MAX_DESCRIPTION, plural, other {自己紹介が長すぎます。最大
 msgid "{MAX_DISPLAY_NAME, plural, other {Name is too long. The maximum number of characters is #.}}"
 msgstr "{MAX_DISPLAY_NAME, plural, other {名前が長すぎます。最大で#文字です。}}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:401
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:409
 msgid "{MAX_HIDDEN_REPLIES, plural, other {You can hide a maximum of # replies.}}"
 msgstr "{MAX_HIDDEN_REPLIES, plural, other {返信は最大#件まで非表示にできます。}}"
 
@@ -1085,6 +1090,14 @@ msgstr "{replierDisplayName}が{originalName}に返信しました"
 #: src/components/dms/MessageItem.tsx:823
 msgid "{replierDisplayName} replied to you"
 msgstr "{replierDisplayName}さんがあなたに返信しました"
+
+#: src/screens/Post/PostEditHistory.tsx:241
+msgid "{replyCount, plural, one {# reply} other {# replies}}"
+msgstr ""
+
+#: src/screens/Post/PostEditHistory.tsx:247
+msgid "{repostCount, plural, one {# repost} other {# reposts}}"
+msgstr ""
 
 #. The number of requests to join a group chat.
 #: src/screens/Messages/ConversationSettings/MembersAndRequests.tsx:61
@@ -1296,21 +1309,21 @@ msgstr "<0>{0}</0> {1, plural, other {フォロー}}"
 #. Quote count display, the <0> tags enclose the number of quotes in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.quoteCount)
 #. placeholder {1}: post.quoteCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:452
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:455
 msgid "<0>{0}</0> {1, plural, one {quote} other {quotes}}"
 msgstr "<0>{0}</0> {1, plural, other {引用}}"
 
 #. Repost count display, the <0> tags enclose the number of reposts in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.repostCount)
 #. placeholder {1}: post.repostCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:431
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:434
 msgid "<0>{0}</0> {1, plural, one {repost} other {reposts}}"
 msgstr "<0>{0}</0> {1, plural, other {リポスト}}"
 
 #. Save count display, the <0> tags enclose the number of saves in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.bookmarkCount)
 #. placeholder {1}: post.bookmarkCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:471
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:474
 msgid "<0>{0}</0> {1, plural, one {save} other {saves}}"
 msgstr "<0>{0}</0> {1, plural, other {保存}}"
 
@@ -1505,7 +1518,7 @@ msgid "A small kawaii scene with no ratio on record"
 msgstr "アスペクト比の記録がない小さなかわいいシーン"
 
 #: src/features/customNav/settingsCatalog.tsx:302
-#: src/Navigation.tsx:583
+#: src/Navigation.tsx:591
 #: src/screens/Settings/AboutSettings.tsx:89
 #: src/screens/Settings/Settings.tsx:300
 #: src/screens/Settings/Settings.tsx:303
@@ -1563,12 +1576,12 @@ msgstr "アクセスをリクエストしました！グループのオーナー
 msgid "Accessibility"
 msgstr "アクセシビリティ"
 
-#: src/Navigation.tsx:474
+#: src/Navigation.tsx:482
 msgid "Accessibility Settings"
 msgstr "アクセシビリティの設定"
 
 #: src/features/customNav/settingsCatalog.tsx:80
-#: src/Navigation.tsx:506
+#: src/Navigation.tsx:514
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:22
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:23
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:74
@@ -1582,7 +1595,7 @@ msgstr "アカウント"
 msgid "Account {authorName}"
 msgstr "アカウント {authorName}"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:434
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:442
 #: src/screens/Messages/components/RequestButtons.tsx:104
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:122
 #: src/view/com/profile/ProfileMenu.tsx:219
@@ -1616,7 +1629,7 @@ msgctxt "moderation-inbox-setting"
 msgid "Account labeling notifications"
 msgstr "アカウントへのラベル付けの通知"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:477
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:485
 #: src/view/com/profile/ProfileMenu.tsx:155
 msgctxt "toast"
 msgid "Account muted"
@@ -1643,7 +1656,7 @@ msgstr "クイックアクセスからアカウントを解除"
 msgid "Account restored"
 msgstr "アカウントが復元されました"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:406
+#: src/screens/Settings/BetaFeaturesSettings.tsx:411
 msgid "Account standing banner"
 msgstr ""
 
@@ -1692,7 +1705,7 @@ msgstr "アカウントのフォローを解除しました"
 msgid "Account unknown"
 msgstr "不明なアカウント"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:457
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:465
 #: src/view/com/profile/ProfileMenu.tsx:142
 msgctxt "toast"
 msgid "Account unmuted"
@@ -1718,7 +1731,7 @@ msgstr "対応済み"
 msgid "Active index {0} (from {1}), {2} user navigation events"
 msgstr "アクティブなインデックス {0}（{1} から）、{2} 件のユーザーナビゲーションイベント"
 
-#: src/Navigation.tsx:213
+#: src/Navigation.tsx:214
 #: src/screens/Atmosphere/ActivityList/index.tsx:55
 #: src/screens/Atmosphere/index.tsx:53
 msgid "Activity"
@@ -1731,7 +1744,7 @@ msgid "Activity from others"
 msgstr "他のユーザーからのアクティビティ"
 
 #: src/features/customNav/settingsCatalog.tsx:188
-#: src/Navigation.tsx:559
+#: src/Navigation.tsx:567
 msgid "Activity notifications"
 msgstr "アクティビティの通知"
 
@@ -1758,8 +1771,8 @@ msgstr "{displayName}をスターターパックに加える"
 msgid "Add {label} to the bar"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:98
-#: src/view/com/composer/labels/LabelsBtn.tsx:103
+#: src/view/com/composer/labels/LabelsBtn.tsx:113
+#: src/view/com/composer/labels/LabelsBtn.tsx:118
 msgid "Add a content warning"
 msgstr "コンテンツの警告を追加"
 
@@ -1783,6 +1796,7 @@ msgstr "リストにユーザーを追加"
 msgid "Add account"
 msgstr "アカウントを追加"
 
+#: src/features/editPost/EditPostComposer.tsx:523
 #: src/view/com/composer/GifAltText.tsx:84
 #: src/view/com/composer/GifAltText.tsx:167
 #: src/view/com/composer/GifAltText.tsx:237
@@ -1991,6 +2005,10 @@ msgstr "追加の詳細（1000文字まで）"
 msgid "Additional details (limit 300 characters)"
 msgstr "追加の詳細（300文字まで）"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:232
+msgid "Adds “Edit post” to the menu on your own posts for five minutes after posting, once per post. Your account must be at least a week old. Edited posts show “Edited” and their earlier version."
+msgstr ""
+
 #: src/screens/Settings/BetaFeaturesSettings.tsx:227
 msgid "Adds “Share as image” to the share menu, which turns a post into a picture you can save or post to an Instagram Story. Android and iOS only."
 msgstr ""
@@ -2004,7 +2022,7 @@ msgstr ""
 msgid "Admin"
 msgstr "管理者"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:150
+#: src/view/com/composer/labels/LabelsBtn.tsx:174
 msgid "Adult"
 msgstr "成人向け（ポルノ等）"
 
@@ -2015,7 +2033,7 @@ msgstr "成人向けコンテンツ"
 #: src/components/moderation/ContentHider.tsx:118
 #: src/lib/moderation/useGlobalLabelStrings.ts:29
 #: src/lib/moderation/useModerationCauseDescription.ts:146
-#: src/view/com/composer/labels/LabelsBtn.tsx:116
+#: src/view/com/composer/labels/LabelsBtn.tsx:139
 msgid "Adult Content"
 msgstr "成人向けコンテンツ"
 
@@ -2027,8 +2045,8 @@ msgstr "成人向けコンテンツは<0>bsky.app</0>のウェブ版からしか
 msgid "Adult content is disabled."
 msgstr "成人向けコンテンツは無効になっています。"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:119
-#: src/view/com/composer/labels/LabelsBtn.tsx:177
+#: src/view/com/composer/labels/LabelsBtn.tsx:142
+#: src/view/com/composer/labels/LabelsBtn.tsx:201
 msgid "Adult Content labels"
 msgstr "成人向けコンテンツのラベル"
 
@@ -2191,6 +2209,7 @@ msgstr "@{0}としてすでにサインイン済み"
 #: src/components/images/AutoSizedImage.tsx:218
 #: src/components/images/Gallery/index.tsx:443
 #: src/components/images/ImageLayoutGridItem.tsx:138
+#: src/features/editPost/EditPostComposer.tsx:533
 #: src/view/com/composer/GifAltText.tsx:108
 #: src/view/com/composer/photos/Gallery.tsx:213
 msgid "ALT"
@@ -2215,17 +2234,21 @@ msgstr "ALTテキスト"
 msgid "Alt text describes images for blind and low-vision users, and helps give context to everyone."
 msgstr "ALTテキストは、すべての人が文脈を理解できるようにするために、視覚障害者や低視力者向けに提供する画像の説明文です。"
 
+#: src/screens/Post/PostEditHistory.tsx:184
+msgid "ALT text edited"
+msgstr ""
+
 #. placeholder {0}: i18n.number(MAX_ALT_TEXT)
 #: src/view/com/composer/GifAltText.tsx:205
 #: src/view/com/composer/photos/ImageAltTextDialog.tsx:139
 msgid "Alt text will be truncated. {MAX_ALT_TEXT, plural, other {Limit: {0} characters.}}"
 msgstr "ALTテキストは切り詰められます。{MAX_ALT_TEXT, plural, other {制限：{0}文字。}}"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:345
+#: src/screens/Settings/BetaFeaturesSettings.tsx:350
 msgid "Always use the Japan custom logo, regardless of your location. Takes precedence over the kawaii logo."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:359
+#: src/screens/Settings/BetaFeaturesSettings.tsx:364
 msgid "Always use the kawaii logo, regardless of kawaii mode."
 msgstr ""
 
@@ -2408,6 +2431,7 @@ msgstr "日付を選択"
 msgid "Anyone"
 msgstr "誰でも"
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:38
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
 msgid "Anyone can interact"
 msgstr "誰でも反応可能"
@@ -2441,7 +2465,7 @@ msgid "Anyone who has it will no longer be able to join or request to join. You 
 msgstr "それを持っている人はもう参加できなくなり、また、参加のリクエストもできなくなります。いつでも新しいものを作成できます。"
 
 #: src/features/customNav/settingsCatalog.tsx:265
-#: src/Navigation.tsx:591
+#: src/Navigation.tsx:599
 #: src/screens/Settings/AppIconSettings/index.tsx:65
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:19
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:24
@@ -2480,7 +2504,7 @@ msgstr "アプリパスワードの名前は長さが4文字以上である必�
 msgid "App passwords"
 msgstr "アプリパスワード"
 
-#: src/Navigation.tsx:442
+#: src/Navigation.tsx:450
 #: src/screens/Settings/AppPasswords.tsx:52
 msgid "App Passwords"
 msgstr "アプリパスワード"
@@ -2562,7 +2586,7 @@ msgid "Appeal under review"
 msgstr "異議申し立てを確認中"
 
 #: src/features/customNav/settingsCatalog.tsx:258
-#: src/Navigation.tsx:482
+#: src/Navigation.tsx:490
 #: src/screens/Settings/AppearanceSettings.tsx:91
 #: src/screens/Settings/Settings.tsx:262
 #: src/screens/Settings/Settings.tsx:265
@@ -2591,17 +2615,17 @@ msgstr "このチャンネルから更新を適用する"
 msgid "Apps"
 msgstr "アプリ"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:637
+#: src/screens/Settings/BetaFeaturesSettings.tsx:642
 msgid "AppView DID override"
 msgstr ""
 
 #. placeholder {0}: niceDate(i18n, createdAt, 'medium')
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:659
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:673
 msgid "Archived from {0}"
 msgstr "{0}のアーカイブ"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:630
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:668
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:644
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:682
 msgid "Archived post"
 msgstr "アーカイブ投稿"
 
@@ -2705,7 +2729,7 @@ msgstr "記事オプション"
 msgid "Article: {0}"
 msgstr "記事: {0}"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:163
+#: src/view/com/composer/labels/LabelsBtn.tsx:187
 msgid "Artistic or non-erotic nudity."
 msgstr "芸術的または性的ではないヌード。"
 
@@ -2719,8 +2743,8 @@ msgstr "ログアウトしたユーザーに自分のアカウントを表示し
 msgid "Ask apps to hide my posts from algorithmic recommendations"
 msgstr "おすすめアルゴリズムに自分の投稿を表示しないようアプリに求める"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:796
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:798
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:814
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:816
 msgid "Assign topic for algo"
 msgstr "アルゴリズム用にトピックを割り当て"
 
@@ -2732,19 +2756,19 @@ msgstr "少なくとも8文字"
 msgid "AT Protocol FAQ"
 msgstr "ATプロトコルFAQ"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:413
+#: src/screens/Settings/BetaFeaturesSettings.tsx:418
 msgid "At-risk banner"
 msgstr ""
 
 #: src/features/customNav/catalog.tsx:230
-#: src/Navigation.tsx:208
+#: src/Navigation.tsx:209
 #: src/screens/Atmosphere/index.tsx:81
-#: src/screens/Settings/BetaFeaturesSettings.tsx:460
+#: src/screens/Settings/BetaFeaturesSettings.tsx:465
 #: src/view/shell/Drawer.tsx:649
 msgid "Atmosphere"
 msgstr "Atmosphere"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:231
+#: src/screens/Settings/BetaFeaturesSettings.tsx:236
 msgid "Atmosphere cards in posts"
 msgstr ""
 
@@ -2782,7 +2806,7 @@ msgstr "自動"
 msgid "Automation label"
 msgstr "自動化ラベル"
 
-#: src/Navigation.tsx:522
+#: src/Navigation.tsx:530
 #: src/screens/Settings/AutomationLabelSettings.tsx:104
 msgid "Automation Label"
 msgstr "自動化ラベル"
@@ -2949,8 +2973,8 @@ msgid "Beta Feature"
 msgstr "ベータ機能"
 
 #: src/features/customNav/settingsCatalog.tsx:295
-#: src/Navigation.tsx:514
-#: src/screens/Settings/BetaFeaturesSettings.tsx:245
+#: src/Navigation.tsx:522
+#: src/screens/Settings/BetaFeaturesSettings.tsx:250
 #: src/screens/Settings/Settings.tsx:284
 #: src/screens/Settings/Settings.tsx:287
 msgid "Beta features"
@@ -2962,12 +2986,12 @@ msgstr "ベータ版の機能"
 msgid "Beta features enabled"
 msgstr "ベータ版の機能が有効になりました"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:282
+#: src/screens/Settings/BetaFeaturesSettings.tsx:287
 msgctxt "web"
 msgid "Beta features may be unstable. Some changes may require reloading the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr "ベータ版の機能は不安定である可能性があります。一部の変更はアプリの再読み込みが必要な場合があります。一部のベータ版の機能は広告ブロッカーやVPNが有効になっている場合に正しく動作しない可能性があります。"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:287
+#: src/screens/Settings/BetaFeaturesSettings.tsx:292
 msgctxt "native"
 msgid "Beta features may be unstable. Some changes may require restarting the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr "ベータ版の機能は不安定である可能性があります。一部の変更はアプリの再起動が必要な場合があります。一部のベータ版の機能は広告ブロッカーやVPNが有効になっている場合に正しく動作しない可能性があります。"
@@ -2999,8 +3023,8 @@ msgstr "{displayName}をブロック"
 
 #: src/components/dms/ConvoMenu.tsx:284
 #: src/components/dms/ConvoMenu.tsx:288
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:947
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:963
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:965
 #: src/screens/Messages/components/RequestButtons.tsx:154
 #: src/screens/Messages/components/RequestButtons.tsx:156
 #: src/view/com/profile/ProfileMenu.tsx:506
@@ -3061,7 +3085,7 @@ msgstr "ユーザーをブロックするかこの会話を削除（あるいは
 msgid "Block user and/or leave this conversation"
 msgstr "ユーザーをブロックするかこの会話から退出（あるいは両方）"
 
-#: src/components/Post/Embed/index.tsx:281
+#: src/components/Post/Embed/index.tsx:282
 #: src/features/postImage/components/StoryImage.tsx:1193
 msgid "Blocked"
 msgstr "ブロックされています"
@@ -3071,7 +3095,7 @@ msgstr "ブロックされています"
 msgid "Blocked accounts"
 msgstr "ブロック中のアカウント"
 
-#: src/Navigation.tsx:258
+#: src/Navigation.tsx:259
 #: src/view/screens/ModerationBlockedAccounts.tsx:94
 msgid "Blocked Accounts"
 msgstr "ブロック中のアカウント"
@@ -3115,7 +3139,7 @@ msgstr "bloomscrolling booksky"
 msgid "Bluesky"
 msgstr "Bluesky"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:684
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:698
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
 msgstr "Blueskyでは、この投稿日時の信憑性を確認できません。"
 
@@ -3215,8 +3239,8 @@ msgstr ""
 msgid "Breaking site rules"
 msgstr "サイト規約違反"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:580
-#: src/screens/Settings/BetaFeaturesSettings.tsx:581
+#: src/screens/Settings/BetaFeaturesSettings.tsx:585
+#: src/screens/Settings/BetaFeaturesSettings.tsx:586
 msgid "Bridged fediverse links"
 msgstr ""
 
@@ -3416,6 +3440,8 @@ msgstr "カメラへのアクセスが必要です"
 #: src/components/Prompt.tsx:154
 #: src/components/SendErrorReportDialog.tsx:98
 #: src/components/SendErrorReportDialog.tsx:102
+#: src/features/editPost/EditPostComposer.tsx:247
+#: src/features/editPost/EditPostComposer.tsx:258
 #: src/features/liveNow/components/GoLiveDialog.tsx:258
 #: src/features/liveNow/components/GoLiveDialog.tsx:264
 #: src/features/profileLinks/components/LinkFormDialog.tsx:273
@@ -3480,7 +3506,7 @@ msgstr "ユーザー名を確認するためにサインインをキャンセル
 #: src/components/PostControls/index.tsx:130
 #: src/components/PostControls/index.tsx:154
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:69
-#: src/state/shell/composer/index.tsx:134
+#: src/state/shell/composer/index.tsx:139
 #: src/view/com/composer/Composer.tsx:409
 msgid "Cannot interact with a blocked user"
 msgstr "ブロックしたユーザーとはやりとりできません"
@@ -3635,7 +3661,7 @@ msgstr "チャンネル"
 
 #: src/features/customNav/catalog.tsx:155
 #: src/lib/hooks/useNotificationHandler.ts:157
-#: src/Navigation.tsx:609
+#: src/Navigation.tsx:617
 #: src/view/shell/Drawer.tsx:593
 msgid "Chat"
 msgstr "チャット"
@@ -3693,7 +3719,7 @@ msgstr "チャットオーナーはグループチャットを退出できませ
 msgid "Chat recipient is not followed by the sender."
 msgstr "チャットの受信者は送信者がフォローしていません。"
 
-#: src/Navigation.tsx:629
+#: src/Navigation.tsx:637
 msgid "Chat request inbox"
 msgstr "チャット要求の受信トレイ"
 
@@ -3703,7 +3729,7 @@ msgid "Chat requests"
 msgstr "チャットの要求"
 
 #: src/components/dms/ConvoMenu.tsx:88
-#: src/Navigation.tsx:624
+#: src/Navigation.tsx:632
 #: src/screens/Messages/ChatList.tsx:97
 #: src/screens/Messages/ChatList.tsx:101
 #: src/screens/Messages/ChatList.tsx:671
@@ -4083,6 +4109,10 @@ msgstr "パスワード更新アラートを閉じる"
 msgid "Closes post composer and discards post draft"
 msgstr "投稿の編集画面を閉じて下書きを破棄"
 
+#: src/features/editPost/EditPostComposer.tsx:256
+msgid "Closes the editor and discards your changes"
+msgstr ""
+
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
 msgid "Collapse list of users"
@@ -4118,7 +4148,7 @@ msgid "Communication sent"
 msgstr "通信が送信されました"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
-#: src/Navigation.tsx:432
+#: src/Navigation.tsx:440
 #: src/view/screens/CommunityGuidelines.tsx:28
 msgid "Community Guidelines"
 msgstr "コミュニティガイドライン"
@@ -4246,7 +4276,7 @@ msgstr "コンテンツ＆メディア"
 msgid "Content and media"
 msgstr "コンテンツとメディア"
 
-#: src/Navigation.tsx:567
+#: src/Navigation.tsx:575
 msgid "Content and Media"
 msgstr "コンテンツとメディア"
 
@@ -4303,7 +4333,7 @@ msgstr "コンテンツを利用できません"
 msgid "Content Warning"
 msgstr "コンテンツの警告"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:58
+#: src/view/com/composer/labels/LabelsBtn.tsx:64
 msgid "Content warnings"
 msgstr "コンテンツの警告"
 
@@ -4400,7 +4430,7 @@ msgstr "リンクをクリップボードにコピーしました"
 #: src/components/dms/ChatInvite/Root.tsx:100
 #: src/components/dms/MessageContextMenu.tsx:96
 #: src/components/PostControls/DiscoverDebug.tsx:36
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:288
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:296
 #: src/components/ShareDialog/ShareSheet.tsx:123
 #: src/lib/sharing.ts:42
 #: src/lib/sharing.ts:74
@@ -4524,8 +4554,8 @@ msgstr "メッセージのテキストをコピー"
 msgid "Copy post at:// URI"
 msgstr "投稿のat:// URIをコピー"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:685
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:687
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:703
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:705
 msgid "Copy post text"
 msgstr "投稿のテキストをコピー"
 
@@ -4543,7 +4573,7 @@ msgstr "TXTレコードの値をコピー"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
-#: src/Navigation.tsx:437
+#: src/Navigation.tsx:445
 #: src/view/screens/CopyrightPolicy.tsx:25
 msgid "Copyright Policy"
 msgstr "著作権ポリシー"
@@ -4727,7 +4757,7 @@ msgid "Country code"
 msgstr "国コード"
 
 #: src/features/customNav/settingsCatalog.tsx:227
-#: src/Navigation.tsx:498
+#: src/Navigation.tsx:506
 #: src/screens/Settings/ContentAndMediaSettings.tsx:87
 #: src/screens/Settings/ContentAndMediaSettings.tsx:90
 #: src/screens/Settings/CountsMetricsSettings.tsx:45
@@ -4767,7 +4797,7 @@ msgstr "スターターパックのQRコードを作成"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:206
 #: src/components/StarterPack/ProfileStarterPacks.tsx:315
-#: src/Navigation.tsx:670
+#: src/Navigation.tsx:678
 #: src/view/screens/Profile.tsx:631
 #: src/view/screens/Profile.tsx:632
 msgid "Create a Starter Pack"
@@ -4895,7 +4925,7 @@ msgstr "認証情報が取り消されました"
 msgid "Culture"
 msgstr "文化"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:681
+#: src/screens/Settings/BetaFeaturesSettings.tsx:686
 msgid "Current beta features"
 msgstr "現在のベータ版の機能"
 
@@ -4916,7 +4946,7 @@ msgstr "投稿の現在のバージョン"
 msgid "Custom"
 msgstr "カスタム"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:633
+#: src/screens/Settings/BetaFeaturesSettings.tsx:638
 msgid "Custom AppView DID"
 msgstr ""
 
@@ -4998,7 +5028,7 @@ msgid "Default icons"
 msgstr "デフォルトアイコン"
 
 #: src/components/dms/MessageOverlays.tsx:184
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1008
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1026
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:331
 #: src/screens/Settings/AppPasswords.tsx:214
 #: src/screens/StarterPack/StarterPackScreen.tsx:632
@@ -5017,13 +5047,13 @@ msgstr "アカウントを削除"
 msgid "Delete account \"{currentHandle}\""
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:985
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:987
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1016
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1003
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1034
 msgid "Delete and redraft"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1013
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1031
 msgid "Delete and redraft?"
 msgstr ""
 
@@ -5078,8 +5108,8 @@ msgstr "メッセージの宛先から自分を削除"
 msgid "Delete my account"
 msgstr "アカウントを削除"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:992
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:994
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1010
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1012
 #: src/view/com/composer/Composer.tsx:1794
 msgid "Delete post"
 msgstr "投稿を削除"
@@ -5097,11 +5127,11 @@ msgstr "スターターパックを削除しますか？"
 msgid "Delete this list?"
 msgstr "このリストを削除しますか？"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1023
 msgid "Delete this post?"
 msgstr "この投稿を削除しますか？"
 
-#: src/components/Post/Embed/index.tsx:274
+#: src/components/Post/Embed/index.tsx:275
 #: src/features/postImage/components/StoryImage.tsx:1191
 msgid "Deleted"
 msgstr "削除されています"
@@ -5149,12 +5179,12 @@ msgstr "説明: 「{description}」"
 msgid "Descriptive alt text"
 msgstr "説明的なALTテキスト"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:889
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:899
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:907
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:917
 msgid "Detach quote"
 msgstr "引用を切り離す"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1051
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1069
 msgid "Detach quote post?"
 msgstr "引用投稿を切り離しますか？"
 
@@ -5253,6 +5283,7 @@ msgid "Disabled"
 msgstr "無効"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:102
+#: src/features/editPost/EditPostComposer.tsx:403
 #: src/screens/Profile/Header/EditProfileDialog.tsx:102
 #: src/view/com/composer/Composer.tsx:1572
 #: src/view/com/composer/Composer.tsx:1617
@@ -5263,6 +5294,7 @@ msgid "Discard"
 msgstr "破棄"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:99
+#: src/features/editPost/EditPostComposer.tsx:401
 #: src/screens/Profile/Header/EditProfileDialog.tsx:99
 msgid "Discard changes?"
 msgstr "変更を破棄しますか？"
@@ -5421,8 +5453,8 @@ msgstr "心配しないでください！すべての既存のメッセージと
 #: src/screens/Profile/Header/PronounsDialog.tsx:223
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:215
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:222
-#: src/view/com/composer/labels/LabelsBtn.tsx:207
-#: src/view/com/composer/labels/LabelsBtn.tsx:213
+#: src/view/com/composer/labels/LabelsBtn.tsx:232
+#: src/view/com/composer/labels/LabelsBtn.tsx:238
 #: src/view/com/composer/videos/SubtitleDialog.tsx:192
 #: src/view/com/composer/videos/SubtitleDialog.tsx:203
 msgid "Done"
@@ -5475,8 +5507,8 @@ msgctxt "button"
 msgid "Download profile data"
 msgstr "プロフィールのデータをダウンロード"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:694
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:696
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:712
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:714
 msgid "Download video"
 msgstr ""
 
@@ -5577,6 +5609,10 @@ msgstr "編集"
 msgid "Edit {0}"
 msgstr "{0}を編集"
 
+#: src/features/editPost/EditPostComposer.tsx:523
+msgid "Edit alt text"
+msgstr ""
+
 #: src/view/com/util/UserAvatar.tsx:472
 #: src/view/com/util/UserBanner.tsx:132
 msgid "Edit avatar"
@@ -5591,14 +5627,18 @@ msgstr "フィードを編集"
 msgid "Edit group name"
 msgstr "グループ名を編集"
 
+#: src/screens/Post/PostEditHistory.tsx:55
+msgid "Edit history"
+msgstr ""
+
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:86
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:90
 #: src/view/com/composer/photos/Gallery.tsx:220
 msgid "Edit image"
 msgstr "画像を編集"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:966
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:979
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:984
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:997
 msgid "Edit interaction settings"
 msgstr "反応関連の設定を編集"
 
@@ -5639,7 +5679,7 @@ msgstr "ライブステータスを編集"
 msgid "Edit moderation list"
 msgstr "モデレーションリストを編集"
 
-#: src/Navigation.tsx:447
+#: src/Navigation.tsx:455
 #: src/view/screens/Feeds.tsx:512
 msgid "Edit My Feeds"
 msgstr "マイフィードを編集"
@@ -5657,10 +5697,36 @@ msgstr "{0}からの通知を編集"
 msgid "Edit People"
 msgstr "ユーザーを編集"
 
+#: src/features/editPost/EditPostMenuItem.tsx:20
+#: src/features/editPost/EditPostMenuItem.tsx:39
+#: src/features/editPost/EditPostMenuItem.tsx:48
+msgid "Edit post"
+msgstr ""
+
+#: src/features/editPost/EditPostComposer.tsx:290
+msgctxt "action"
+msgid "Edit post"
+msgstr ""
+
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
 msgid "Edit post interaction settings"
 msgstr "投稿への反応の設定を編集"
+
+#: src/features/editPost/EditPostComposer.tsx:330
+msgid "Edit post text"
+msgstr ""
+
+#. placeholder {0}: formatTimeRemaining(state.timeRemaining)
+#: src/features/editPost/EditPostMenuItem.tsx:18
+msgid "Edit post, {0} left"
+msgstr ""
+
+#. Name for a feature flag
+#: src/analytics/features/index.ts:148
+#: src/screens/Settings/BetaFeaturesSettings.tsx:231
+msgid "Edit posts"
+msgstr ""
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
@@ -5700,9 +5766,20 @@ msgstr "ユーザーリストを編集"
 msgid "Edit who can reply"
 msgstr "誰が返信できるのかを編集"
 
-#: src/Navigation.tsx:675
+#: src/Navigation.tsx:683
 msgid "Edit your Starter Pack"
 msgstr "スターターパックを編集"
+
+#: src/components/Post/Edited.tsx:36
+#: src/components/Post/Edited.tsx:100
+#: src/screens/Post/PostEditHistory.tsx:79
+msgid "Edited"
+msgstr ""
+
+#: src/components/Post/Edited.tsx:47
+#: src/components/Post/Edited.tsx:76
+msgid "Edited, view edit history"
+msgstr ""
 
 #: src/lib/interests.ts:59
 msgid "Education"
@@ -5794,16 +5871,16 @@ msgstr "{0}のみ有効にする"
 msgid "Enable adult content"
 msgstr "成人向けコンテンツを有効にする"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:553
+#: src/screens/Settings/BetaFeaturesSettings.tsx:558
 msgid "Enable all Witchsky features - accent colors, square avatars, counts controls, PDSls links, and more. Disabling turns everything off and hides the controls."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:550
+#: src/screens/Settings/BetaFeaturesSettings.tsx:555
 msgid "Enable all Witchsky fork features"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:254
-#: src/screens/Settings/BetaFeaturesSettings.tsx:261
+#: src/screens/Settings/BetaFeaturesSettings.tsx:259
+#: src/screens/Settings/BetaFeaturesSettings.tsx:266
 msgid "Enable beta features"
 msgstr "ベータ版の機能を有効にする"
 
@@ -6077,7 +6154,7 @@ msgstr "ユーザーリストを展開"
 msgid "Expands or collapses post text"
 msgstr "テキストを展開または折りたたむ"
 
-#: src/lib/api/index.ts:504
+#: src/lib/api/index.ts:508
 msgid "Expected uri to resolve to a record"
 msgstr "レコードを指すURIではありません"
 
@@ -6117,7 +6194,7 @@ msgid "Explicit sexual images."
 msgstr "露骨な性的画像。"
 
 #: src/features/customNav/catalog.tsx:145
-#: src/Navigation.tsx:994
+#: src/Navigation.tsx:1002
 #: src/screens/Search/Shell.tsx:577
 #: src/view/shell/Drawer.tsx:541
 msgid "Explore"
@@ -6159,7 +6236,7 @@ msgstr "外部メディア"
 msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
 msgstr "外部メディアを有効にすると、それらのメディアのウェブサイトがあなたやお使いのデバイスに関する情報を収集する場合があります。その場合でも、あなたが「再生」ボタンを押すまで情報は送信されず、要求もされません。"
 
-#: src/Navigation.tsx:466
+#: src/Navigation.tsx:474
 #: src/screens/Settings/ExternalMediaPreferences.tsx:35
 msgid "External Media Preferences"
 msgstr "外部メディアの設定"
@@ -6237,8 +6314,8 @@ msgstr "チャットの承認に失敗しました"
 msgid "Failed to delete message"
 msgstr "メッセージの削除に失敗しました"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:235
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:525
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:243
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:533
 msgid "Failed to delete post, please try again"
 msgstr "投稿の削除に失敗しました。もう一度お試しください。"
 
@@ -6295,7 +6372,7 @@ msgid "Failed to leave group chat"
 msgstr "グループチャットからの退出に失敗"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:565
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:573
 msgid "Failed to like as @{0}"
 msgstr ""
 
@@ -6419,7 +6496,7 @@ msgid "Failed to remove verification"
 msgstr "認証の削除に失敗しました"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:595
 msgid "Failed to repost as @{0}"
 msgstr ""
 
@@ -6479,7 +6556,7 @@ msgstr "異議申し立ての送信に失敗しました。もう一度お試し
 msgid "Failed to submit appeal. Please try again."
 msgstr "異議申し立ての送信に失敗しました。もう一度お試しください。"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:267
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:275
 msgid "Failed to toggle thread mute, please try again"
 msgstr "スレッドのミュートの切り替えに失敗しました。もう一度お試しください"
 
@@ -6558,17 +6635,17 @@ msgstr "お気に入り"
 msgid "Featured apps"
 msgstr "おすすめアプリ"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:527
+#: src/screens/Settings/BetaFeaturesSettings.tsx:532
 msgid "Features Bluesky is still building. They may be unfinished or change between updates."
 msgstr ""
 
 #: src/features/customNav/catalog.tsx:241
-#: src/Navigation.tsx:650
+#: src/Navigation.tsx:658
 #: src/screens/PlaceholderTimelines.tsx:61
 msgid "Federated"
 msgstr ""
 
-#: src/Navigation.tsx:372
+#: src/Navigation.tsx:380
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:86
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:52
@@ -6616,7 +6693,7 @@ msgid "Feed menu"
 msgstr "フィードメニュー"
 
 #. Name for a feature flag
-#: src/analytics/features/index.ts:150
+#: src/analytics/features/index.ts:167
 msgid "Feed rendering improvements"
 msgstr "フィードのレンダリングの改善"
 
@@ -6637,14 +6714,14 @@ msgstr "フィードバック"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:274
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:289
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:319
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:337
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:327
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
 msgctxt "toast"
 msgid "Feedback sent to feed operator"
 msgstr "フィードの運営者にフィードバックを送りました"
 
 #: src/features/customNav/catalog.tsx:188
-#: src/Navigation.tsx:645
+#: src/Navigation.tsx:653
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:13
 #: src/screens/SavedFeeds.tsx:116
 #: src/screens/SavedFeeds.tsx:314
@@ -6661,7 +6738,7 @@ msgid "Feeds ✨"
 msgstr "フィード ✨"
 
 #. Description of a feature flag (Feed rendering improvements)
-#: src/analytics/features/index.ts:156
+#: src/analytics/features/index.ts:173
 msgid "Feeds and lists keep only nearby posts in the page, so performance stays steady however far you scroll."
 msgstr "フィードとリストはページ内の近くにある投稿のみを保持するため、スクロールした場合でもパフォーマンスは安定します。"
 
@@ -6686,11 +6763,11 @@ msgstr "更新を取得"
 msgid "File saved successfully!"
 msgstr "ファイルの保存に成功しました！"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:480
+#: src/screens/Settings/BetaFeaturesSettings.tsx:485
 msgid "Fills the Activity and Apps tabs with sample content. Likes, recommends and subscriptions only change on this device, and the Atmosphere welcome shows every time."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:389
+#: src/screens/Settings/BetaFeaturesSettings.tsx:394
 msgid "Fills the inbox with dozens of reports and notices, covering every status, action and appeal state."
 msgstr ""
 
@@ -6765,8 +6842,8 @@ msgstr "フォローするアカウントを探す"
 msgid "Find and invite friends"
 msgstr "友達を探して招待する"
 
-#: src/Navigation.tsx:546
-#: src/Navigation.tsx:697
+#: src/Navigation.tsx:554
+#: src/Navigation.tsx:705
 msgid "Find Contacts"
 msgstr "連絡先を見つける"
 
@@ -6775,8 +6852,8 @@ msgstr "連絡先を見つける"
 msgid "Find friends"
 msgstr "友達を見つける"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:313
-#: src/screens/Settings/BetaFeaturesSettings.tsx:314
+#: src/screens/Settings/BetaFeaturesSettings.tsx:318
+#: src/screens/Settings/BetaFeaturesSettings.tsx:319
 msgid "Find friends experience"
 msgstr ""
 
@@ -6831,6 +6908,11 @@ msgstr "友達を見つける…"
 #: src/screens/StarterPack/Wizard/index.tsx:205
 msgid "Finish"
 msgstr "完了"
+
+#. Description of a feature flag (Edit posts)
+#: src/analytics/features/index.ts:154
+msgid "Fix a typo or add alt text in the first five minutes after posting."
+msgstr ""
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:149
 msgctxt "Name of app icon variant"
@@ -6981,7 +7063,7 @@ msgid "Followers can join"
 msgstr "フォロワーは参加できます"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:311
+#: src/Navigation.tsx:312
 msgid "Followers of @{0} that you know"
 msgstr "あなたが知っている@{0}のフォロワー"
 
@@ -7035,7 +7117,7 @@ msgstr "{name}をフォロー中"
 msgid "Following feed preferences"
 msgstr "フォロー中フィードの設定"
 
-#: src/Navigation.tsx:453
+#: src/Navigation.tsx:461
 #: src/screens/Settings/FollowingFeedPreferences.tsx:72
 msgid "Following Feed Preferences"
 msgstr "フォロー中フィードの設定"
@@ -7089,13 +7171,13 @@ msgstr "ベストな体験のために、テーマフォントの使用をお勧
 msgid "For You"
 msgstr "あなたへ"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:342
-#: src/screens/Settings/BetaFeaturesSettings.tsx:343
+#: src/screens/Settings/BetaFeaturesSettings.tsx:347
+#: src/screens/Settings/BetaFeaturesSettings.tsx:348
 msgid "Force the Japan logo"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:356
-#: src/screens/Settings/BetaFeaturesSettings.tsx:357
+#: src/screens/Settings/BetaFeaturesSettings.tsx:361
+#: src/screens/Settings/BetaFeaturesSettings.tsx:362
 msgid "Force the kawaii logo"
 msgstr ""
 
@@ -7172,8 +7254,8 @@ msgstr "ギャラリー"
 msgid "Gallery by {authorName}"
 msgstr "{authorName}によるギャラリー"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:300
-#: src/screens/Settings/BetaFeaturesSettings.tsx:301
+#: src/screens/Settings/BetaFeaturesSettings.tsx:305
+#: src/screens/Settings/BetaFeaturesSettings.tsx:306
 msgid "Gallery fallback"
 msgstr ""
 
@@ -7231,7 +7313,7 @@ msgstr "Germ DMのリンク"
 msgid "Germ DM reconnected"
 msgstr "Germ DMに再接続"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:269
+#: src/screens/Settings/BetaFeaturesSettings.tsx:274
 msgid "Get early access to experimental features we're testing. Controls the fork toggles below."
 msgstr ""
 
@@ -7486,8 +7568,8 @@ msgstr "アクセスを許可"
 
 #: src/lib/moderation/useGlobalLabelStrings.ts:41
 #: src/lib/moderation/useGlobalLabelStrings.ts:45
-#: src/view/com/composer/labels/LabelsBtn.tsx:184
-#: src/view/com/composer/labels/LabelsBtn.tsx:190
+#: src/view/com/composer/labels/LabelsBtn.tsx:209
+#: src/view/com/composer/labels/LabelsBtn.tsx:215
 msgid "Graphic Media"
 msgstr "生々しいメディア（グロ・事故・戦争・災害等）"
 
@@ -7524,7 +7606,7 @@ msgctxt "toast"
 msgid "Group chat name updated"
 msgstr "グループチャット名が更新されました"
 
-#: src/Navigation.tsx:614
+#: src/Navigation.tsx:622
 #: src/screens/Messages/ConversationSettings/index.tsx:111
 msgid "Group chat settings"
 msgstr "グループチャットの設定"
@@ -7626,7 +7708,7 @@ msgstr "有害または高リスクの活動"
 msgid "Harming or endangering minors"
 msgstr "未成年者への危害または危険行為"
 
-#: src/Navigation.tsx:598
+#: src/Navigation.tsx:606
 msgid "Hashtag"
 msgstr "ハッシュタグ"
 
@@ -7722,7 +7804,7 @@ msgstr "非表示の投稿"
 #: src/components/moderation/ContentHider.tsx:208
 #: src/components/moderation/LabelPreference.tsx:141
 #: src/components/moderation/PostHider.tsx:137
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1042
 #: src/lib/moderation/useLabelBehaviorDescription.ts:18
 #: src/lib/moderation/useLabelBehaviorDescription.ts:23
 #: src/lib/moderation/useLabelBehaviorDescription.ts:28
@@ -7766,8 +7848,8 @@ msgstr "パスワードを隠す"
 msgid "Hide post engagement counts"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
 msgid "Hide post for me"
 msgstr "投稿を自分には非表示"
 
@@ -7775,13 +7857,13 @@ msgstr "投稿を自分には非表示"
 msgid "Hide profile counts"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:863
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:873
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:881
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:891
 msgid "Hide reply for everyone"
 msgstr "返信を全員に非表示"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
 msgid "Hide reply for me"
 msgstr "返信を自分には非表示"
 
@@ -7812,19 +7894,19 @@ msgstr ""
 msgid "Hide this card"
 msgstr "このカードを非表示"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1039
 msgid "Hide this post?"
 msgstr "この投稿を非表示にしますか？"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1058
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1039
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1076
 msgid "Hide this reply?"
 msgstr "この返信を非表示にしますか？"
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:660
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:662
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:678
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:680
 msgid "Hide translation"
 msgstr "翻訳を非表示"
 
@@ -7895,8 +7977,8 @@ msgid "Hold up! We’re gradually giving access to video, and you’re still wai
 msgstr "待って！徐々にビデオへのアクセスを許可していますが、あなたの順番はまだです。しばらくしてもう一度確認を！"
 
 #: src/features/customNav/catalog.tsx:134
-#: src/Navigation.tsx:989
-#: src/Navigation.tsx:1010
+#: src/Navigation.tsx:997
+#: src/Navigation.tsx:1018
 #: src/view/shell/Drawer.tsx:567
 msgid "Home"
 msgstr "ホーム"
@@ -7997,7 +8079,7 @@ msgstr "自分のドメインを持っていれば、ハンドルとして利用
 msgid "If you need to update your email, <0>click here</0>."
 msgstr "メールを更新する必要がある場合は、<0>ここ</0>をクリックしてください。"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1006
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
 msgid "If you remove this post, you won't be able to recover it."
 msgstr "この投稿を削除すると、復元できなくなります。"
 
@@ -8230,7 +8312,7 @@ msgstr "無効なユーザー名またはパスワード"
 msgid "Increment counter"
 msgstr "増分カウンター"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:622
+#: src/screens/Settings/BetaFeaturesSettings.tsx:627
 msgid "Inject a fake \"live event\" banner into the Explore screen so the live-events UI can be demoed without a real event."
 msgstr ""
 
@@ -8247,6 +8329,7 @@ msgstr "Instagramがインストールされていません"
 msgid "Instagram Story"
 msgstr "Instagramのストーリーズ"
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:39
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:137
 msgid "Interaction limited"
 msgstr "反応が制限されています"
@@ -8309,7 +8392,7 @@ msgstr "グループチャットコードが無効です。"
 msgid "Invalid handle. Please try a different one."
 msgstr "無効なハンドルです。他のものを試してください。"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:407
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:415
 msgctxt "toast"
 msgid "Invalid interaction settings."
 msgstr "無効な反応関連の設定。"
@@ -8526,8 +8609,8 @@ msgstr "ラベルが適用されました"
 msgid "Label removed"
 msgstr "ラベルを削除しました"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:804
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:806
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
 msgid "Label reply for algo"
 msgstr "アルゴリズム用に返信をラベル付け"
 
@@ -8545,12 +8628,12 @@ msgstr "{0}によるラベル"
 msgid "Labeled by the author."
 msgstr "投稿者によるラベル。"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:65
+#: src/view/com/composer/labels/LabelsBtn.tsx:71
 #: src/view/screens/Profile.tsx:269
 msgid "Labels"
 msgstr "ラベル"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:63
+#: src/view/com/composer/labels/LabelsBtn.tsx:69
 msgid "Labels added"
 msgstr "ラベルが追加されました"
 
@@ -8561,6 +8644,10 @@ msgstr "この投稿に適用されたラベル"
 #: src/screens/Profile/Sections/Labels.tsx:195
 msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
 msgstr "ラベルは、ユーザーやコンテンツに対する注釈です。ラベルはネットワークを非表示にしたり、警告したり、分類したりするのに使われます。"
+
+#: src/view/com/composer/labels/LabelsBtn.tsx:130
+msgid "Labels can be added when editing a post, but not removed."
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:76
 msgid "Labels on your account"
@@ -8574,7 +8661,11 @@ msgstr "横向きフレーム"
 msgid "Language"
 msgstr "言語"
 
-#: src/Navigation.tsx:284
+#: src/screens/Post/PostEditHistory.tsx:191
+msgid "Language changed"
+msgstr ""
+
+#: src/Navigation.tsx:285
 msgid "Language Settings"
 msgstr "言語の設定"
 
@@ -8810,8 +8901,8 @@ msgid "Like 10 posts to train the Discover feed"
 msgstr "Discoverフィードを訓練するために10投稿をいいねする"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:720
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:738
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:740
 msgid "Like as @{0}"
 msgstr ""
 
@@ -8824,12 +8915,12 @@ msgid "Like this labeler"
 msgstr "このラベラーをいいね"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:561
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:569
 msgid "Liked as @{0}"
 msgstr ""
 
-#: src/Navigation.tsx:377
-#: src/Navigation.tsx:382
+#: src/Navigation.tsx:385
+#: src/Navigation.tsx:390
 msgid "Liked by"
 msgstr "いいねしたユーザー"
 
@@ -8884,8 +8975,8 @@ msgstr "いいね"
 msgid "Likes of your reposts"
 msgstr "リポストへのいいね"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:327
-#: src/screens/Settings/BetaFeaturesSettings.tsx:328
+#: src/screens/Settings/BetaFeaturesSettings.tsx:332
+#: src/screens/Settings/BetaFeaturesSettings.tsx:333
 msgid "Likes on other profiles"
 msgstr ""
 
@@ -8939,7 +9030,7 @@ msgstr "リンクは自己紹介の下にボタンとして表示されます。
 msgid "Links to these sites show as a green support button."
 msgstr "これらのサイトへのリンクは、緑色のサポートボタンとして表示されます。"
 
-#: src/Navigation.tsx:317
+#: src/Navigation.tsx:318
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:50
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:91
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:50
@@ -9045,7 +9136,7 @@ msgstr "リストのミュートを解除しました"
 
 #: src/features/customNav/catalog.tsx:197
 #: src/lib/hooks/useUpdateWidgets.ts:82
-#: src/Navigation.tsx:218
+#: src/Navigation.tsx:219
 #: src/view/screens/Lists.tsx:60
 #: src/view/screens/Profile.tsx:270
 #: src/view/screens/Profile.tsx:278
@@ -9210,7 +9301,7 @@ msgid "Loads the posts missing between here and the posts below"
 msgstr "この投稿と下の投稿の間の表示されていない投稿を読み込みます"
 
 #: src/features/customNav/catalog.tsx:248
-#: src/Navigation.tsx:655
+#: src/Navigation.tsx:663
 #: src/screens/PlaceholderTimelines.tsx:66
 msgid "Local"
 msgstr ""
@@ -9235,7 +9326,7 @@ msgstr "このグループチャットをロック"
 msgid "Locked"
 msgstr "ロック中"
 
-#: src/Navigation.tsx:412
+#: src/Navigation.tsx:420
 msgid "Log"
 msgstr "ログ"
 
@@ -9402,7 +9493,7 @@ msgstr "{0} に保存されているメディア"
 msgid "Media stored on another device"
 msgstr "他のデバイスに保存されているメディア"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:198
+#: src/view/com/composer/labels/LabelsBtn.tsx:223
 msgid "Media that may be disturbing or inappropriate for some audiences."
 msgstr "一部の閲覧者にとっては困惑する、あるいは不適切なメディアです。"
 
@@ -9515,7 +9606,7 @@ msgstr "メッセージのオプション"
 
 #. Share target that opens the iPhone’s Messages app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:184
-#: src/Navigation.tsx:1004
+#: src/Navigation.tsx:1012
 msgid "Messages"
 msgstr "メッセージ"
 
@@ -9548,11 +9639,11 @@ msgstr "メディアが見つかりません"
 msgid "Mixed content and sizes"
 msgstr "混合コンテンツとサイズ"
 
-#: src/Navigation.tsx:233
+#: src/Navigation.tsx:234
 msgid "Mod inbox settings"
 msgstr "モデレーション受信トレイの設定"
 
-#: src/Navigation.tsx:223
+#: src/Navigation.tsx:224
 #: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr "モデレーション"
@@ -9562,10 +9653,10 @@ msgid "Moderation details"
 msgstr "モデレーションの詳細"
 
 #: src/features/customNav/settingsCatalog.tsx:125
-#: src/Navigation.tsx:228
+#: src/Navigation.tsx:229
 #: src/screens/Moderation/index.tsx:291
 #: src/screens/ModerationInbox/index.tsx:109
-#: src/screens/Settings/BetaFeaturesSettings.tsx:369
+#: src/screens/Settings/BetaFeaturesSettings.tsx:374
 msgid "Moderation inbox"
 msgstr "モデレーション受信トレイ"
 
@@ -9606,7 +9697,7 @@ msgstr "モデレーションリストを更新しました"
 msgid "Moderation lists"
 msgstr "モデレーションリスト"
 
-#: src/Navigation.tsx:248
+#: src/Navigation.tsx:249
 #: src/view/screens/ModerationModlists.tsx:60
 msgid "Moderation Lists"
 msgstr "モデレーションリスト"
@@ -9620,7 +9711,7 @@ msgstr "モデレーション通知"
 msgid "moderation settings"
 msgstr "モデレーションの設定"
 
-#: src/Navigation.tsx:392
+#: src/Navigation.tsx:400
 msgid "Moderation states"
 msgstr "モデレーションのステータス"
 
@@ -9686,8 +9777,8 @@ msgstr "後に移動"
 msgid "Movies"
 msgstr "映画"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:606
-#: src/screens/Settings/BetaFeaturesSettings.tsx:607
+#: src/screens/Settings/BetaFeaturesSettings.tsx:611
+#: src/screens/Settings/BetaFeaturesSettings.tsx:612
 msgid "Multi-account actions"
 msgstr ""
 
@@ -9711,8 +9802,8 @@ msgstr "ミュート"
 msgid "Mute {0}"
 msgstr "{0} をミュート"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:928
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:934
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:946
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:952
 #: src/view/com/profile/ProfileMenu.tsx:482
 #: src/view/com/profile/ProfileMenu.tsx:489
 msgid "Mute account"
@@ -9768,13 +9859,13 @@ msgstr "タグのみでこのワードをミュート"
 msgid "Mute this word until you unmute it"
 msgstr "このワードをミュート解除するまでミュート"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:837
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:840
 msgid "Mute thread"
 msgstr "スレッドをミュート"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:834
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:850
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
 msgid "Mute words & tags"
 msgstr "ワードとタグをミュート"
 
@@ -9791,7 +9882,7 @@ msgstr "ミュート済み"
 msgid "Muted accounts"
 msgstr "ミュート中のアカウント"
 
-#: src/Navigation.tsx:253
+#: src/Navigation.tsx:254
 #: src/view/screens/ModerationMutedAccounts.tsx:107
 msgid "Muted Accounts"
 msgstr "ミュート中のアカウント"
@@ -9875,7 +9966,7 @@ msgid "Navigation"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:273
-#: src/Navigation.tsx:490
+#: src/Navigation.tsx:498
 #: src/screens/Settings/AppearanceSettings.tsx:249
 #: src/screens/Settings/AppearanceSettings.tsx:252
 msgid "Navigation bar"
@@ -10144,7 +10235,7 @@ msgstr "このカテゴリにはまだアプリがありません。"
 msgid "No author filter"
 msgstr "投稿者フィルターなし"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:411
+#: src/screens/Settings/BetaFeaturesSettings.tsx:416
 msgid "No banner"
 msgstr ""
 
@@ -10464,7 +10555,7 @@ msgstr "このプラットフォームでは利用できません。"
 msgid "Not followed by anyone you’re following"
 msgstr "あなたがフォローしている誰からもフォローされていません"
 
-#: src/Navigation.tsx:203
+#: src/Navigation.tsx:204
 #: src/view/screens/Profile.tsx:155
 msgid "Not Found"
 msgstr "見つかりません"
@@ -10497,14 +10588,14 @@ msgstr "まだ何もありません。すぐに戻ってチェックしてくだ
 msgid "Nothing saved yet"
 msgstr "まだ何も保存されていません"
 
-#: src/Navigation.tsx:243
+#: src/Navigation.tsx:244
 #: src/screens/ModerationInbox/Notice.tsx:130
 msgid "Notice"
 msgstr "お知らせ"
 
 #: src/components/dialogs/NotificationSettingsDialog.tsx:72
-#: src/Navigation.tsx:553
-#: src/Navigation.tsx:640
+#: src/Navigation.tsx:561
+#: src/Navigation.tsx:648
 #: src/screens/Notifications/index.tsx:662
 msgid "Notification settings"
 msgstr "通知設定"
@@ -10520,8 +10611,8 @@ msgstr "通知音"
 
 #: src/features/customNav/catalog.tsx:166
 #: src/features/customNav/settingsCatalog.tsx:181
-#: src/Navigation.tsx:635
-#: src/Navigation.tsx:999
+#: src/Navigation.tsx:643
+#: src/Navigation.tsx:1007
 #: src/screens/Messages/Settings.tsx:255
 #: src/screens/Notifications/ActivityList.tsx:29
 #: src/screens/Notifications/index.tsx:656
@@ -10536,8 +10627,8 @@ msgstr "通知"
 msgid "now"
 msgstr "今"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:135
-#: src/view/com/composer/labels/LabelsBtn.tsx:140
+#: src/view/com/composer/labels/LabelsBtn.tsx:159
+#: src/view/com/composer/labels/LabelsBtn.tsx:164
 msgid "Nudity"
 msgstr "ヌード"
 
@@ -10571,8 +10662,9 @@ msgstr "OK"
 #: src/components/BotAccountAlert.tsx:57
 #: src/components/dms/InitiateChatFlow.tsx:870
 #: src/components/dms/MessageItem.tsx:758
+#: src/features/editPost/EditPostComposer.tsx:425
 #: src/screens/Login/PasswordUpdatedForm.tsx:35
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:690
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:704
 msgid "Okay"
 msgstr "OK"
 
@@ -10767,8 +10859,8 @@ msgstr "アカウントを開く"
 msgid "Open advanced search options"
 msgstr "高度な検索オプションを開く"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:493
 #: src/screens/Settings/BetaFeaturesSettings.tsx:498
+#: src/screens/Settings/BetaFeaturesSettings.tsx:503
 msgid "Open Atmosphere"
 msgstr ""
 
@@ -10856,13 +10948,13 @@ msgstr "グループチャットを開く"
 msgid "Open group chat settings"
 msgstr "グループチャットの設定を開く"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:676
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:694
 msgid "Open in Google Translate"
 msgstr "Google翻訳で開く"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:749
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:751
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:767
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:769
 msgid "Open in PDSls"
 msgstr ""
 
@@ -10904,8 +10996,8 @@ msgstr "メッセージのオプションを開く"
 msgid "Open moderation debug page"
 msgstr "モデレーションデバッグページを開く"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:433
 #: src/screens/Settings/BetaFeaturesSettings.tsx:438
+#: src/screens/Settings/BetaFeaturesSettings.tsx:443
 msgid "Open moderation inbox"
 msgstr ""
 
@@ -10913,8 +11005,8 @@ msgstr ""
 msgid "Open muted words and tags settings"
 msgstr "ミュートしたワードとタグの設定を開く"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:758
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:760
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:778
 msgid "Open on fediverse"
 msgstr ""
 
@@ -11003,7 +11095,7 @@ msgstr "{0}をBlueskyの外で開く"
 msgid "Opens {displayName} feed"
 msgstr "{displayName}フィードを開く"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:59
+#: src/view/com/composer/labels/LabelsBtn.tsx:65
 msgid "Opens a dialog to add a content warning to your post"
 msgstr "自分の投稿にコンテンツの警告を追加するダイアログを開く"
 
@@ -11011,6 +11103,7 @@ msgstr "自分の投稿にコンテンツの警告を追加するダイアログ
 msgid "Opens a dialog to change the hosting provider you sign in to"
 msgstr "サインインするホスティングプロバイダーを変更するダイアログを開く"
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:56
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:153
 msgid "Opens a dialog to choose who can interact with this post"
 msgstr "この投稿に誰が反応できるかを選択するダイアログを開く"
@@ -11178,6 +11271,10 @@ msgstr "または、他のアカウントで続行する。"
 msgid "Or, sign in to one of your other accounts."
 msgstr "または、他のアカウントにサインインします。"
 
+#: src/screens/Post/PostEditHistory.tsx:77
+msgid "Original"
+msgstr ""
+
 #: src/components/OTAChannelNotice.tsx:84
 msgid "OTA channel"
 msgstr "OTAチャンネル"
@@ -11200,7 +11297,7 @@ msgstr "OTA ステータス：利用可能なものはありません"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:237
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:241
-#: src/view/com/composer/labels/LabelsBtn.tsx:174
+#: src/view/com/composer/labels/LabelsBtn.tsx:198
 msgid "Other"
 msgstr "その他"
 
@@ -11261,7 +11358,7 @@ msgstr ""
 msgid "Our next app update will require iOS 16.4 or later. Your device supports it, so please open iOS Settings and update iOS to keep receiving new features and fixes."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:653
+#: src/screens/Settings/BetaFeaturesSettings.tsx:658
 msgid "Override the AppView DID used for AT Protocol proxying. Takes full effect after signing out and back in."
 msgstr ""
 
@@ -11327,13 +11424,13 @@ msgstr "GIFを一時停止"
 msgid "Pause video"
 msgstr "ビデオを一時停止"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:593
-#: src/screens/Settings/BetaFeaturesSettings.tsx:594
+#: src/screens/Settings/BetaFeaturesSettings.tsx:598
+#: src/screens/Settings/BetaFeaturesSettings.tsx:599
 msgid "PDS badge on profiles"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:567
-#: src/screens/Settings/BetaFeaturesSettings.tsx:568
+#: src/screens/Settings/BetaFeaturesSettings.tsx:572
+#: src/screens/Settings/BetaFeaturesSettings.tsx:573
 msgid "PDSls links in post menu"
 msgstr ""
 
@@ -11352,12 +11449,12 @@ msgid "People {ownerName} follows can request to join"
 msgstr "{ownerName}がフォロー中の人は参加をリクエストできます"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:304
+#: src/Navigation.tsx:305
 msgid "People followed by @{0}"
 msgstr "@{0}がフォロー中のユーザー"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:297
+#: src/Navigation.tsx:298
 msgid "People following @{0}"
 msgstr "@{0}をフォロー中のユーザー"
 
@@ -11455,7 +11552,7 @@ msgstr "写真"
 msgid "Pick a color theme"
 msgstr "カラーテーマを選択"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:159
+#: src/view/com/composer/labels/LabelsBtn.tsx:183
 msgid "Pictures meant for adults."
 msgstr "成人向けの画像です。"
 
@@ -11475,8 +11572,8 @@ msgstr "ホームにピン留め"
 msgid "Pin to Home"
 msgstr "ホームにピン留め"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
 msgid "Pin to your profile"
 msgstr "プロフィールに固定"
 
@@ -11542,7 +11639,7 @@ msgstr "GIFを再生"
 msgid "Plays the video"
 msgstr "ビデオを再生"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:107
+#: src/view/com/composer/labels/LabelsBtn.tsx:122
 msgid "Please add any content warning labels that are applicable for the media you are posting."
 msgstr "投稿するメディアに該当するコンテンツ警告ラベルを追加してください。"
 
@@ -11731,7 +11828,7 @@ msgstr "あなたが気に入った人に人気"
 msgid "Popular with people you interact with"
 msgstr "あなたが交流した人たちに人気"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:145
+#: src/view/com/composer/labels/LabelsBtn.tsx:169
 msgid "Porn"
 msgstr "ポルノ"
 
@@ -11806,10 +11903,11 @@ msgstr "{authorName}による投稿"
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
 #: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:330
-#: src/Navigation.tsx:352
-#: src/Navigation.tsx:359
-#: src/Navigation.tsx:366
+#: src/Navigation.tsx:331
+#: src/Navigation.tsx:353
+#: src/Navigation.tsx:360
+#: src/Navigation.tsx:367
+#: src/Navigation.tsx:374
 msgid "Post by @{0}"
 msgstr "@{0}による投稿"
 
@@ -11819,7 +11917,7 @@ msgstr "@{0}による投稿"
 msgid "Post by @{0} on Bluesky"
 msgstr "@{0}がBlueskyで投稿"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:215
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
 msgctxt "toast"
 msgid "Post deleted"
 msgstr "投稿を削除しました"
@@ -11828,9 +11926,9 @@ msgstr "投稿を削除しました"
 msgid "Post failed to upload. Please check your Internet connection and try again."
 msgstr "投稿のアップロードに失敗しました。インターネット接続を確認し、再度試してください。"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
-#: src/screens/PostThread/components/ThreadItemPost.tsx:121
-#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:137
+#: src/screens/PostThread/components/ThreadItemPost.tsx:122
+#: src/screens/PostThread/components/ThreadItemTreePost.tsx:113
 #: src/screens/VideoFeed/index.tsx:593
 msgid "Post has been deleted"
 msgstr "投稿は削除されました"
@@ -11849,7 +11947,7 @@ msgstr "あなたが非表示にした投稿"
 msgid "Post interaction settings"
 msgstr "投稿への反応の設定"
 
-#: src/Navigation.tsx:264
+#: src/Navigation.tsx:265
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Post Interaction Settings"
 msgstr "投稿への反応の設定"
@@ -11868,6 +11966,7 @@ msgstr "投稿言語を選択"
 msgid "Post link"
 msgstr "リンクを投稿"
 
+#: src/screens/Post/PostEditHistory.tsx:65
 #: src/screens/PostThread/components/ThreadError.tsx:33
 #: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
 msgid "Post not found"
@@ -11900,6 +11999,10 @@ msgstr "投稿の固定を解除しました"
 #: src/analytics/features/index.ts:132
 msgid "Post view counts"
 msgstr "投稿の表示回数"
+
+#: src/components/Post/Embed/index.tsx:442
+msgid "Post was edited after being quoted"
+msgstr ""
 
 #. Shown in place of the text of a post that has no text, only images, video, a link or a quoted post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:214
@@ -11987,6 +12090,10 @@ msgstr "以前の異議申し立ては却下されました"
 msgid "Previous appeal resolved"
 msgstr "以前の異議申し立ては解決済み"
 
+#: src/screens/Post/PostEditHistory.tsx:81
+msgid "Previous edit"
+msgstr ""
+
 #: src/components/Lightbox/Lightbox.web.tsx:203
 msgid "Previous image"
 msgstr "前の画像"
@@ -12007,8 +12114,8 @@ msgstr "プライバシー"
 msgid "Privacy and security"
 msgstr "プライバシーとセキュリティ"
 
-#: src/Navigation.tsx:530
 #: src/Navigation.tsx:538
+#: src/Navigation.tsx:546
 #: src/screens/Settings/ActivityPrivacySettings.tsx:41
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:47
 msgid "Privacy and Security"
@@ -12021,7 +12128,7 @@ msgstr "プライバシーとセキュリティの設定"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
-#: src/Navigation.tsx:422
+#: src/Navigation.tsx:430
 #: src/screens/Settings/AboutSettings.tsx:114
 #: src/screens/Settings/AboutSettings.tsx:117
 #: src/view/screens/PrivacyPolicy.tsx:25
@@ -12181,11 +12288,11 @@ msgstr "QRコードをカメラロールに保存しました！"
 msgid "Quote post"
 msgstr "引用"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:357
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:365
 msgid "Quote post was re-attached"
 msgstr "引用投稿が再び関連付けられました"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:356
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:364
 msgid "Quote post was successfully detached"
 msgstr "引用投稿を切り離すことができました"
 
@@ -12204,7 +12311,7 @@ msgstr "引用投稿は無効です"
 msgid "Quotes"
 msgstr "引用"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:448
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:451
 msgid "Quotes of this post"
 msgstr "この投稿を引用する"
 
@@ -12216,8 +12323,8 @@ msgstr "レート制限を超えました - 短い時間でハンドルを何度
 msgid "Rate limit exceeded. Please try again later."
 msgstr "レート制限を超えました。後でもう一度お試しください。"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:888
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:898
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:906
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:916
 msgid "Re-attach quote"
 msgstr "引用を再度関連付ける"
 
@@ -12495,9 +12602,9 @@ msgstr "バナーを削除"
 msgid "Remove caption file"
 msgstr "キャプションファイルを削除"
 
-#: src/screens/Messages/components/MessageInputEmbed.tsx:246
-#: src/screens/Messages/components/MessageInputEmbed.tsx:301
-#: src/screens/Messages/components/MessageInputEmbed.tsx:356
+#: src/screens/Messages/components/MessageInputEmbed.tsx:247
+#: src/screens/Messages/components/MessageInputEmbed.tsx:302
+#: src/screens/Messages/components/MessageInputEmbed.tsx:357
 msgid "Remove embed"
 msgstr "埋め込みを削除"
 
@@ -12647,12 +12754,12 @@ msgstr "おすすめを撤回"
 msgid "Remove your verification for this account?"
 msgstr "このアカウントの認証を削除しますか？"
 
-#: src/components/Post/Embed/index.tsx:309
+#: src/components/Post/Embed/index.tsx:310
 #: src/features/postImage/components/StoryImage.tsx:1195
 msgid "Removed by author"
 msgstr "投稿者が削除しました"
 
-#: src/components/Post/Embed/index.tsx:307
+#: src/components/Post/Embed/index.tsx:308
 msgid "Removed by you"
 msgstr "あなたが削除しました"
 
@@ -12837,12 +12944,12 @@ msgstr "{handle}への返信"
 msgid "Reply to {parentName}"
 msgstr "{parentName}への返信"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:395
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:403
 msgctxt "toast"
 msgid "Reply visibility updated"
 msgstr "返信の表示設定を更新しました"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:394
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:402
 msgid "Reply was successfully hidden"
 msgstr "返信を非表示にすることができました"
 
@@ -12911,8 +13018,8 @@ msgstr "メッセージを報告"
 msgid "Report photo"
 msgstr "写真を報告"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:954
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:956
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:972
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:974
 msgid "Report post"
 msgstr "投稿を報告"
 
@@ -13023,8 +13130,8 @@ msgid "Repost ({0, plural, one {# repost} other {# reposts}})"
 msgstr "リポストする（{0, plural, other {#件のリポスト}}）"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:730
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:733
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:748
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:751
 msgid "Repost as @{0}"
 msgstr ""
 
@@ -13046,7 +13153,7 @@ msgid "Reposted"
 msgstr "リポストしました"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:583
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:591
 msgid "Reposted as @{0}"
 msgstr ""
 
@@ -13075,7 +13182,7 @@ msgstr "リポスト"
 msgid "Reposts Hidden"
 msgstr "リポスト非表示"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:427
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:430
 msgid "Reposts of this post"
 msgstr "この投稿をリポストする"
 
@@ -13126,7 +13233,7 @@ msgstr "リクエスト済"
 msgid "Requests"
 msgstr "リクエスト"
 
-#: src/Navigation.tsx:619
+#: src/Navigation.tsx:627
 #: src/screens/Messages/JoinRequests.tsx:57
 #: src/screens/Messages/JoinRequests.tsx:429
 msgid "Requests to join"
@@ -13204,8 +13311,8 @@ msgstr "オンボーディングの状態をリセット"
 msgid "Reset password"
 msgstr "パスワードをリセット"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:443
-#: src/screens/Settings/BetaFeaturesSettings.tsx:451
+#: src/screens/Settings/BetaFeaturesSettings.tsx:448
+#: src/screens/Settings/BetaFeaturesSettings.tsx:456
 msgid "Reset sample data"
 msgstr ""
 
@@ -13343,7 +13450,7 @@ msgstr "確認済み、対応なし"
 msgid "Sad GIFs"
 msgstr "悲しいGIF"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:448
+#: src/screens/Settings/BetaFeaturesSettings.tsx:453
 msgid "Sample data reset"
 msgstr ""
 
@@ -13409,6 +13516,10 @@ msgstr "下書きを保存"
 msgid "Save draft?"
 msgstr "下書きを保存しますか？"
 
+#: src/features/editPost/EditPostComposer.tsx:284
+msgid "Save edited post"
+msgstr ""
+
 #: src/components/Lightbox/chrome/ImageMenu.tsx:142
 #: src/components/MediaPreview.tsx:237
 #: src/components/Post/Embed/ImageContextMenu.tsx:70
@@ -13461,7 +13572,7 @@ msgid "Saved Feeds"
 msgstr "保存されたフィード"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:689
+#: src/Navigation.tsx:697
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Posts"
 msgstr "保存済投稿"
@@ -13497,7 +13608,7 @@ msgstr "スキャン"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:86
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
-#: src/Navigation.tsx:397
+#: src/Navigation.tsx:405
 msgid "Scan QR code"
 msgstr "QRコードをスキャン"
 
@@ -13543,7 +13654,7 @@ msgstr "検索"
 
 #. placeholder {0}: profile.handle
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:323
+#: src/Navigation.tsx:324
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s posts"
 msgstr "@{0}の投稿を検索"
@@ -14032,7 +14143,7 @@ msgid "Sets email for password reset"
 msgstr "パスワードをリセットするためのメールアドレスを入力"
 
 #: src/features/customNav/catalog.tsx:214
-#: src/Navigation.tsx:279
+#: src/Navigation.tsx:280
 #: src/screens/Settings/NavigationBarSettings.tsx:173
 #: src/screens/Settings/Settings.tsx:116
 #: src/view/shell/Drawer.tsx:767
@@ -14098,7 +14209,7 @@ msgctxt "toast"
 msgid "Settings saved"
 msgstr "設定を保存しました"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:167
+#: src/view/com/composer/labels/LabelsBtn.tsx:191
 msgid "Sexual activity or erotic nudity."
 msgstr "性的行為または性的なヌード。"
 
@@ -14132,7 +14243,7 @@ msgstr "とにかく共有"
 
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:130
 #: src/features/postImage/PostImageScreen.tsx:325
-#: src/Navigation.tsx:337
+#: src/Navigation.tsx:338
 msgid "Share as image"
 msgstr "画像として共有"
 
@@ -14141,8 +14252,8 @@ msgstr "画像として共有"
 msgid "Share author DID"
 msgstr "著者DIDを共有"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:667
-#: src/screens/Settings/BetaFeaturesSettings.tsx:674
+#: src/screens/Settings/BetaFeaturesSettings.tsx:672
+#: src/screens/Settings/BetaFeaturesSettings.tsx:679
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:109
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:114
 msgid "Share feedback"
@@ -14253,7 +14364,7 @@ msgstr "連絡先を共有して友達を見つける"
 msgid "Share your thoughts…"
 msgstr "あなたの考えを共有…"
 
-#: src/Navigation.tsx:407
+#: src/Navigation.tsx:415
 msgid "Shared Preferences Tester"
 msgstr "Shared Preferencesのテスター"
 
@@ -14283,7 +14394,7 @@ msgstr "短縮リンクは追加できません。代わりに完全なリンク
 msgid "Show"
 msgstr "表示"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:609
+#: src/screens/Settings/BetaFeaturesSettings.tsx:614
 msgid "Show \"Like as…\" and \"Repost as…\" in the post menu for other signed-in accounts."
 msgstr ""
 
@@ -14295,15 +14406,15 @@ msgstr ""
 msgid "Show \"Mutuals\" instead of \"Following\" on profiles you mutually follow"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:570
+#: src/screens/Settings/BetaFeaturesSettings.tsx:575
 msgid "Show \"Open in PDSls\" in the post menu (developer tool for inspecting raw AT Protocol records)."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:583
+#: src/screens/Settings/BetaFeaturesSettings.tsx:588
 msgid "Show \"Open on [instance]\" in the post menu when the author is a bridged fediverse account."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:330
+#: src/screens/Settings/BetaFeaturesSettings.tsx:335
 msgid "Show a \"Likes\" tab on other users' profiles, read from their public like records. Bluesky hides these by default, so use respectfully."
 msgstr ""
 
@@ -14359,8 +14470,8 @@ msgstr "{count}件中{0}件目の項目を表示"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:285
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:295
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:782
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:784
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:800
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:802
 msgid "Show less like this"
 msgstr "このような投稿の表示を減らす"
 
@@ -14384,8 +14495,8 @@ msgstr "さらに表示"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:270
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:280
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:774
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:792
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:794
 msgid "Show more like this"
 msgstr "このような投稿の表示を増やす"
 
@@ -14420,8 +14531,8 @@ msgstr "返信を表示"
 msgid "Show replies as"
 msgstr "返信の表示方法"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:862
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:872
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:880
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:890
 msgid "Show reply for everyone"
 msgstr "返信を全員に見せる"
 
@@ -14440,11 +14551,11 @@ msgstr "フィードでリポストを表示"
 msgid "Show samples of your saved feeds in your Following feed"
 msgstr "保存されたフィードから一部の投稿をフォロー中フィードに表示する"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:596
+#: src/screens/Settings/BetaFeaturesSettings.tsx:601
 msgid "Show the hosting PDS server as a small badge on profile headers."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:303
+#: src/screens/Settings/BetaFeaturesSettings.tsx:308
 msgid "Show the update-your-app fallback for galleries with 5+ photos instead of the carousel."
 msgstr ""
 
@@ -14479,11 +14590,11 @@ msgstr "{0}の通知を表示"
 msgid "Shows how view counts work"
 msgstr "表示回数の仕組みを見る"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:631
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:645
 msgid "Shows information about when this post was created"
 msgstr "この投稿がいつ作成されたかについての情報を表示する"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:232
+#: src/screens/Settings/BetaFeaturesSettings.tsx:237
 msgid "Shows links to articles, publications and photo galleries in posts as Atmosphere cards, with recommend, subscribe and favorite buttons. Only works for links Bluesky has already loaded the details for."
 msgstr ""
 
@@ -14561,8 +14672,8 @@ msgstr "Blueskyにサインイン または 新規アカウントの登録"
 msgid "Sign in to request access to this group chat."
 msgstr "サインインしてこのグループチャットへの参加をリクエストする。"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:704
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:706
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:724
 msgid "Sign in to view post"
 msgstr "サインインして投稿を表示"
 
@@ -14805,6 +14916,7 @@ msgid "Something went wrong. Please try again in a moment."
 msgstr "問題が発生しました。しばらくしてからもう一度お試しください。"
 
 #: src/components/moderation/ReportDialog/index.tsx:326
+#: src/features/editPost/EditPostComposer.tsx:203
 msgid "Something went wrong. Please try again."
 msgstr "問題が発生しました。もう一度お試しください。"
 
@@ -14896,8 +15008,8 @@ msgstr "{displayName}とのチャットを開始"
 msgid "Start exploring here"
 msgstr "ここから探索を開始"
 
-#: src/Navigation.tsx:660
-#: src/Navigation.tsx:665
+#: src/Navigation.tsx:668
+#: src/Navigation.tsx:673
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:122
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:56
@@ -15000,7 +15112,7 @@ msgid "Story"
 msgstr "ストーリーズ"
 
 #: src/features/customNav/settingsCatalog.tsx:317
-#: src/Navigation.tsx:387
+#: src/Navigation.tsx:395
 #: src/screens/Settings/Settings.tsx:507
 msgid "Storybook"
 msgstr "ストーリーブック"
@@ -15013,7 +15125,7 @@ msgstr "Twitchで配信中ですか？Blueskyのライブステータスを設�
 msgid "Stretching cards"
 msgstr "カードの引き延ばし"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:412
+#: src/screens/Settings/BetaFeaturesSettings.tsx:417
 msgid "Strikes banner"
 msgstr ""
 
@@ -15145,8 +15257,8 @@ msgstr "おすすめのアカウント"
 msgid "Suggested for you"
 msgstr "あなたへのおすすめ"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:125
-#: src/view/com/composer/labels/LabelsBtn.tsx:130
+#: src/view/com/composer/labels/LabelsBtn.tsx:149
+#: src/view/com/composer/labels/LabelsBtn.tsx:154
 msgid "Suggestive"
 msgstr "きわどい"
 
@@ -15164,7 +15276,7 @@ msgctxt "Name of app icon variant"
 msgid "Sunset"
 msgstr "サンセット"
 
-#: src/Navigation.tsx:417
+#: src/Navigation.tsx:425
 #: src/view/screens/Support.tsx:25
 #: src/view/screens/Support.tsx:28
 msgid "Support"
@@ -15393,7 +15505,7 @@ msgstr "規約"
 #: src/components/dialogs/BirthDateSettings.tsx:181
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
-#: src/Navigation.tsx:427
+#: src/Navigation.tsx:435
 #: src/screens/Settings/AboutSettings.tsx:106
 #: src/screens/Settings/AboutSettings.tsx:109
 #: src/view/screens/TermsOfService.tsx:25
@@ -15402,16 +15514,16 @@ msgstr "規約"
 msgid "Terms of Service"
 msgstr "利用規約"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:619
-#: src/screens/Settings/BetaFeaturesSettings.tsx:620
+#: src/screens/Settings/BetaFeaturesSettings.tsx:624
+#: src/screens/Settings/BetaFeaturesSettings.tsx:625
 msgid "Test live event banner"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:468
+#: src/screens/Settings/BetaFeaturesSettings.tsx:473
 msgid "Test the Atmosphere tab with sample articles, galleries, livestreams and apps instead of real ones. Nothing is sent to Bluesky while this is on."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:377
+#: src/screens/Settings/BetaFeaturesSettings.tsx:382
 msgid "Test the moderation inbox with sample reports and notices instead of your real ones. Nothing is sent to Bluesky while this is on."
 msgstr ""
 
@@ -15610,6 +15722,10 @@ msgstr "メンバーの上限に達しました。"
 msgid "The moderation service is temporarily unavailable. Please try again later."
 msgstr "モデレーションサービスが一時的に利用できません。後でもう一度お試しください。"
 
+#: src/screens/Post/PostEditHistory.tsx:66
+msgid "The post may have been deleted."
+msgstr ""
+
 #: src/view/com/composer/select-language/SuggestedLanguage.tsx:403
 msgid "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
 msgstr "返信した投稿は、作成者によって {suggestedLanguageName}で書かれていると設定されています。<0>{suggestedLanguageName}</0>で返信しますか？"
@@ -15667,6 +15783,10 @@ msgstr "サポートフォームは移動しました。サポートが必要な
 #: src/view/screens/TermsOfService.tsx:29
 msgid "The Terms of Service have been moved to"
 msgstr "サービス規約は移動しました"
+
+#: src/features/editPost/EditPostComposer.tsx:421
+msgid "The time for making edits has ended."
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:816
 msgid "The two lines above should touch."
@@ -15769,9 +15889,9 @@ msgid "There was an issue updating your feeds, please check your internet connec
 msgstr "フィードの更新中に問題が発生したので、インターネットへの接続を確認の上、もう一度試してください。"
 
 #. placeholder {0}: e.toString()
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:439
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:462
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:482
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:447
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:470
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:490
 #: src/screens/Messages/ConversationSettings/Member.tsx:71
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:114
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:127
@@ -16145,9 +16265,13 @@ msgstr "このユーザーはあなたをブロックしています"
 msgid "This post can’t be shared as an image."
 msgstr "この投稿は画像として共有できません。"
 
+#: src/features/editPost/EditPostComposer.tsx:193
+msgid "This post changed since you started editing it. Close the editor and try again."
+msgstr ""
+
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:671
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:685
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
 msgstr "<0>{0}</0>に投稿されたと表示されていますが、Blueskyに初めて登場したのは<1>{1}</1>です。"
 
@@ -16163,7 +16287,7 @@ msgstr "この投稿はログイン中のユーザーにのみ表示されます
 msgid "This post was deleted by its author"
 msgstr "この投稿は投稿者によって削除されました"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1022
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1040
 msgid "This post will be hidden from feeds and threads. This cannot be undone."
 msgstr "この投稿はフィードとスレッドから非表示になります。元に戻すことはできません。"
 
@@ -16180,7 +16304,7 @@ msgstr "このプロフィールはログイン中のユーザーにのみ表示
 msgid "This profile is only visible to logged-in users. It won't be visible to people who aren't signed in."
 msgstr "この投稿はサインインしているユーザーにのみ表示されます。サインインしていないユーザーには表示されません。"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1059
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1077
 msgid "This reply will be sorted into a hidden section at the bottom of your thread and will mute notifications for subsequent replies - both for yourself and others."
 msgstr "この返信はスレッドの一番下にある非表示のセクションに移動され、その後のあなたや他のユーザー宛の返信の通知をミュートします。"
 
@@ -16288,7 +16412,7 @@ msgstr "あなたのBlueskyアカウント <0>{currentHandle}</0>と関連する
 msgid "This will remove @{0} from the quick access list."
 msgstr "クイックアクセスのリストから@{0}を削除します。"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1052
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1070
 msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
 msgstr "これによってあなたの投稿が全員に見える引用投稿からは削除され、プレースホルダーに置き換えられます。"
 
@@ -16312,7 +16436,7 @@ msgstr "スレッドの設定"
 msgid "Threaded"
 msgstr "スレッド"
 
-#: src/Navigation.tsx:460
+#: src/Navigation.tsx:468
 msgid "Threads Preferences"
 msgstr "スレッドの設定"
 
@@ -16323,6 +16447,11 @@ msgstr "脅迫または扇動"
 #: src/components/Gallery/Storybook.tsx:726
 msgid "Three"
 msgstr "3"
+
+#. placeholder {0}: formatTimeRemaining( timeRemaining, )
+#: src/features/editPost/EditPostComposer.tsx:271
+msgid "Time left to edit: {0}"
+msgstr ""
 
 #. placeholder {0}: Number(time) || 0
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/TimeIndicator.tsx:34
@@ -16417,7 +16546,7 @@ msgstr "トップ"
 msgid "Top replies first"
 msgstr "トップの返信を最初に"
 
-#: src/Navigation.tsx:603
+#: src/Navigation.tsx:611
 msgid "Topic"
 msgstr "トピック"
 
@@ -16425,8 +16554,8 @@ msgstr "トピック"
 #: src/components/dms/MessageContextMenu.tsx:193
 #: src/components/Post/Translated/index.tsx:147
 #: src/components/Post/Translated/index.tsx:154
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:671
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:689
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:695
 msgid "Translate"
 msgstr "翻訳"
 
@@ -16438,8 +16567,8 @@ msgstr "翻訳"
 msgid "Translating"
 msgstr "翻訳中"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:654
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:672
 msgid "Translating…"
 msgstr "翻訳中…"
 
@@ -16539,7 +16668,7 @@ msgstr "Google翻訳を試す"
 msgid "Try it"
 msgstr "試してみる"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:509
+#: src/screens/Settings/BetaFeaturesSettings.tsx:514
 msgid "Turn on the Atmosphere tab under Upstream previews to open it."
 msgstr ""
 
@@ -16798,8 +16927,8 @@ msgstr "ミュートを解除"
 msgid "Unmute {0}"
 msgstr "{0} のミュートを解除"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:927
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:933
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:951
 #: src/view/com/profile/ProfileMenu.tsx:481
 #: src/view/com/profile/ProfileMenu.tsx:487
 msgid "Unmute account"
@@ -16818,8 +16947,8 @@ msgstr "リストのミュートを解除"
 msgid "Unmute this group chat"
 msgstr "このグループチャットのミュートを解除"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:837
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:840
 msgid "Unmute thread"
 msgstr "スレッドのミュートを解除"
 
@@ -16844,8 +16973,8 @@ msgstr "フィードのピン留めを外す"
 msgid "Unpin from home"
 msgstr "ホームからピン留めを解除"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
 msgid "Unpin from profile"
 msgstr "プロフィールから固定を解除"
 
@@ -16981,12 +17110,12 @@ msgstr "位置情報を更新"
 msgid "Updated"
 msgstr "更新済み"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:362
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:370
 msgctxt "toast"
 msgid "Updating quote attachment failed"
 msgstr "引用の添付の更新に失敗しました"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:411
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:419
 msgctxt "toast"
 msgid "Updating reply visibility failed"
 msgstr "返信の表示設定の更新に失敗しました"
@@ -17022,13 +17151,13 @@ msgstr "ライブラリーからアップロード"
 msgid "Uploading GIF..."
 msgstr "GIFをアップロード中…"
 
-#: src/lib/api/index.ts:337
-#: src/lib/api/index.ts:364
+#: src/lib/api/index.ts:341
+#: src/lib/api/index.ts:368
 msgid "Uploading images..."
 msgstr "画像をアップロード中…"
 
-#: src/lib/api/index.ts:437
-#: src/lib/api/index.ts:461
+#: src/lib/api/index.ts:441
+#: src/lib/api/index.ts:465
 msgid "Uploading link thumbnail..."
 msgstr "リンクのサムネイルをアップロード中…"
 
@@ -17036,7 +17165,7 @@ msgstr "リンクのサムネイルをアップロード中…"
 msgid "Uploading video..."
 msgstr "ビデオをアップロード中…"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:519
+#: src/screens/Settings/BetaFeaturesSettings.tsx:524
 msgid "Upstream previews"
 msgstr ""
 
@@ -17071,10 +17200,10 @@ msgstr "おすすめを使う"
 msgid "Use rectangular buttons instead of pill-shaped"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:386
-#: src/screens/Settings/BetaFeaturesSettings.tsx:387
-#: src/screens/Settings/BetaFeaturesSettings.tsx:477
-#: src/screens/Settings/BetaFeaturesSettings.tsx:478
+#: src/screens/Settings/BetaFeaturesSettings.tsx:391
+#: src/screens/Settings/BetaFeaturesSettings.tsx:392
+#: src/screens/Settings/BetaFeaturesSettings.tsx:482
+#: src/screens/Settings/BetaFeaturesSettings.tsx:483
 msgid "Use sample data"
 msgstr ""
 
@@ -17090,7 +17219,7 @@ msgstr ""
 msgid "Use square buttons"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:316
+#: src/screens/Settings/BetaFeaturesSettings.tsx:321
 msgid "Use the legacy \"Find friends from contacts\" instead of \"Find and invite friends\"."
 msgstr ""
 
@@ -17217,7 +17346,7 @@ msgstr "認証に失敗しました。再度試してください。"
 msgid "Verification settings"
 msgstr "認証設定"
 
-#: src/Navigation.tsx:272
+#: src/Navigation.tsx:273
 #: src/screens/Moderation/VerificationSettings.tsx:34
 msgid "Verification Settings"
 msgstr "認証設定"
@@ -17331,7 +17460,7 @@ msgstr "ビデオ"
 msgid "Video failed to process"
 msgstr "ビデオの処理に失敗"
 
-#: src/Navigation.tsx:681
+#: src/Navigation.tsx:689
 msgid "Video Feed"
 msgstr "ビデオフィード"
 
@@ -17582,8 +17711,8 @@ msgstr "投稿を表示"
 #: src/components/ProfileHoverCard/index.web.tsx:546
 #: src/screens/Atmosphere/components/AppCard/index.tsx:96
 #: src/view/com/posts/PostFeedErrorMessage.tsx:181
-#: src/view/com/util/PostMeta.tsx:93
-#: src/view/com/util/PostMeta.tsx:121
+#: src/view/com/util/PostMeta.tsx:96
+#: src/view/com/util/PostMeta.tsx:124
 msgid "View profile"
 msgstr "プロフィールを表示"
 
@@ -17752,6 +17881,10 @@ msgstr "このカスタムフィードを提供しているサービスに接続
 #: src/view/com/feeds/MissingFeed.tsx:147
 msgid "We could not find this list. It was probably deleted."
 msgstr "このリストを見つけることができませんでした。おそらく削除されています。"
+
+#: src/features/editPost/EditPostComposer.tsx:198
+msgid "We couldn’t confirm your edit went through. Refresh in a moment to check whether it saved."
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:344
 msgid "We couldn't find an account with that username. Please check that you've typed it correctly, or <0>set your hosting provider manually</0>."
@@ -18046,7 +18179,7 @@ msgstr "Atmosphereとは？"
 msgid "What you reported"
 msgstr "報告した内容"
 
-#: src/Navigation.tsx:402
+#: src/Navigation.tsx:410
 #: src/screens/Settings/AboutSettings.tsx:97
 #: src/screens/Settings/AboutSettings.tsx:101
 msgid "What's new"
@@ -18061,6 +18194,7 @@ msgstr ""
 msgid "what’s up"
 msgstr "what's up"
 
+#: src/features/editPost/EditPostComposer.tsx:318
 #: src/lib/hooks/useUpdateWidgets.ts:70
 #: src/view/com/auth/SplashScreen.web.tsx:98
 #: src/view/com/composer/Composer.tsx:1683
@@ -18177,7 +18311,7 @@ msgstr "幅が広い/狭い"
 msgid "Wide card"
 msgstr "幅が広いカード"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:551
+#: src/screens/Settings/BetaFeaturesSettings.tsx:556
 msgid "Witchsky"
 msgstr ""
 
@@ -18254,11 +18388,11 @@ msgstr "はい、アカウントを削除します"
 msgid "Yes, delete this Starter Pack"
 msgstr "はい、このスターターパックを削除します"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1054
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1072
 msgid "Yes, detach"
 msgstr "はい、切り離します"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1061
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1079
 msgid "Yes, hide"
 msgstr "はい、非表示にします"
 
@@ -18713,11 +18847,11 @@ msgstr "このスターターパックにはもう表示されなくなります
 msgid "You will no longer receive notifications for {0}"
 msgstr "{0}の通知を受信しなくなります"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:261
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:269
 msgid "You will no longer receive notifications for this thread"
 msgstr "これ以降、このスレッドに関する通知を受け取ることはできなくなります"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:252
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:260
 msgid "You will now receive notifications for this thread"
 msgstr "これ以降、このスレッドに関する通知を受け取ることができます"
 
@@ -19056,7 +19190,7 @@ msgid "Your hosting provider is detected automatically from the username you ent
 msgstr "入力したユーザー名から、ホスティングプロバイダーが自動的に検出されました。"
 
 #: src/features/customNav/settingsCatalog.tsx:243
-#: src/Navigation.tsx:575
+#: src/Navigation.tsx:583
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
 #: src/screens/Settings/ContentAndMediaSettings.tsx:103
 #: src/screens/Settings/ContentAndMediaSettings.tsx:106
@@ -19097,6 +19231,10 @@ msgstr "パスワードは 8 文字以上である必要があります。"
 msgid "Your post"
 msgstr "あなたの投稿"
 
+#: src/features/editPost/EditPostComposer.tsx:187
+msgid "Your post was edited"
+msgstr ""
+
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
 msgid "Your post was removed"
@@ -19110,8 +19248,12 @@ msgstr "投稿が復元されました"
 msgid "Your post was sent"
 msgstr "投稿が送信されました"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1014
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1032
 msgid "Your post will be deleted and its text reopened in the composer. Images and videos won't be re-attached."
+msgstr ""
+
+#: src/features/editPost/EditPostComposer.tsx:402
+msgid "Your post will stay as it was."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1293
@@ -19147,7 +19289,7 @@ msgstr "おすすめはBlueskyではなく、あなたのアカウントに保�
 msgid "Your reply was sent"
 msgstr "返信が送信されました"
 
-#: src/Navigation.tsx:238
+#: src/Navigation.tsx:239
 #: src/screens/ModerationInbox/Report.tsx:113
 msgid "Your report"
 msgstr "あなたの報告"

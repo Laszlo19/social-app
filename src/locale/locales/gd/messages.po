@@ -720,6 +720,10 @@ msgstr ""
 msgid "{date} at {time}"
 msgstr ""
 
+#: src/features/editPost/EditPostMenuItem.tsx:66
+msgid "{daysLeft, plural, one {You can edit posts in # day} other {You can edit posts in # days}}"
+msgstr ""
+
 #: src/screens/ModerationInbox/Notice.tsx:411
 msgid "{detailsLength} of {MAX_REPORT_REASON_GRAPHEME_LENGTH} characters used"
 msgstr ""
@@ -863,6 +867,7 @@ msgstr ""
 
 #. Accessibility label for a like count on a card.
 #: src/screens/Atmosphere/activity/components/CardStats.tsx:31
+#: src/screens/Post/PostEditHistory.tsx:253
 msgid "{likeCount, plural, one {# like} other {# likes}}"
 msgstr ""
 
@@ -878,7 +883,7 @@ msgstr ""
 msgid "{MAX_DISPLAY_NAME, plural, other {Name is too long. The maximum number of characters is #.}}"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:401
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:409
 msgid "{MAX_HIDDEN_REPLIES, plural, other {You can hide a maximum of # replies.}}"
 msgstr "{MAX_HIDDEN_REPLIES, plural, one {’S urrainn dhut suas ri # fhreagairt a chur am falach.} two {’S urrainn dhut suas ri # fhreagairt a chur am falach.} few {’S urrainn dhut suas ri # freagairtean a chur am falach.}other {’S urrainn dhut suas ri # freagairt a chur am falach.}}"
 
@@ -1084,6 +1089,14 @@ msgstr ""
 
 #: src/components/dms/MessageItem.tsx:823
 msgid "{replierDisplayName} replied to you"
+msgstr ""
+
+#: src/screens/Post/PostEditHistory.tsx:241
+msgid "{replyCount, plural, one {# reply} other {# replies}}"
+msgstr ""
+
+#: src/screens/Post/PostEditHistory.tsx:247
+msgid "{repostCount, plural, one {# repost} other {# reposts}}"
 msgstr ""
 
 #. The number of requests to join a group chat.
@@ -1296,21 +1309,21 @@ msgstr "{1, plural, one {a’ leantainn} two {a’ leantainn} few {a’ leantain
 #. Quote count display, the <0> tags enclose the number of quotes in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.quoteCount)
 #. placeholder {1}: post.quoteCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:452
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:455
 msgid "<0>{0}</0> {1, plural, one {quote} other {quotes}}"
 msgstr "<0>{0}</0> {1, plural, one {luaidh} two {luaidh} few {luaidhean} other {luaidh}}"
 
 #. Repost count display, the <0> tags enclose the number of reposts in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.repostCount)
 #. placeholder {1}: post.repostCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:431
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:434
 msgid "<0>{0}</0> {1, plural, one {repost} other {reposts}}"
 msgstr "<0>{0}</0> {1, plural, one {air ath-phostadh} two {air ath-phostadh} few {air ath-phostadh} other {air ath-phostadh}}"
 
 #. Save count display, the <0> tags enclose the number of saves in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.bookmarkCount)
 #. placeholder {1}: post.bookmarkCount
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:471
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:474
 msgid "<0>{0}</0> {1, plural, one {save} other {saves}}"
 msgstr "<0>{0}</0> {1, plural, one {air a shàbhaladh} two {air a shàbhaladh} few {air a shàbhaladh} other {air a shàbhaladh}}"
 
@@ -1505,7 +1518,7 @@ msgid "A small kawaii scene with no ratio on record"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:302
-#: src/Navigation.tsx:583
+#: src/Navigation.tsx:591
 #: src/screens/Settings/AboutSettings.tsx:89
 #: src/screens/Settings/Settings.tsx:300
 #: src/screens/Settings/Settings.tsx:303
@@ -1563,12 +1576,12 @@ msgstr ""
 msgid "Accessibility"
 msgstr "So-ruigsinneachd"
 
-#: src/Navigation.tsx:474
+#: src/Navigation.tsx:482
 msgid "Accessibility Settings"
 msgstr "Roghainnean na so-ruigsinneachd"
 
 #: src/features/customNav/settingsCatalog.tsx:80
-#: src/Navigation.tsx:506
+#: src/Navigation.tsx:514
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:22
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:23
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:74
@@ -1582,7 +1595,7 @@ msgstr "Cunntas"
 msgid "Account {authorName}"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:434
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:442
 #: src/screens/Messages/components/RequestButtons.tsx:104
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:122
 #: src/view/com/profile/ProfileMenu.tsx:219
@@ -1616,7 +1629,7 @@ msgctxt "moderation-inbox-setting"
 msgid "Account labeling notifications"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:477
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:485
 #: src/view/com/profile/ProfileMenu.tsx:155
 msgctxt "toast"
 msgid "Account muted"
@@ -1643,7 +1656,7 @@ msgstr "Chaidh an cunntas a thoirt air falbh on ghrad-inntrigeadh"
 msgid "Account restored"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:406
+#: src/screens/Settings/BetaFeaturesSettings.tsx:411
 msgid "Account standing banner"
 msgstr ""
 
@@ -1692,7 +1705,7 @@ msgstr "Chan eil thu a’ leantainn a’ chunntais tuilleadh"
 msgid "Account unknown"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:457
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:465
 #: src/view/com/profile/ProfileMenu.tsx:142
 msgctxt "toast"
 msgid "Account unmuted"
@@ -1718,7 +1731,7 @@ msgstr ""
 msgid "Active index {0} (from {1}), {2} user navigation events"
 msgstr ""
 
-#: src/Navigation.tsx:213
+#: src/Navigation.tsx:214
 #: src/screens/Atmosphere/ActivityList/index.tsx:55
 #: src/screens/Atmosphere/index.tsx:53
 msgid "Activity"
@@ -1731,7 +1744,7 @@ msgid "Activity from others"
 msgstr "Gnìomhachd o dhaoine eile"
 
 #: src/features/customNav/settingsCatalog.tsx:188
-#: src/Navigation.tsx:559
+#: src/Navigation.tsx:567
 msgid "Activity notifications"
 msgstr ""
 
@@ -1758,8 +1771,8 @@ msgstr ""
 msgid "Add {label} to the bar"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:98
-#: src/view/com/composer/labels/LabelsBtn.tsx:103
+#: src/view/com/composer/labels/LabelsBtn.tsx:113
+#: src/view/com/composer/labels/LabelsBtn.tsx:118
 msgid "Add a content warning"
 msgstr "Cuir ris rabhadh mun t-susbaint"
 
@@ -1783,6 +1796,7 @@ msgstr "Cuir cleachdaiche ris an liosta seo"
 msgid "Add account"
 msgstr "Cuir cunntas ris"
 
+#: src/features/editPost/EditPostComposer.tsx:523
 #: src/view/com/composer/GifAltText.tsx:84
 #: src/view/com/composer/GifAltText.tsx:167
 #: src/view/com/composer/GifAltText.tsx:237
@@ -1991,6 +2005,10 @@ msgstr "Mion-fhiosrachadh a bharrachd (1,000 caractar air a’ char as motha)"
 msgid "Additional details (limit 300 characters)"
 msgstr "Fiosrachadh a bharrachd (300 caractar air a’ char as motha)"
 
+#: src/screens/Settings/BetaFeaturesSettings.tsx:232
+msgid "Adds “Edit post” to the menu on your own posts for five minutes after posting, once per post. Your account must be at least a week old. Edited posts show “Edited” and their earlier version."
+msgstr ""
+
 #: src/screens/Settings/BetaFeaturesSettings.tsx:227
 msgid "Adds “Share as image” to the share menu, which turns a post into a picture you can save or post to an Instagram Story. Android and iOS only."
 msgstr ""
@@ -2004,7 +2022,7 @@ msgstr ""
 msgid "Admin"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:150
+#: src/view/com/composer/labels/LabelsBtn.tsx:174
 msgid "Adult"
 msgstr "Inbheach"
 
@@ -2015,7 +2033,7 @@ msgstr "Susbaint inbheach"
 #: src/components/moderation/ContentHider.tsx:118
 #: src/lib/moderation/useGlobalLabelStrings.ts:29
 #: src/lib/moderation/useModerationCauseDescription.ts:146
-#: src/view/com/composer/labels/LabelsBtn.tsx:116
+#: src/view/com/composer/labels/LabelsBtn.tsx:139
 msgid "Adult Content"
 msgstr "Susbaint inbheach"
 
@@ -2027,8 +2045,8 @@ msgstr "Chan urrainn dhut susbaint inbheach a chur an comas ach air an lìon aig
 msgid "Adult content is disabled."
 msgstr "Tha an t-susbaint inbheach à comas."
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:119
-#: src/view/com/composer/labels/LabelsBtn.tsx:177
+#: src/view/com/composer/labels/LabelsBtn.tsx:142
+#: src/view/com/composer/labels/LabelsBtn.tsx:201
 msgid "Adult Content labels"
 msgstr "Leubailean susbaint inbheach"
 
@@ -2191,6 +2209,7 @@ msgstr "Air clàradh a-steach mar @{0} mu thràth"
 #: src/components/images/AutoSizedImage.tsx:218
 #: src/components/images/Gallery/index.tsx:443
 #: src/components/images/ImageLayoutGridItem.tsx:138
+#: src/features/editPost/EditPostComposer.tsx:533
 #: src/view/com/composer/GifAltText.tsx:108
 #: src/view/com/composer/photos/Gallery.tsx:213
 msgid "ALT"
@@ -2215,17 +2234,21 @@ msgstr "Roghainn teacsa"
 msgid "Alt text describes images for blind and low-vision users, and helps give context to everyone."
 msgstr "Mìnichidh roghainn teacsa na tha san dealbh do dhaoine a tha dall no air beag-lèirsinn is bheir e co-theacsa dhan a h-uile duine."
 
+#: src/screens/Post/PostEditHistory.tsx:184
+msgid "ALT text edited"
+msgstr ""
+
 #. placeholder {0}: i18n.number(MAX_ALT_TEXT)
 #: src/view/com/composer/GifAltText.tsx:205
 #: src/view/com/composer/photos/ImageAltTextDialog.tsx:139
 msgid "Alt text will be truncated. {MAX_ALT_TEXT, plural, other {Limit: {0} characters.}}"
 msgstr "Thèid an roghainn teacsa a bhuntachadh. Chan eil barrachd air {MAX_ALT_TEXT, plural, one {{0} charactar} two {{0} charactar} few {{0} charactaran} other {{0} caractar}} ceadaichte."
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:345
+#: src/screens/Settings/BetaFeaturesSettings.tsx:350
 msgid "Always use the Japan custom logo, regardless of your location. Takes precedence over the kawaii logo."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:359
+#: src/screens/Settings/BetaFeaturesSettings.tsx:364
 msgid "Always use the kawaii logo, regardless of kawaii mode."
 msgstr ""
 
@@ -2408,6 +2431,7 @@ msgstr ""
 msgid "Anyone"
 msgstr "Duine sam bith"
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:38
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
 msgid "Anyone can interact"
 msgstr "Faodaidh duine sam bith eadar-ghabhail a dhèanamh"
@@ -2441,7 +2465,7 @@ msgid "Anyone who has it will no longer be able to join or request to join. You 
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:265
-#: src/Navigation.tsx:591
+#: src/Navigation.tsx:599
 #: src/screens/Settings/AppIconSettings/index.tsx:65
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:19
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:24
@@ -2480,7 +2504,7 @@ msgstr "Feumaidh co-dhiù 4 caractaran bhith ann am facal-faire na h-aplacaid"
 msgid "App passwords"
 msgstr "Faclan-faire nan aplacaidean"
 
-#: src/Navigation.tsx:442
+#: src/Navigation.tsx:450
 #: src/screens/Settings/AppPasswords.tsx:52
 msgid "App Passwords"
 msgstr "Faclan-faire nan aplacaidean"
@@ -2562,7 +2586,7 @@ msgid "Appeal under review"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:258
-#: src/Navigation.tsx:482
+#: src/Navigation.tsx:490
 #: src/screens/Settings/AppearanceSettings.tsx:91
 #: src/screens/Settings/Settings.tsx:262
 #: src/screens/Settings/Settings.tsx:265
@@ -2591,17 +2615,17 @@ msgstr ""
 msgid "Apps"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:637
+#: src/screens/Settings/BetaFeaturesSettings.tsx:642
 msgid "AppView DID override"
 msgstr ""
 
 #. placeholder {0}: niceDate(i18n, createdAt, 'medium')
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:659
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:673
 msgid "Archived from {0}"
 msgstr "Air a thasglannachadh ann an {0}"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:630
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:668
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:644
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:682
 msgid "Archived post"
 msgstr "Post tasglannaichte"
 
@@ -2705,7 +2729,7 @@ msgstr ""
 msgid "Article: {0}"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:163
+#: src/view/com/composer/labels/LabelsBtn.tsx:187
 msgid "Artistic or non-erotic nudity."
 msgstr "Lomnochd ealanta no neo-earotaigeach."
 
@@ -2719,8 +2743,8 @@ msgstr ""
 msgid "Ask apps to hide my posts from algorithmic recommendations"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:796
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:798
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:814
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:816
 msgid "Assign topic for algo"
 msgstr "Iomruin cuspair dhan algairim"
 
@@ -2732,19 +2756,19 @@ msgstr "Co-dhiù 8 caractaran"
 msgid "AT Protocol FAQ"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:413
+#: src/screens/Settings/BetaFeaturesSettings.tsx:418
 msgid "At-risk banner"
 msgstr ""
 
 #: src/features/customNav/catalog.tsx:230
-#: src/Navigation.tsx:208
+#: src/Navigation.tsx:209
 #: src/screens/Atmosphere/index.tsx:81
-#: src/screens/Settings/BetaFeaturesSettings.tsx:460
+#: src/screens/Settings/BetaFeaturesSettings.tsx:465
 #: src/view/shell/Drawer.tsx:649
 msgid "Atmosphere"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:231
+#: src/screens/Settings/BetaFeaturesSettings.tsx:236
 msgid "Atmosphere cards in posts"
 msgstr ""
 
@@ -2782,7 +2806,7 @@ msgstr ""
 msgid "Automation label"
 msgstr ""
 
-#: src/Navigation.tsx:522
+#: src/Navigation.tsx:530
 #: src/screens/Settings/AutomationLabelSettings.tsx:104
 msgid "Automation Label"
 msgstr ""
@@ -2949,8 +2973,8 @@ msgid "Beta Feature"
 msgstr "Gleus beta"
 
 #: src/features/customNav/settingsCatalog.tsx:295
-#: src/Navigation.tsx:514
-#: src/screens/Settings/BetaFeaturesSettings.tsx:245
+#: src/Navigation.tsx:522
+#: src/screens/Settings/BetaFeaturesSettings.tsx:250
 #: src/screens/Settings/Settings.tsx:284
 #: src/screens/Settings/Settings.tsx:287
 msgid "Beta features"
@@ -2962,12 +2986,12 @@ msgstr ""
 msgid "Beta features enabled"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:282
+#: src/screens/Settings/BetaFeaturesSettings.tsx:287
 msgctxt "web"
 msgid "Beta features may be unstable. Some changes may require reloading the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:287
+#: src/screens/Settings/BetaFeaturesSettings.tsx:292
 msgctxt "native"
 msgid "Beta features may be unstable. Some changes may require restarting the app. Some beta features may not work properly with ad blockers or VPNs enabled."
 msgstr ""
@@ -2999,8 +3023,8 @@ msgstr ""
 
 #: src/components/dms/ConvoMenu.tsx:284
 #: src/components/dms/ConvoMenu.tsx:288
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:947
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:963
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:965
 #: src/screens/Messages/components/RequestButtons.tsx:154
 #: src/screens/Messages/components/RequestButtons.tsx:156
 #: src/view/com/profile/ProfileMenu.tsx:506
@@ -3061,7 +3085,7 @@ msgstr "Bac an cleachdaiche agus/no sguab an còmhradh seo às"
 msgid "Block user and/or leave this conversation"
 msgstr ""
 
-#: src/components/Post/Embed/index.tsx:281
+#: src/components/Post/Embed/index.tsx:282
 #: src/features/postImage/components/StoryImage.tsx:1193
 msgid "Blocked"
 msgstr "Bacte"
@@ -3071,7 +3095,7 @@ msgstr "Bacte"
 msgid "Blocked accounts"
 msgstr "Cunntasan air am bacadh"
 
-#: src/Navigation.tsx:258
+#: src/Navigation.tsx:259
 #: src/view/screens/ModerationBlockedAccounts.tsx:94
 msgid "Blocked Accounts"
 msgstr "Cunntasan air am bacadh"
@@ -3115,7 +3139,7 @@ msgstr ""
 msgid "Bluesky"
 msgstr "Bluesky"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:684
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:698
 msgid "Bluesky cannot confirm the authenticity of the claimed date."
 msgstr "Chan urrainn dha Bluesky dearbhadh gu bheil an ceann-là a thathar a’ cumail a-mach fìor."
 
@@ -3215,8 +3239,8 @@ msgstr ""
 msgid "Breaking site rules"
 msgstr "A’ briseadh riaghailtean na làraich"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:580
-#: src/screens/Settings/BetaFeaturesSettings.tsx:581
+#: src/screens/Settings/BetaFeaturesSettings.tsx:585
+#: src/screens/Settings/BetaFeaturesSettings.tsx:586
 msgid "Bridged fediverse links"
 msgstr ""
 
@@ -3416,6 +3440,8 @@ msgstr ""
 #: src/components/Prompt.tsx:154
 #: src/components/SendErrorReportDialog.tsx:98
 #: src/components/SendErrorReportDialog.tsx:102
+#: src/features/editPost/EditPostComposer.tsx:247
+#: src/features/editPost/EditPostComposer.tsx:258
 #: src/features/liveNow/components/GoLiveDialog.tsx:258
 #: src/features/liveNow/components/GoLiveDialog.tsx:264
 #: src/features/profileLinks/components/LinkFormDialog.tsx:273
@@ -3480,7 +3506,7 @@ msgstr ""
 #: src/components/PostControls/index.tsx:130
 #: src/components/PostControls/index.tsx:154
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:69
-#: src/state/shell/composer/index.tsx:134
+#: src/state/shell/composer/index.tsx:139
 #: src/view/com/composer/Composer.tsx:409
 msgid "Cannot interact with a blocked user"
 msgstr "Chan urrainn dhut eadar-ghabhail a dhèanamh le cleachdaiche a bhac thu"
@@ -3635,7 +3661,7 @@ msgstr ""
 
 #: src/features/customNav/catalog.tsx:155
 #: src/lib/hooks/useNotificationHandler.ts:157
-#: src/Navigation.tsx:609
+#: src/Navigation.tsx:617
 #: src/view/shell/Drawer.tsx:593
 msgid "Chat"
 msgstr "Cabadaich"
@@ -3693,7 +3719,7 @@ msgstr ""
 msgid "Chat recipient is not followed by the sender."
 msgstr ""
 
-#: src/Navigation.tsx:629
+#: src/Navigation.tsx:637
 msgid "Chat request inbox"
 msgstr "Bogsa a-steach nan iarrtasan cabadaich"
 
@@ -3703,7 +3729,7 @@ msgid "Chat requests"
 msgstr "Iarrtasan cabadaich"
 
 #: src/components/dms/ConvoMenu.tsx:88
-#: src/Navigation.tsx:624
+#: src/Navigation.tsx:632
 #: src/screens/Messages/ChatList.tsx:97
 #: src/screens/Messages/ChatList.tsx:101
 #: src/screens/Messages/ChatList.tsx:671
@@ -4083,6 +4109,10 @@ msgstr "Dùinidh seo caismeachd mu ùrachadh an fhacail-fhaire"
 msgid "Closes post composer and discards post draft"
 msgstr "Dùinidh seo an uinneag sgrìobhaidh is tilgidh e air falbh dreachd a’ phuist"
 
+#: src/features/editPost/EditPostComposer.tsx:256
+msgid "Closes the editor and discards your changes"
+msgstr ""
+
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
 msgid "Collapse list of users"
@@ -4118,7 +4148,7 @@ msgid "Communication sent"
 msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
-#: src/Navigation.tsx:432
+#: src/Navigation.tsx:440
 #: src/view/screens/CommunityGuidelines.tsx:28
 msgid "Community Guidelines"
 msgstr "Treòrachadh na coimhearsnachd"
@@ -4246,7 +4276,7 @@ msgstr "Susbaint ⁊ meadhanan"
 msgid "Content and media"
 msgstr "Susbaint is meadhanan"
 
-#: src/Navigation.tsx:567
+#: src/Navigation.tsx:575
 msgid "Content and Media"
 msgstr "Susbaint is meadhanan"
 
@@ -4303,7 +4333,7 @@ msgstr ""
 msgid "Content Warning"
 msgstr "Rabhadh susbainte"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:58
+#: src/view/com/composer/labels/LabelsBtn.tsx:64
 msgid "Content warnings"
 msgstr "Rabhaidhean susbainte"
 
@@ -4400,7 +4430,7 @@ msgstr ""
 #: src/components/dms/ChatInvite/Root.tsx:100
 #: src/components/dms/MessageContextMenu.tsx:96
 #: src/components/PostControls/DiscoverDebug.tsx:36
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:288
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:296
 #: src/components/ShareDialog/ShareSheet.tsx:123
 #: src/lib/sharing.ts:42
 #: src/lib/sharing.ts:74
@@ -4524,8 +4554,8 @@ msgstr "Dèan lethbhreac de theacsa na teachdaireachd"
 msgid "Copy post at:// URI"
 msgstr "Dèan lethbhreac dhen phost aig:// URI"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:685
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:687
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:703
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:705
 msgid "Copy post text"
 msgstr "Dèan lethbhreac de theacsa a’ phuist"
 
@@ -4543,7 +4573,7 @@ msgstr "Dèan lethbhreac dhen reacord TXT"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
-#: src/Navigation.tsx:437
+#: src/Navigation.tsx:445
 #: src/view/screens/CopyrightPolicy.tsx:25
 msgid "Copyright Policy"
 msgstr "Poileasaidh na còrach-lethbhreac"
@@ -4727,7 +4757,7 @@ msgid "Country code"
 msgstr "Còd na dùthcha"
 
 #: src/features/customNav/settingsCatalog.tsx:227
-#: src/Navigation.tsx:498
+#: src/Navigation.tsx:506
 #: src/screens/Settings/ContentAndMediaSettings.tsx:87
 #: src/screens/Settings/ContentAndMediaSettings.tsx:90
 #: src/screens/Settings/CountsMetricsSettings.tsx:45
@@ -4767,7 +4797,7 @@ msgstr ""
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:206
 #: src/components/StarterPack/ProfileStarterPacks.tsx:315
-#: src/Navigation.tsx:670
+#: src/Navigation.tsx:678
 #: src/view/screens/Profile.tsx:631
 #: src/view/screens/Profile.tsx:632
 msgid "Create a Starter Pack"
@@ -4895,7 +4925,7 @@ msgstr ""
 msgid "Culture"
 msgstr "Cultar"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:681
+#: src/screens/Settings/BetaFeaturesSettings.tsx:686
 msgid "Current beta features"
 msgstr ""
 
@@ -4916,7 +4946,7 @@ msgstr ""
 msgid "Custom"
 msgstr "Gnàthaichte"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:633
+#: src/screens/Settings/BetaFeaturesSettings.tsx:638
 msgid "Custom AppView DID"
 msgstr ""
 
@@ -4998,7 +5028,7 @@ msgid "Default icons"
 msgstr "Na h-ìomhaigheagan bunaiteach"
 
 #: src/components/dms/MessageOverlays.tsx:184
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1008
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1026
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:331
 #: src/screens/Settings/AppPasswords.tsx:214
 #: src/screens/StarterPack/StarterPackScreen.tsx:632
@@ -5017,13 +5047,13 @@ msgstr "Sguab às an cunntas"
 msgid "Delete account \"{currentHandle}\""
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:985
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:987
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1016
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1003
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1034
 msgid "Delete and redraft"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1013
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1031
 msgid "Delete and redraft?"
 msgstr ""
 
@@ -5078,8 +5108,8 @@ msgstr "Sguab an teachdaireachd às dhomh-sa"
 msgid "Delete my account"
 msgstr "Sguab an cunntas agam às"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:992
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:994
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1010
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1012
 #: src/view/com/composer/Composer.tsx:1794
 msgid "Delete post"
 msgstr "Sguab às am post"
@@ -5097,11 +5127,11 @@ msgstr ""
 msgid "Delete this list?"
 msgstr "A bheil thu airson an liosta seo a sguabadh às?"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1005
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1023
 msgid "Delete this post?"
 msgstr "A bheil thu airson am seo post a sguabadh às?"
 
-#: src/components/Post/Embed/index.tsx:274
+#: src/components/Post/Embed/index.tsx:275
 #: src/features/postImage/components/StoryImage.tsx:1191
 msgid "Deleted"
 msgstr "Air a sguabadh às"
@@ -5149,12 +5179,12 @@ msgstr ""
 msgid "Descriptive alt text"
 msgstr "Teacsa a mhìnicheas an t-susbaint"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:889
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:899
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:907
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:917
 msgid "Detach quote"
 msgstr "Dealaich an luaidh"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1051
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1069
 msgid "Detach quote post?"
 msgstr "A bheil thu airson an luaidh air a’ phost a dhealachadh?"
 
@@ -5253,6 +5283,7 @@ msgid "Disabled"
 msgstr "À comas"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:102
+#: src/features/editPost/EditPostComposer.tsx:403
 #: src/screens/Profile/Header/EditProfileDialog.tsx:102
 #: src/view/com/composer/Composer.tsx:1572
 #: src/view/com/composer/Composer.tsx:1617
@@ -5263,6 +5294,7 @@ msgid "Discard"
 msgstr "Tilg air falbh"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:99
+#: src/features/editPost/EditPostComposer.tsx:401
 #: src/screens/Profile/Header/EditProfileDialog.tsx:99
 msgid "Discard changes?"
 msgstr "A bheil thu airson na h-atharraichean a thilgeil air falbh?"
@@ -5421,8 +5453,8 @@ msgstr "Na gabh dragh! Chaidh gach teachdaireachd is roghainn a shàbhaladh is b
 #: src/screens/Profile/Header/PronounsDialog.tsx:223
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:215
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:222
-#: src/view/com/composer/labels/LabelsBtn.tsx:207
-#: src/view/com/composer/labels/LabelsBtn.tsx:213
+#: src/view/com/composer/labels/LabelsBtn.tsx:232
+#: src/view/com/composer/labels/LabelsBtn.tsx:238
 #: src/view/com/composer/videos/SubtitleDialog.tsx:192
 #: src/view/com/composer/videos/SubtitleDialog.tsx:203
 msgid "Done"
@@ -5475,8 +5507,8 @@ msgctxt "button"
 msgid "Download profile data"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:694
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:696
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:712
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:714
 msgid "Download video"
 msgstr ""
 
@@ -5577,6 +5609,10 @@ msgstr "Deasaich"
 msgid "Edit {0}"
 msgstr ""
 
+#: src/features/editPost/EditPostComposer.tsx:523
+msgid "Edit alt text"
+msgstr ""
+
 #: src/view/com/util/UserAvatar.tsx:472
 #: src/view/com/util/UserBanner.tsx:132
 msgid "Edit avatar"
@@ -5591,14 +5627,18 @@ msgstr "Deasaich na h-inbhirean"
 msgid "Edit group name"
 msgstr ""
 
+#: src/screens/Post/PostEditHistory.tsx:55
+msgid "Edit history"
+msgstr ""
+
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:86
 #: src/view/com/composer/photos/EditImageDialog.web.tsx:90
 #: src/view/com/composer/photos/Gallery.tsx:220
 msgid "Edit image"
 msgstr "Deasaich an dealbh"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:966
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:979
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:984
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:997
 msgid "Edit interaction settings"
 msgstr "Deasaich roghainnean na h-eadar-ghabhalach"
 
@@ -5639,7 +5679,7 @@ msgstr "Deasaich staid an t-srutha bheò"
 msgid "Edit moderation list"
 msgstr "Deasaich an liosta modarataireachd "
 
-#: src/Navigation.tsx:447
+#: src/Navigation.tsx:455
 #: src/view/screens/Feeds.tsx:512
 msgid "Edit My Feeds"
 msgstr "Deasaich na h-inbhirean agam"
@@ -5657,10 +5697,36 @@ msgstr ""
 msgid "Edit People"
 msgstr "Deasaich na daoine"
 
+#: src/features/editPost/EditPostMenuItem.tsx:20
+#: src/features/editPost/EditPostMenuItem.tsx:39
+#: src/features/editPost/EditPostMenuItem.tsx:48
+msgid "Edit post"
+msgstr ""
+
+#: src/features/editPost/EditPostComposer.tsx:290
+msgctxt "action"
+msgid "Edit post"
+msgstr ""
+
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
 msgid "Edit post interaction settings"
 msgstr "Deasaich roghainnean eadar-ghabhail a’ phuist"
+
+#: src/features/editPost/EditPostComposer.tsx:330
+msgid "Edit post text"
+msgstr ""
+
+#. placeholder {0}: formatTimeRemaining(state.timeRemaining)
+#: src/features/editPost/EditPostMenuItem.tsx:18
+msgid "Edit post, {0} left"
+msgstr ""
+
+#. Name for a feature flag
+#: src/analytics/features/index.ts:148
+#: src/screens/Settings/BetaFeaturesSettings.tsx:231
+msgid "Edit posts"
+msgstr ""
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
@@ -5700,8 +5766,19 @@ msgstr "Deasaich liosta an luchd-chleachdaidh"
 msgid "Edit who can reply"
 msgstr "Co-dhùin cò aig a bheil cead freagairt"
 
-#: src/Navigation.tsx:675
+#: src/Navigation.tsx:683
 msgid "Edit your Starter Pack"
+msgstr ""
+
+#: src/components/Post/Edited.tsx:36
+#: src/components/Post/Edited.tsx:100
+#: src/screens/Post/PostEditHistory.tsx:79
+msgid "Edited"
+msgstr ""
+
+#: src/components/Post/Edited.tsx:47
+#: src/components/Post/Edited.tsx:76
+msgid "Edited, view edit history"
 msgstr ""
 
 #: src/lib/interests.ts:59
@@ -5794,16 +5871,16 @@ msgstr "Na cuir an comas ach {0}"
 msgid "Enable adult content"
 msgstr "Cuir comas inbheach an comas"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:553
+#: src/screens/Settings/BetaFeaturesSettings.tsx:558
 msgid "Enable all Witchsky features - accent colors, square avatars, counts controls, PDSls links, and more. Disabling turns everything off and hides the controls."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:550
+#: src/screens/Settings/BetaFeaturesSettings.tsx:555
 msgid "Enable all Witchsky fork features"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:254
-#: src/screens/Settings/BetaFeaturesSettings.tsx:261
+#: src/screens/Settings/BetaFeaturesSettings.tsx:259
+#: src/screens/Settings/BetaFeaturesSettings.tsx:266
 msgid "Enable beta features"
 msgstr ""
 
@@ -6077,7 +6154,7 @@ msgstr ""
 msgid "Expands or collapses post text"
 msgstr "Leudaichidh no co-theannaichidh seo teacsa a’ phuist"
 
-#: src/lib/api/index.ts:504
+#: src/lib/api/index.ts:508
 msgid "Expected uri to resolve to a record"
 msgstr "Bha dùil ri URI airson an clàr fhuasgladh"
 
@@ -6117,7 +6194,7 @@ msgid "Explicit sexual images."
 msgstr "Dealbhan feiseil is feòlmhor."
 
 #: src/features/customNav/catalog.tsx:145
-#: src/Navigation.tsx:994
+#: src/Navigation.tsx:1002
 #: src/screens/Search/Shell.tsx:577
 #: src/view/shell/Drawer.tsx:541
 msgid "Explore"
@@ -6159,7 +6236,7 @@ msgstr "Meadhanan on taobh a-muigh"
 msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
 msgstr "Ma cheadaicheas tu meadhanan on taobh a-muigh, dh’fhaodte gun toir seo comas do làraichean-lìn fiosrachadh a chruinneachadh mu do dhèidhinn is mun uidheam agad. Cha tèid fiosrachadh sam bith iarraidh no a chur gus am brùth thu am putan “Cluich”."
 
-#: src/Navigation.tsx:466
+#: src/Navigation.tsx:474
 #: src/screens/Settings/ExternalMediaPreferences.tsx:35
 msgid "External Media Preferences"
 msgstr "Roghainnean nam meadhanan on taobh a-muigh"
@@ -6237,8 +6314,8 @@ msgstr "Cha b’ urrainn dhuinn a’ chabadaich a sguabadh às"
 msgid "Failed to delete message"
 msgstr "Cha b’ urrainn dhuinn an teachdaireachd a sguabadh às"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:235
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:525
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:243
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:533
 msgid "Failed to delete post, please try again"
 msgstr "Cha b’ urrainn dhuinn am post a sguabadh às, feuch ris a-rithist"
 
@@ -6295,7 +6372,7 @@ msgid "Failed to leave group chat"
 msgstr ""
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:565
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:573
 msgid "Failed to like as @{0}"
 msgstr ""
 
@@ -6419,7 +6496,7 @@ msgid "Failed to remove verification"
 msgstr "Cha b’ urrainn dhuinn an dearbhadh a thoirt air falbh"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:595
 msgid "Failed to repost as @{0}"
 msgstr ""
 
@@ -6479,7 +6556,7 @@ msgstr "Cha b’ urrainn dhuinn an t-ath-thagradh a chur, feuch ris a-rithist."
 msgid "Failed to submit appeal. Please try again."
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:267
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:275
 msgid "Failed to toggle thread mute, please try again"
 msgstr "Cha b’ urrainn dhuinn mùchadh an t-snàithlein a thoglachadh, feuch ris a-rithist"
 
@@ -6558,17 +6635,17 @@ msgstr ""
 msgid "Featured apps"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:527
+#: src/screens/Settings/BetaFeaturesSettings.tsx:532
 msgid "Features Bluesky is still building. They may be unfinished or change between updates."
 msgstr ""
 
 #: src/features/customNav/catalog.tsx:241
-#: src/Navigation.tsx:650
+#: src/Navigation.tsx:658
 #: src/screens/PlaceholderTimelines.tsx:61
 msgid "Federated"
 msgstr ""
 
-#: src/Navigation.tsx:372
+#: src/Navigation.tsx:380
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:86
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:52
@@ -6616,7 +6693,7 @@ msgid "Feed menu"
 msgstr "Clàr-taice nan inbhirean"
 
 #. Name for a feature flag
-#: src/analytics/features/index.ts:150
+#: src/analytics/features/index.ts:167
 msgid "Feed rendering improvements"
 msgstr ""
 
@@ -6637,14 +6714,14 @@ msgstr "Innis dhuinn dè do bheachd"
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:274
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:289
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:319
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:337
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:327
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
 msgctxt "toast"
 msgid "Feedback sent to feed operator"
 msgstr "Chaidh do bheachd a chur gu muinntir an inbhir"
 
 #: src/features/customNav/catalog.tsx:188
-#: src/Navigation.tsx:645
+#: src/Navigation.tsx:653
 #: src/screens/Atmosphere/components/AppCard/appCategories.ts:13
 #: src/screens/SavedFeeds.tsx:116
 #: src/screens/SavedFeeds.tsx:314
@@ -6661,7 +6738,7 @@ msgid "Feeds ✨"
 msgstr ""
 
 #. Description of a feature flag (Feed rendering improvements)
-#: src/analytics/features/index.ts:156
+#: src/analytics/features/index.ts:173
 msgid "Feeds and lists keep only nearby posts in the page, so performance stays steady however far you scroll."
 msgstr ""
 
@@ -6686,11 +6763,11 @@ msgstr "Faigh an t-ùrachadh"
 msgid "File saved successfully!"
 msgstr "Chaidh am faidhle a shàbhaladh!"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:480
+#: src/screens/Settings/BetaFeaturesSettings.tsx:485
 msgid "Fills the Activity and Apps tabs with sample content. Likes, recommends and subscriptions only change on this device, and the Atmosphere welcome shows every time."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:389
+#: src/screens/Settings/BetaFeaturesSettings.tsx:394
 msgid "Fills the inbox with dozens of reports and notices, covering every status, action and appeal state."
 msgstr ""
 
@@ -6765,8 +6842,8 @@ msgstr "Lorg cunntasan airson an leantainn"
 msgid "Find and invite friends"
 msgstr ""
 
-#: src/Navigation.tsx:546
-#: src/Navigation.tsx:697
+#: src/Navigation.tsx:554
+#: src/Navigation.tsx:705
 msgid "Find Contacts"
 msgstr "Lorg luchd-aithne"
 
@@ -6775,8 +6852,8 @@ msgstr "Lorg luchd-aithne"
 msgid "Find friends"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:313
-#: src/screens/Settings/BetaFeaturesSettings.tsx:314
+#: src/screens/Settings/BetaFeaturesSettings.tsx:318
+#: src/screens/Settings/BetaFeaturesSettings.tsx:319
 msgid "Find friends experience"
 msgstr ""
 
@@ -6831,6 +6908,11 @@ msgstr "A’ lorg do charaidean…"
 #: src/screens/StarterPack/Wizard/index.tsx:205
 msgid "Finish"
 msgstr "Crìochnaich"
+
+#. Description of a feature flag (Edit posts)
+#: src/analytics/features/index.ts:154
+msgid "Fix a typo or add alt text in the first five minutes after posting."
+msgstr ""
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:149
 msgctxt "Name of app icon variant"
@@ -6981,7 +7063,7 @@ msgid "Followers can join"
 msgstr ""
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:311
+#: src/Navigation.tsx:312
 msgid "Followers of @{0} that you know"
 msgstr "Luchd-leantainn aig @{0} as aithne dhut-sa cuideachd"
 
@@ -7035,7 +7117,7 @@ msgstr ""
 msgid "Following feed preferences"
 msgstr "Roghainnean inbhir nan daoine a tha thu a’ leantainn"
 
-#: src/Navigation.tsx:453
+#: src/Navigation.tsx:461
 #: src/screens/Settings/FollowingFeedPreferences.tsx:72
 msgid "Following Feed Preferences"
 msgstr "Roghainnean inbhir nan daoine a tha thu a’ leantainn"
@@ -7089,13 +7171,13 @@ msgstr "’S e cruth-clò an ùrlair as fheàrr a dh’obraicheas, nar beachd-ne
 msgid "For You"
 msgstr "Dhut-sa"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:342
-#: src/screens/Settings/BetaFeaturesSettings.tsx:343
+#: src/screens/Settings/BetaFeaturesSettings.tsx:347
+#: src/screens/Settings/BetaFeaturesSettings.tsx:348
 msgid "Force the Japan logo"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:356
-#: src/screens/Settings/BetaFeaturesSettings.tsx:357
+#: src/screens/Settings/BetaFeaturesSettings.tsx:361
+#: src/screens/Settings/BetaFeaturesSettings.tsx:362
 msgid "Force the kawaii logo"
 msgstr ""
 
@@ -7172,8 +7254,8 @@ msgstr ""
 msgid "Gallery by {authorName}"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:300
-#: src/screens/Settings/BetaFeaturesSettings.tsx:301
+#: src/screens/Settings/BetaFeaturesSettings.tsx:305
+#: src/screens/Settings/BetaFeaturesSettings.tsx:306
 msgid "Gallery fallback"
 msgstr ""
 
@@ -7231,7 +7313,7 @@ msgstr "Ceangal Germ DM"
 msgid "Germ DM reconnected"
 msgstr "Chaidh Germ DM a cheangal ris as ùr"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:269
+#: src/screens/Settings/BetaFeaturesSettings.tsx:274
 msgid "Get early access to experimental features we're testing. Controls the fork toggles below."
 msgstr ""
 
@@ -7486,8 +7568,8 @@ msgstr ""
 
 #: src/lib/moderation/useGlobalLabelStrings.ts:41
 #: src/lib/moderation/useGlobalLabelStrings.ts:45
-#: src/view/com/composer/labels/LabelsBtn.tsx:184
-#: src/view/com/composer/labels/LabelsBtn.tsx:190
+#: src/view/com/composer/labels/LabelsBtn.tsx:209
+#: src/view/com/composer/labels/LabelsBtn.tsx:215
 msgid "Graphic Media"
 msgstr "Meadhanan grafaigeach"
 
@@ -7524,7 +7606,7 @@ msgctxt "toast"
 msgid "Group chat name updated"
 msgstr ""
 
-#: src/Navigation.tsx:614
+#: src/Navigation.tsx:622
 #: src/screens/Messages/ConversationSettings/index.tsx:111
 msgid "Group chat settings"
 msgstr ""
@@ -7626,7 +7708,7 @@ msgstr "Gnìomhachdan dochainneach no glè chunnartach"
 msgid "Harming or endangering minors"
 msgstr "A’ cur mion-aoisich an cunnart no gan dochann"
 
-#: src/Navigation.tsx:598
+#: src/Navigation.tsx:606
 msgid "Hashtag"
 msgstr "Taga-hais"
 
@@ -7722,7 +7804,7 @@ msgstr ""
 #: src/components/moderation/ContentHider.tsx:208
 #: src/components/moderation/LabelPreference.tsx:141
 #: src/components/moderation/PostHider.tsx:137
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1042
 #: src/lib/moderation/useLabelBehaviorDescription.ts:18
 #: src/lib/moderation/useLabelBehaviorDescription.ts:23
 #: src/lib/moderation/useLabelBehaviorDescription.ts:28
@@ -7766,8 +7848,8 @@ msgstr ""
 msgid "Hide post engagement counts"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
 msgid "Hide post for me"
 msgstr "Falaich am post seo uam-sa"
 
@@ -7775,13 +7857,13 @@ msgstr "Falaich am post seo uam-sa"
 msgid "Hide profile counts"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:863
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:873
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:881
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:891
 msgid "Hide reply for everyone"
 msgstr "Falaich an fhreagairt seo on a h-uile duine"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:849
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:870
 msgid "Hide reply for me"
 msgstr "Falaich an fhreagairt seo uam-sa"
 
@@ -7812,19 +7894,19 @@ msgstr ""
 msgid "Hide this card"
 msgstr "Falaich a’ chairt seo"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1039
 msgid "Hide this post?"
 msgstr "A bheil thu airson am post seo a chur am falach?"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1021
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1058
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1039
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1076
 msgid "Hide this reply?"
 msgstr "A bheil thu airson an fhreagairt seo a chur am falach?"
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:660
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:662
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:678
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:680
 msgid "Hide translation"
 msgstr ""
 
@@ -7895,8 +7977,8 @@ msgid "Hold up! We’re gradually giving access to video, and you’re still wai
 msgstr "Air do shocair! Tha sinn a’ toirt comas air video mean air mhean – glacaidh foighidinn iasg. Na bi fada gun tilleadh!"
 
 #: src/features/customNav/catalog.tsx:134
-#: src/Navigation.tsx:989
-#: src/Navigation.tsx:1010
+#: src/Navigation.tsx:997
+#: src/Navigation.tsx:1018
 #: src/view/shell/Drawer.tsx:567
 msgid "Home"
 msgstr "Dhachaigh"
@@ -7997,7 +8079,7 @@ msgstr "Ma tha àrainn agad fhèin, ’s urrainn dhut sin a chleachdadh mar an l
 msgid "If you need to update your email, <0>click here</0>."
 msgstr "Ma tha agad ris am post-d agad ùrachadh, <0>briog an-seo</0>."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1006
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1024
 msgid "If you remove this post, you won't be able to recover it."
 msgstr "Ma bheir thu am post seo air falbh, chan urrainn dhut aiseag às a dhèidh."
 
@@ -8230,7 +8312,7 @@ msgstr "Tha an t-ainm-cleachdaiche no facal-faire ceàrr"
 msgid "Increment counter"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:622
+#: src/screens/Settings/BetaFeaturesSettings.tsx:627
 msgid "Inject a fake \"live event\" banner into the Explore screen so the live-events UI can be demoed without a real event."
 msgstr ""
 
@@ -8247,6 +8329,7 @@ msgstr ""
 msgid "Instagram Story"
 msgstr ""
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:39
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:137
 msgid "Interaction limited"
 msgstr "Eadar-ghabhail chuingichte"
@@ -8309,7 +8392,7 @@ msgstr ""
 msgid "Invalid handle. Please try a different one."
 msgstr "Feuch fear eile."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:407
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:415
 msgctxt "toast"
 msgid "Invalid interaction settings."
 msgstr "Roghainnean eadar-ghabhalach mì-dhligheach."
@@ -8526,8 +8609,8 @@ msgstr ""
 msgid "Label removed"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:804
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:806
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
 msgid "Label reply for algo"
 msgstr ""
 
@@ -8545,12 +8628,12 @@ msgstr "Air a leubaileadh le {0}."
 msgid "Labeled by the author."
 msgstr "Air a leubaileadh leis an ùghdar."
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:65
+#: src/view/com/composer/labels/LabelsBtn.tsx:71
 #: src/view/screens/Profile.tsx:269
 msgid "Labels"
 msgstr "Leubailean"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:63
+#: src/view/com/composer/labels/LabelsBtn.tsx:69
 msgid "Labels added"
 msgstr "Chaidh na leubailean a chur ris"
 
@@ -8561,6 +8644,10 @@ msgstr ""
 #: src/screens/Profile/Sections/Labels.tsx:195
 msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
 msgstr "Tha leubailean nan nòtaichean mu chleachdaichean is susbaint. Bheir iad rabhadh do dhaoine, is urrainnear rudan a chur am falach leotha agus na rudan air an lìonra a sheòrsachadh."
+
+#: src/view/com/composer/labels/LabelsBtn.tsx:130
+msgid "Labels can be added when editing a post, but not removed."
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:76
 msgid "Labels on your account"
@@ -8574,7 +8661,11 @@ msgstr ""
 msgid "Language"
 msgstr ""
 
-#: src/Navigation.tsx:284
+#: src/screens/Post/PostEditHistory.tsx:191
+msgid "Language changed"
+msgstr ""
+
+#: src/Navigation.tsx:285
 msgid "Language Settings"
 msgstr "Roghainnean cànain"
 
@@ -8810,8 +8901,8 @@ msgid "Like 10 posts to train the Discover feed"
 msgstr "Nochd gur toil leat 10 puist airson teagasg a thoirt dhan inbhir “Fidir”"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:720
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:738
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:740
 msgid "Like as @{0}"
 msgstr ""
 
@@ -8824,12 +8915,12 @@ msgid "Like this labeler"
 msgstr "Nochd gur toil leat an leubailich seo"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:561
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:569
 msgid "Liked as @{0}"
 msgstr ""
 
-#: src/Navigation.tsx:377
-#: src/Navigation.tsx:382
+#: src/Navigation.tsx:385
+#: src/Navigation.tsx:390
 msgid "Liked by"
 msgstr "Daoine as toil leotha seo"
 
@@ -8884,8 +8975,8 @@ msgstr "Na ’s toil le daoine"
 msgid "Likes of your reposts"
 msgstr "’S toil le cuideigin rud a dh’ath-phostaich thu"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:327
-#: src/screens/Settings/BetaFeaturesSettings.tsx:328
+#: src/screens/Settings/BetaFeaturesSettings.tsx:332
+#: src/screens/Settings/BetaFeaturesSettings.tsx:333
 msgid "Likes on other profiles"
 msgstr ""
 
@@ -8939,7 +9030,7 @@ msgstr ""
 msgid "Links to these sites show as a green support button."
 msgstr ""
 
-#: src/Navigation.tsx:317
+#: src/Navigation.tsx:318
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:50
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:91
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:50
@@ -9045,7 +9136,7 @@ msgstr "Chaidh an liosta a neo-mhùchadh"
 
 #: src/features/customNav/catalog.tsx:197
 #: src/lib/hooks/useUpdateWidgets.ts:82
-#: src/Navigation.tsx:218
+#: src/Navigation.tsx:219
 #: src/view/screens/Lists.tsx:60
 #: src/view/screens/Profile.tsx:270
 #: src/view/screens/Profile.tsx:278
@@ -9210,7 +9301,7 @@ msgid "Loads the posts missing between here and the posts below"
 msgstr ""
 
 #: src/features/customNav/catalog.tsx:248
-#: src/Navigation.tsx:655
+#: src/Navigation.tsx:663
 #: src/screens/PlaceholderTimelines.tsx:66
 msgid "Local"
 msgstr ""
@@ -9235,7 +9326,7 @@ msgstr ""
 msgid "Locked"
 msgstr ""
 
-#: src/Navigation.tsx:412
+#: src/Navigation.tsx:420
 msgid "Log"
 msgstr "Loga"
 
@@ -9402,7 +9493,7 @@ msgstr "Meadhanan a th’ air {0}"
 msgid "Media stored on another device"
 msgstr "Meadhanan a th’ air uidheam eile"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:198
+#: src/view/com/composer/labels/LabelsBtn.tsx:223
 msgid "Media that may be disturbing or inappropriate for some audiences."
 msgstr "Meadhanan a chuireadh dragh air cuid a dhaoine no a bhiodh mì-iomchaidh."
 
@@ -9515,7 +9606,7 @@ msgstr "Roghainnean na teachdaireachd"
 
 #. Share target that opens the iPhone’s Messages app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:184
-#: src/Navigation.tsx:1004
+#: src/Navigation.tsx:1012
 msgid "Messages"
 msgstr "Teachdaireachdan"
 
@@ -9548,11 +9639,11 @@ msgstr "Tha meadhanan a dhìth"
 msgid "Mixed content and sizes"
 msgstr ""
 
-#: src/Navigation.tsx:233
+#: src/Navigation.tsx:234
 msgid "Mod inbox settings"
 msgstr ""
 
-#: src/Navigation.tsx:223
+#: src/Navigation.tsx:224
 #: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr "Modarataireachd"
@@ -9562,10 +9653,10 @@ msgid "Moderation details"
 msgstr "Mion-fhiosrachadh mun mhodarataireachd"
 
 #: src/features/customNav/settingsCatalog.tsx:125
-#: src/Navigation.tsx:228
+#: src/Navigation.tsx:229
 #: src/screens/Moderation/index.tsx:291
 #: src/screens/ModerationInbox/index.tsx:109
-#: src/screens/Settings/BetaFeaturesSettings.tsx:369
+#: src/screens/Settings/BetaFeaturesSettings.tsx:374
 msgid "Moderation inbox"
 msgstr ""
 
@@ -9606,7 +9697,7 @@ msgstr "Chaidh an liosta modarataireachd ùrachadh"
 msgid "Moderation lists"
 msgstr "Liostaichean modarataireachd"
 
-#: src/Navigation.tsx:248
+#: src/Navigation.tsx:249
 #: src/view/screens/ModerationModlists.tsx:60
 msgid "Moderation Lists"
 msgstr "Liostaichean modarataireachd"
@@ -9620,7 +9711,7 @@ msgstr ""
 msgid "moderation settings"
 msgstr "roghainnean modarataireachd"
 
-#: src/Navigation.tsx:392
+#: src/Navigation.tsx:400
 msgid "Moderation states"
 msgstr "Staidean modarataireachd"
 
@@ -9686,8 +9777,8 @@ msgstr ""
 msgid "Movies"
 msgstr "Filmichean"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:606
-#: src/screens/Settings/BetaFeaturesSettings.tsx:607
+#: src/screens/Settings/BetaFeaturesSettings.tsx:611
+#: src/screens/Settings/BetaFeaturesSettings.tsx:612
 msgid "Multi-account actions"
 msgstr ""
 
@@ -9711,8 +9802,8 @@ msgstr "Mùch"
 msgid "Mute {0}"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:928
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:934
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:946
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:952
 #: src/view/com/profile/ProfileMenu.tsx:482
 #: src/view/com/profile/ProfileMenu.tsx:489
 msgid "Mute account"
@@ -9768,13 +9859,13 @@ msgstr "Mùch am facal seo ann an tagaichean a-mhàin"
 msgid "Mute this word until you unmute it"
 msgstr "Mùch am facal seo gus an neo-mhùch thu e"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:837
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:840
 msgid "Mute thread"
 msgstr "Mùch an snàithlean"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:834
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:850
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:852
 msgid "Mute words & tags"
 msgstr "Mùch faclan ⁊ tagaichean"
 
@@ -9791,7 +9882,7 @@ msgstr ""
 msgid "Muted accounts"
 msgstr "Cunntasan a chaidh am mùchadh"
 
-#: src/Navigation.tsx:253
+#: src/Navigation.tsx:254
 #: src/view/screens/ModerationMutedAccounts.tsx:107
 msgid "Muted Accounts"
 msgstr "Cunntasan a chaidh am mùchadh"
@@ -9875,7 +9966,7 @@ msgid "Navigation"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:273
-#: src/Navigation.tsx:490
+#: src/Navigation.tsx:498
 #: src/screens/Settings/AppearanceSettings.tsx:249
 #: src/screens/Settings/AppearanceSettings.tsx:252
 msgid "Navigation bar"
@@ -10144,7 +10235,7 @@ msgstr ""
 msgid "No author filter"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:411
+#: src/screens/Settings/BetaFeaturesSettings.tsx:416
 msgid "No banner"
 msgstr ""
 
@@ -10464,7 +10555,7 @@ msgstr "Chan eil seo ri fhaighinn air an ùrlar seo."
 msgid "Not followed by anyone you’re following"
 msgstr ""
 
-#: src/Navigation.tsx:203
+#: src/Navigation.tsx:204
 #: src/view/screens/Profile.tsx:155
 msgid "Not Found"
 msgstr "Cha deach a lorg"
@@ -10497,14 +10588,14 @@ msgstr ""
 msgid "Nothing saved yet"
 msgstr "Cha deach dad a shàbhaladh fhathast"
 
-#: src/Navigation.tsx:243
+#: src/Navigation.tsx:244
 #: src/screens/ModerationInbox/Notice.tsx:130
 msgid "Notice"
 msgstr ""
 
 #: src/components/dialogs/NotificationSettingsDialog.tsx:72
-#: src/Navigation.tsx:553
-#: src/Navigation.tsx:640
+#: src/Navigation.tsx:561
+#: src/Navigation.tsx:648
 #: src/screens/Notifications/index.tsx:662
 msgid "Notification settings"
 msgstr "Roghainnean nam brathan"
@@ -10520,8 +10611,8 @@ msgstr "Fuaimean nam brathan"
 
 #: src/features/customNav/catalog.tsx:166
 #: src/features/customNav/settingsCatalog.tsx:181
-#: src/Navigation.tsx:635
-#: src/Navigation.tsx:999
+#: src/Navigation.tsx:643
+#: src/Navigation.tsx:1007
 #: src/screens/Messages/Settings.tsx:255
 #: src/screens/Notifications/ActivityList.tsx:29
 #: src/screens/Notifications/index.tsx:656
@@ -10536,8 +10627,8 @@ msgstr "Brathan"
 msgid "now"
 msgstr "an-dràsta"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:135
-#: src/view/com/composer/labels/LabelsBtn.tsx:140
+#: src/view/com/composer/labels/LabelsBtn.tsx:159
+#: src/view/com/composer/labels/LabelsBtn.tsx:164
 msgid "Nudity"
 msgstr "Lomnochd"
 
@@ -10571,8 +10662,9 @@ msgstr "Ceart ma-thà"
 #: src/components/BotAccountAlert.tsx:57
 #: src/components/dms/InitiateChatFlow.tsx:870
 #: src/components/dms/MessageItem.tsx:758
+#: src/features/editPost/EditPostComposer.tsx:425
 #: src/screens/Login/PasswordUpdatedForm.tsx:35
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:690
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:704
 msgid "Okay"
 msgstr "Ceart ma-thà"
 
@@ -10767,8 +10859,8 @@ msgstr ""
 msgid "Open advanced search options"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:493
 #: src/screens/Settings/BetaFeaturesSettings.tsx:498
+#: src/screens/Settings/BetaFeaturesSettings.tsx:503
 msgid "Open Atmosphere"
 msgstr ""
 
@@ -10856,13 +10948,13 @@ msgstr ""
 msgid "Open group chat settings"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:676
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:694
 msgid "Open in Google Translate"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:749
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:751
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:767
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:769
 msgid "Open in PDSls"
 msgstr ""
 
@@ -10904,8 +10996,8 @@ msgstr "Fosgail roghainnean nan teachdaireachdan"
 msgid "Open moderation debug page"
 msgstr "Fosgail duilleag dì-bhugachadh na modarataireachd"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:433
 #: src/screens/Settings/BetaFeaturesSettings.tsx:438
+#: src/screens/Settings/BetaFeaturesSettings.tsx:443
 msgid "Open moderation inbox"
 msgstr ""
 
@@ -10913,8 +11005,8 @@ msgstr ""
 msgid "Open muted words and tags settings"
 msgstr "Fosgail roghainnean nam faclan is tagaichean mùchte"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:758
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:760
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:778
 msgid "Open on fediverse"
 msgstr ""
 
@@ -11003,7 +11095,7 @@ msgstr ""
 msgid "Opens {displayName} feed"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:59
+#: src/view/com/composer/labels/LabelsBtn.tsx:65
 msgid "Opens a dialog to add a content warning to your post"
 msgstr "Fosglaidh seo còmhradh airson rabhadh a chur ris a’ phost agad mun t-susbaint a th’ ann"
 
@@ -11011,6 +11103,7 @@ msgstr "Fosglaidh seo còmhradh airson rabhadh a chur ris a’ phost agad mun t-
 msgid "Opens a dialog to change the hosting provider you sign in to"
 msgstr ""
 
+#: src/features/editPost/EditInteractionSettingsBtn.tsx:56
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:153
 msgid "Opens a dialog to choose who can interact with this post"
 msgstr "Fosglaidh seo còmhradh far an urrainn dhut co-dhùnadh cò nì eadar-ghabhail leis a’ phost seo"
@@ -11178,6 +11271,10 @@ msgstr "No lean air adhart air cunntas eile."
 msgid "Or, sign in to one of your other accounts."
 msgstr "No clàraich a-steach gu cunntas eile agad."
 
+#: src/screens/Post/PostEditHistory.tsx:77
+msgid "Original"
+msgstr ""
+
 #: src/components/OTAChannelNotice.tsx:84
 msgid "OTA channel"
 msgstr ""
@@ -11200,7 +11297,7 @@ msgstr "Staid OTA: Chan eil gin ri fhaighinn"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:237
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:241
-#: src/view/com/composer/labels/LabelsBtn.tsx:174
+#: src/view/com/composer/labels/LabelsBtn.tsx:198
 msgid "Other"
 msgstr "Rud eile"
 
@@ -11261,7 +11358,7 @@ msgstr ""
 msgid "Our next app update will require iOS 16.4 or later. Your device supports it, so please open iOS Settings and update iOS to keep receiving new features and fixes."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:653
+#: src/screens/Settings/BetaFeaturesSettings.tsx:658
 msgid "Override the AppView DID used for AT Protocol proxying. Takes full effect after signing out and back in."
 msgstr ""
 
@@ -11327,13 +11424,13 @@ msgstr "Cuir an GIF na stad"
 msgid "Pause video"
 msgstr "Cuir a’ video na stad"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:593
-#: src/screens/Settings/BetaFeaturesSettings.tsx:594
+#: src/screens/Settings/BetaFeaturesSettings.tsx:598
+#: src/screens/Settings/BetaFeaturesSettings.tsx:599
 msgid "PDS badge on profiles"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:567
-#: src/screens/Settings/BetaFeaturesSettings.tsx:568
+#: src/screens/Settings/BetaFeaturesSettings.tsx:572
+#: src/screens/Settings/BetaFeaturesSettings.tsx:573
 msgid "PDSls links in post menu"
 msgstr ""
 
@@ -11352,12 +11449,12 @@ msgid "People {ownerName} follows can request to join"
 msgstr ""
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:304
+#: src/Navigation.tsx:305
 msgid "People followed by @{0}"
 msgstr "Daoine a tha @{0} a’ leantainn"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:297
+#: src/Navigation.tsx:298
 msgid "People following @{0}"
 msgstr "Daoine a leanas ri @{0}"
 
@@ -11455,7 +11552,7 @@ msgstr "Togail dhealbhan"
 msgid "Pick a color theme"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:159
+#: src/view/com/composer/labels/LabelsBtn.tsx:183
 msgid "Pictures meant for adults."
 msgstr "Dealbhan do dh’inbhich."
 
@@ -11475,8 +11572,8 @@ msgstr "Prìnich ris an dachaigh"
 msgid "Pin to Home"
 msgstr "Prìnich ris an dachaigh"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
 msgid "Pin to your profile"
 msgstr "Prìnich ris a’ phròifil agad"
 
@@ -11542,7 +11639,7 @@ msgstr "Cluichidh seo an GIF"
 msgid "Plays the video"
 msgstr "Cluichidh seo a’ video"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:107
+#: src/view/com/composer/labels/LabelsBtn.tsx:122
 msgid "Please add any content warning labels that are applicable for the media you are posting."
 msgstr "Mas e meadhan d’ a leithid a th’ ann, cuir leubail a bheir rabhadh mun t-susbaint ris an stuth a tha thu a’ postadh."
 
@@ -11731,7 +11828,7 @@ msgstr ""
 msgid "Popular with people you interact with"
 msgstr ""
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:145
+#: src/view/com/composer/labels/LabelsBtn.tsx:169
 msgid "Porn"
 msgstr "Pòrnografachd"
 
@@ -11806,10 +11903,11 @@ msgstr ""
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
 #: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:330
-#: src/Navigation.tsx:352
-#: src/Navigation.tsx:359
-#: src/Navigation.tsx:366
+#: src/Navigation.tsx:331
+#: src/Navigation.tsx:353
+#: src/Navigation.tsx:360
+#: src/Navigation.tsx:367
+#: src/Navigation.tsx:374
 msgid "Post by @{0}"
 msgstr "Post le @{0}"
 
@@ -11819,7 +11917,7 @@ msgstr "Post le @{0}"
 msgid "Post by @{0} on Bluesky"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:215
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
 msgctxt "toast"
 msgid "Post deleted"
 msgstr "Chaidh am post a sguabadh às"
@@ -11828,9 +11926,9 @@ msgstr "Chaidh am post a sguabadh às"
 msgid "Post failed to upload. Please check your Internet connection and try again."
 msgstr "Dh’fhàillig luchdadh suas a’ phuist. Thoir sùil air a’ cheangal ris an eadar-lìon agad is feuch ris a-rithist."
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
-#: src/screens/PostThread/components/ThreadItemPost.tsx:121
-#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:137
+#: src/screens/PostThread/components/ThreadItemPost.tsx:122
+#: src/screens/PostThread/components/ThreadItemTreePost.tsx:113
 #: src/screens/VideoFeed/index.tsx:593
 msgid "Post has been deleted"
 msgstr "Chaidh am post a sguabadh às"
@@ -11849,7 +11947,7 @@ msgstr "Chaidh am post a chur am falach leat fhèin"
 msgid "Post interaction settings"
 msgstr "Roghainnean eadar-ghabhail a’ phuist"
 
-#: src/Navigation.tsx:264
+#: src/Navigation.tsx:265
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Post Interaction Settings"
 msgstr "Roghainnean eadar-ghabhail a’ phuist"
@@ -11868,6 +11966,7 @@ msgstr "Taghadh cànain a’ phuist"
 msgid "Post link"
 msgstr ""
 
+#: src/screens/Post/PostEditHistory.tsx:65
 #: src/screens/PostThread/components/ThreadError.tsx:33
 #: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
 msgid "Post not found"
@@ -11899,6 +11998,10 @@ msgstr "Chan eil am post prìnichte tuilleadh"
 #. Name for a feature flag
 #: src/analytics/features/index.ts:132
 msgid "Post view counts"
+msgstr ""
+
+#: src/components/Post/Embed/index.tsx:442
+msgid "Post was edited after being quoted"
 msgstr ""
 
 #. Shown in place of the text of a post that has no text, only images, video, a link or a quoted post
@@ -11987,6 +12090,10 @@ msgstr ""
 msgid "Previous appeal resolved"
 msgstr ""
 
+#: src/screens/Post/PostEditHistory.tsx:81
+msgid "Previous edit"
+msgstr ""
+
 #: src/components/Lightbox/Lightbox.web.tsx:203
 msgid "Previous image"
 msgstr "An dealbh roimhe"
@@ -12007,8 +12114,8 @@ msgstr "Prìobhaideachd"
 msgid "Privacy and security"
 msgstr "Prìobhaideachd ⁊ tèarainteachd"
 
-#: src/Navigation.tsx:530
 #: src/Navigation.tsx:538
+#: src/Navigation.tsx:546
 #: src/screens/Settings/ActivityPrivacySettings.tsx:41
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:47
 msgid "Privacy and Security"
@@ -12021,7 +12128,7 @@ msgstr "Roghainnean na prìobhaideachd is na tèarainteachd"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
-#: src/Navigation.tsx:422
+#: src/Navigation.tsx:430
 #: src/screens/Settings/AboutSettings.tsx:114
 #: src/screens/Settings/AboutSettings.tsx:117
 #: src/view/screens/PrivacyPolicy.tsx:25
@@ -12181,11 +12288,11 @@ msgstr "Chaidh an còd QR a shàbhaladh ann an albam a’ chamara agad!"
 msgid "Quote post"
 msgstr "Dèan luaidh air a’ phost"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:357
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:365
 msgid "Quote post was re-attached"
 msgstr "Chaidh an luaidh air a’ phost a cheangal ris as ùr"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:356
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:364
 msgid "Quote post was successfully detached"
 msgstr "Chaidh an luaidh air a’ phost a dhealachadh"
 
@@ -12204,7 +12311,7 @@ msgstr "Tha luaidhean air puist à comas"
 msgid "Quotes"
 msgstr "Luaidhean"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:448
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:451
 msgid "Quotes of this post"
 msgstr "Luaidhean air a’ phost seo"
 
@@ -12216,8 +12323,8 @@ msgstr "Seachad air a’ chrìoch – dh’atharraich thu an làmhrachan agad ro
 msgid "Rate limit exceeded. Please try again later."
 msgstr "Seachad air a’ chrìoch. Feuch ris a-rithist an ceann greis."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:888
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:898
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:906
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:916
 msgid "Re-attach quote"
 msgstr "Ceangail an luaidh ris as ùr"
 
@@ -12495,9 +12602,9 @@ msgstr "Thoir a’ bhratach air falbh"
 msgid "Remove caption file"
 msgstr ""
 
-#: src/screens/Messages/components/MessageInputEmbed.tsx:246
-#: src/screens/Messages/components/MessageInputEmbed.tsx:301
-#: src/screens/Messages/components/MessageInputEmbed.tsx:356
+#: src/screens/Messages/components/MessageInputEmbed.tsx:247
+#: src/screens/Messages/components/MessageInputEmbed.tsx:302
+#: src/screens/Messages/components/MessageInputEmbed.tsx:357
 msgid "Remove embed"
 msgstr "Thoir an leabachadh air falbh"
 
@@ -12647,12 +12754,12 @@ msgstr ""
 msgid "Remove your verification for this account?"
 msgstr "A bheil thu airson an dearbhadh a rinn thu air a’ chunntas seo a thoirt air falbh?"
 
-#: src/components/Post/Embed/index.tsx:309
+#: src/components/Post/Embed/index.tsx:310
 #: src/features/postImage/components/StoryImage.tsx:1195
 msgid "Removed by author"
 msgstr "Air a thoirt air falbh leis an ùghdar"
 
-#: src/components/Post/Embed/index.tsx:307
+#: src/components/Post/Embed/index.tsx:308
 msgid "Removed by you"
 msgstr "Air a thoirt air falbh leat-sa"
 
@@ -12837,12 +12944,12 @@ msgstr ""
 msgid "Reply to {parentName}"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:395
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:403
 msgctxt "toast"
 msgid "Reply visibility updated"
 msgstr "Chaidh faicsinneachd na freagairt ùrachadh"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:394
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:402
 msgid "Reply was successfully hidden"
 msgstr "Chaidh an fhreagairt a chur am falach"
 
@@ -12911,8 +13018,8 @@ msgstr "Dèan aithris air an teachdaireachd"
 msgid "Report photo"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:954
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:956
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:972
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:974
 msgid "Report post"
 msgstr "Dèan aithris air a’ phost"
 
@@ -13023,8 +13130,8 @@ msgid "Repost ({0, plural, one {# repost} other {# reposts}})"
 msgstr "Ath-phostaich ({0, plural, one {air ath-phostadh # turas} two {air ath-phostadh # thuras} few {air ath-phostadh # turais} other {air ath-phostadh # turas}})"
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:730
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:733
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:748
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:751
 msgid "Repost as @{0}"
 msgstr ""
 
@@ -13046,7 +13153,7 @@ msgid "Reposted"
 msgstr ""
 
 #. placeholder {0}: account.handle
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:583
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:591
 msgid "Reposted as @{0}"
 msgstr ""
 
@@ -13075,7 +13182,7 @@ msgstr "Ath-phostadh"
 msgid "Reposts Hidden"
 msgstr ""
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:427
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:430
 msgid "Reposts of this post"
 msgstr "Ath-phostaidh a’ phuist seo"
 
@@ -13126,7 +13233,7 @@ msgstr ""
 msgid "Requests"
 msgstr ""
 
-#: src/Navigation.tsx:619
+#: src/Navigation.tsx:627
 #: src/screens/Messages/JoinRequests.tsx:57
 #: src/screens/Messages/JoinRequests.tsx:429
 msgid "Requests to join"
@@ -13204,8 +13311,8 @@ msgstr "Ath-shuidhich staid a’ bhòrdachaidh"
 msgid "Reset password"
 msgstr "Ath-shuidhich am facal-faire"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:443
-#: src/screens/Settings/BetaFeaturesSettings.tsx:451
+#: src/screens/Settings/BetaFeaturesSettings.tsx:448
+#: src/screens/Settings/BetaFeaturesSettings.tsx:456
 msgid "Reset sample data"
 msgstr ""
 
@@ -13343,7 +13450,7 @@ msgstr ""
 msgid "Sad GIFs"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:448
+#: src/screens/Settings/BetaFeaturesSettings.tsx:453
 msgid "Sample data reset"
 msgstr ""
 
@@ -13409,6 +13516,10 @@ msgstr "Sàbhail an dreachd"
 msgid "Save draft?"
 msgstr "A bheil thu airson an dreachd a shàbhaladh?"
 
+#: src/features/editPost/EditPostComposer.tsx:284
+msgid "Save edited post"
+msgstr ""
+
 #: src/components/Lightbox/chrome/ImageMenu.tsx:142
 #: src/components/MediaPreview.tsx:237
 #: src/components/Post/Embed/ImageContextMenu.tsx:70
@@ -13461,7 +13572,7 @@ msgid "Saved Feeds"
 msgstr "Inbhirean a shàbhail thu"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:689
+#: src/Navigation.tsx:697
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Posts"
 msgstr "Puist a shàbhail thu"
@@ -13497,7 +13608,7 @@ msgstr ""
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:86
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
-#: src/Navigation.tsx:397
+#: src/Navigation.tsx:405
 msgid "Scan QR code"
 msgstr ""
 
@@ -13543,7 +13654,7 @@ msgstr "Lorg"
 
 #. placeholder {0}: profile.handle
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:323
+#: src/Navigation.tsx:324
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s posts"
 msgstr "Dèan lorg sna puist aig {0}"
@@ -14032,7 +14143,7 @@ msgid "Sets email for password reset"
 msgstr "Suidhichidh seo am post-d airson ath-shuidheachadh an fhacail-fhaire"
 
 #: src/features/customNav/catalog.tsx:214
-#: src/Navigation.tsx:279
+#: src/Navigation.tsx:280
 #: src/screens/Settings/NavigationBarSettings.tsx:173
 #: src/screens/Settings/Settings.tsx:116
 #: src/view/shell/Drawer.tsx:767
@@ -14098,7 +14209,7 @@ msgctxt "toast"
 msgid "Settings saved"
 msgstr "Chaidh na roghainnean a sàbhaladh"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:167
+#: src/view/com/composer/labels/LabelsBtn.tsx:191
 msgid "Sexual activity or erotic nudity."
 msgstr "Gnìomhachd fheiseil no lomnochd earotaigeach."
 
@@ -14132,7 +14243,7 @@ msgstr "Co-roinn e co-dhiù"
 
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:130
 #: src/features/postImage/PostImageScreen.tsx:325
-#: src/Navigation.tsx:337
+#: src/Navigation.tsx:338
 msgid "Share as image"
 msgstr ""
 
@@ -14141,8 +14252,8 @@ msgstr ""
 msgid "Share author DID"
 msgstr "Co-roinn DID an ùghdair"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:667
-#: src/screens/Settings/BetaFeaturesSettings.tsx:674
+#: src/screens/Settings/BetaFeaturesSettings.tsx:672
+#: src/screens/Settings/BetaFeaturesSettings.tsx:679
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:109
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:114
 msgid "Share feedback"
@@ -14253,7 +14364,7 @@ msgstr "Co-roinn an luchd-aithne agad leinn is faigh lorg air do charaidean"
 msgid "Share your thoughts…"
 msgstr ""
 
-#: src/Navigation.tsx:407
+#: src/Navigation.tsx:415
 msgid "Shared Preferences Tester"
 msgstr "Deuchainn nan co-roghainnean"
 
@@ -14283,7 +14394,7 @@ msgstr ""
 msgid "Show"
 msgstr "Seall"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:609
+#: src/screens/Settings/BetaFeaturesSettings.tsx:614
 msgid "Show \"Like as…\" and \"Repost as…\" in the post menu for other signed-in accounts."
 msgstr ""
 
@@ -14295,15 +14406,15 @@ msgstr ""
 msgid "Show \"Mutuals\" instead of \"Following\" on profiles you mutually follow"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:570
+#: src/screens/Settings/BetaFeaturesSettings.tsx:575
 msgid "Show \"Open in PDSls\" in the post menu (developer tool for inspecting raw AT Protocol records)."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:583
+#: src/screens/Settings/BetaFeaturesSettings.tsx:588
 msgid "Show \"Open on [instance]\" in the post menu when the author is a bridged fediverse account."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:330
+#: src/screens/Settings/BetaFeaturesSettings.tsx:335
 msgid "Show a \"Likes\" tab on other users' profiles, read from their public like records. Bluesky hides these by default, so use respectfully."
 msgstr ""
 
@@ -14359,8 +14470,8 @@ msgstr ""
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:285
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:295
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:782
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:784
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:800
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:802
 msgid "Show less like this"
 msgstr "Seall nas lugha mar seo"
 
@@ -14384,8 +14495,8 @@ msgstr ""
 
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:270
 #: src/components/atmosphere/AtmosphereCardMenu.tsx:280
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:774
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:776
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:792
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:794
 msgid "Show more like this"
 msgstr "Seall barrachd mar seo"
 
@@ -14420,8 +14531,8 @@ msgstr "Seall na freagairtean"
 msgid "Show replies as"
 msgstr "Seall na freagairtean mar"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:862
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:872
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:880
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:890
 msgid "Show reply for everyone"
 msgstr "Seall an fhreagairt dhan a h-uile duine"
 
@@ -14440,11 +14551,11 @@ msgstr ""
 msgid "Show samples of your saved feeds in your Following feed"
 msgstr "Seall buill-eisimpleir nan inbhirean a shàbhail thu san inbhir “A’ leantainn” agad"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:596
+#: src/screens/Settings/BetaFeaturesSettings.tsx:601
 msgid "Show the hosting PDS server as a small badge on profile headers."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:303
+#: src/screens/Settings/BetaFeaturesSettings.tsx:308
 msgid "Show the update-your-app fallback for galleries with 5+ photos instead of the carousel."
 msgstr ""
 
@@ -14479,11 +14590,11 @@ msgstr ""
 msgid "Shows how view counts work"
 msgstr ""
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:631
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:645
 msgid "Shows information about when this post was created"
 msgstr "Innsidh seo cuin a chaidh am post seo a chruthachadh"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:232
+#: src/screens/Settings/BetaFeaturesSettings.tsx:237
 msgid "Shows links to articles, publications and photo galleries in posts as Atmosphere cards, with recommend, subscribe and favorite buttons. Only works for links Bluesky has already loaded the details for."
 msgstr ""
 
@@ -14561,8 +14672,8 @@ msgstr "Clàraich a-steach gu Bluesky no cruthaich cunntas ùr"
 msgid "Sign in to request access to this group chat."
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:704
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:706
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:722
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:724
 msgid "Sign in to view post"
 msgstr "Clàraich a-steach airson am post seo fhaicinn"
 
@@ -14805,6 +14916,7 @@ msgid "Something went wrong. Please try again in a moment."
 msgstr "Chaidh rudeigin ceàrr. Feuch ris a-rithist ann am mionaid."
 
 #: src/components/moderation/ReportDialog/index.tsx:326
+#: src/features/editPost/EditPostComposer.tsx:203
 msgid "Something went wrong. Please try again."
 msgstr "Chaidh rudeigin ceàrr. Feuch ris a-rithist."
 
@@ -14896,8 +15008,8 @@ msgstr "Tòisich air cabadaich le {displayName}"
 msgid "Start exploring here"
 msgstr ""
 
-#: src/Navigation.tsx:660
-#: src/Navigation.tsx:665
+#: src/Navigation.tsx:668
+#: src/Navigation.tsx:673
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:122
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:56
@@ -15000,7 +15112,7 @@ msgid "Story"
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:317
-#: src/Navigation.tsx:387
+#: src/Navigation.tsx:395
 #: src/screens/Settings/Settings.tsx:507
 msgid "Storybook"
 msgstr "Leabhar-sgeulachd"
@@ -15013,7 +15125,7 @@ msgstr "Ri sruthadh air Twitch? Leig ris air Bluesky gu bheil thu beò agus noch
 msgid "Stretching cards"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:412
+#: src/screens/Settings/BetaFeaturesSettings.tsx:417
 msgid "Strikes banner"
 msgstr ""
 
@@ -15145,8 +15257,8 @@ msgstr "Cunntasan a mholamaid"
 msgid "Suggested for you"
 msgstr "Molaidhean dhut"
 
-#: src/view/com/composer/labels/LabelsBtn.tsx:125
-#: src/view/com/composer/labels/LabelsBtn.tsx:130
+#: src/view/com/composer/labels/LabelsBtn.tsx:149
+#: src/view/com/composer/labels/LabelsBtn.tsx:154
 msgid "Suggestive"
 msgstr "Leth-fheiseil"
 
@@ -15164,7 +15276,7 @@ msgctxt "Name of app icon variant"
 msgid "Sunset"
 msgstr "Laighe na grèine"
 
-#: src/Navigation.tsx:417
+#: src/Navigation.tsx:425
 #: src/view/screens/Support.tsx:25
 #: src/view/screens/Support.tsx:28
 msgid "Support"
@@ -15393,7 +15505,7 @@ msgstr "Na teirmichean"
 #: src/components/dialogs/BirthDateSettings.tsx:181
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
-#: src/Navigation.tsx:427
+#: src/Navigation.tsx:435
 #: src/screens/Settings/AboutSettings.tsx:106
 #: src/screens/Settings/AboutSettings.tsx:109
 #: src/view/screens/TermsOfService.tsx:25
@@ -15402,16 +15514,16 @@ msgstr "Na teirmichean"
 msgid "Terms of Service"
 msgstr "Teirmichean na seirbheise"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:619
-#: src/screens/Settings/BetaFeaturesSettings.tsx:620
+#: src/screens/Settings/BetaFeaturesSettings.tsx:624
+#: src/screens/Settings/BetaFeaturesSettings.tsx:625
 msgid "Test live event banner"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:468
+#: src/screens/Settings/BetaFeaturesSettings.tsx:473
 msgid "Test the Atmosphere tab with sample articles, galleries, livestreams and apps instead of real ones. Nothing is sent to Bluesky while this is on."
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:377
+#: src/screens/Settings/BetaFeaturesSettings.tsx:382
 msgid "Test the moderation inbox with sample reports and notices instead of your real ones. Nothing is sent to Bluesky while this is on."
 msgstr ""
 
@@ -15610,6 +15722,10 @@ msgstr ""
 msgid "The moderation service is temporarily unavailable. Please try again later."
 msgstr ""
 
+#: src/screens/Post/PostEditHistory.tsx:66
+msgid "The post may have been deleted."
+msgstr ""
+
 #: src/view/com/composer/select-language/SuggestedLanguage.tsx:403
 msgid "The post you’re replying to was marked as being written in {suggestedLanguageName} by its author. Would you like to reply in <0>{suggestedLanguageName}</0>?"
 msgstr ""
@@ -15667,6 +15783,10 @@ msgstr "Chaidh am foirm taice a ghluasad. Ma tha cobhair a dhìth ort, tadhail a
 #: src/view/screens/TermsOfService.tsx:29
 msgid "The Terms of Service have been moved to"
 msgstr "Chaidh teirmichean na seirbheise a ghluasad gu"
+
+#: src/features/editPost/EditPostComposer.tsx:421
+msgid "The time for making edits has ended."
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:816
 msgid "The two lines above should touch."
@@ -15769,9 +15889,9 @@ msgid "There was an issue updating your feeds, please check your internet connec
 msgstr "Cha b’ urrainn dhuinn na h-inbhirean agad ùrachadh, thoir sùil air a’ cheangal ris an eadar-lìon is feuch ris a-rithist."
 
 #. placeholder {0}: e.toString()
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:439
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:462
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:482
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:447
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:470
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:490
 #: src/screens/Messages/ConversationSettings/Member.tsx:71
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:114
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:127
@@ -16145,9 +16265,13 @@ msgstr ""
 msgid "This post can’t be shared as an image."
 msgstr ""
 
+#: src/features/editPost/EditPostComposer.tsx:193
+msgid "This post changed since you started editing it. Close the editor and try again."
+msgstr ""
+
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:671
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:685
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
 msgstr "Tha am post seo a’ cumail a-mach gun deach a chruthachadh <0>{0}</0> ach chunnacas e air Bluesky <1>{1}</1> an toiseach."
 
@@ -16163,7 +16287,7 @@ msgstr "Chan fhaic ach luchd-cleachdaidh a tha clàraichte a-staigh seo."
 msgid "This post was deleted by its author"
 msgstr "Sguab ùghdar a’ phuist seo às e"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1022
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1040
 msgid "This post will be hidden from feeds and threads. This cannot be undone."
 msgstr "Bidh am post seo am falach o inbhirean is snàithleanan. Cha ghabh seo neo-dhèanamh."
 
@@ -16180,7 +16304,7 @@ msgstr ""
 msgid "This profile is only visible to logged-in users. It won't be visible to people who aren't signed in."
 msgstr "Chan fhaic ach luchd-cleachdaidh clàraichte a-staigh a’ phròifil seo. Chan fhaic daoine nach eil clàraichte a-staigh e."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1059
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1077
 msgid "This reply will be sorted into a hidden section at the bottom of your thread and will mute notifications for subsequent replies - both for yourself and others."
 msgstr "Thèid an fhreagairt seo a chur ann an earrann fhalaichte aig bonn an t-snàithlein agad is mùchaidh e brathan mu fhreagairtean na dhèidh – an dà chuid dhut-sa is do dhaoine eile."
 
@@ -16288,7 +16412,7 @@ msgstr "Ma nì thu seo, thèid an cunntas Bluesky <0>{currentHandle}</0> agad ag
 msgid "This will remove @{0} from the quick access list."
 msgstr "Bheir seo air falbh @{0} o liosta a’ ghrad-inntrigidh."
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1052
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1070
 msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
 msgstr "Bheir seo air falbh am post agad on luaidh seo air post mu choinneamh an luchd-chleachdaidh air fad agus cuiridh e glèidheadair-àite na àite."
 
@@ -16312,7 +16436,7 @@ msgstr "Roghainnean an t-snàithlein"
 msgid "Threaded"
 msgstr "Mar shnàithlean"
 
-#: src/Navigation.tsx:460
+#: src/Navigation.tsx:468
 msgid "Threads Preferences"
 msgstr "Roghainnean nan snàithleanan"
 
@@ -16322,6 +16446,11 @@ msgstr "Maoidheadh no spreigeadh"
 
 #: src/components/Gallery/Storybook.tsx:726
 msgid "Three"
+msgstr ""
+
+#. placeholder {0}: formatTimeRemaining( timeRemaining, )
+#: src/features/editPost/EditPostComposer.tsx:271
+msgid "Time left to edit: {0}"
 msgstr ""
 
 #. placeholder {0}: Number(time) || 0
@@ -16417,7 +16546,7 @@ msgstr "Brod nan toradh"
 msgid "Top replies first"
 msgstr "Brod nam freagairtean an toiseach"
 
-#: src/Navigation.tsx:603
+#: src/Navigation.tsx:611
 msgid "Topic"
 msgstr "Cuspair"
 
@@ -16425,8 +16554,8 @@ msgstr "Cuspair"
 #: src/components/dms/MessageContextMenu.tsx:193
 #: src/components/Post/Translated/index.tsx:147
 #: src/components/Post/Translated/index.tsx:154
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:671
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:689
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:695
 msgid "Translate"
 msgstr "Eadar-theangaich"
 
@@ -16438,8 +16567,8 @@ msgstr ""
 msgid "Translating"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:654
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:670
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:672
 msgid "Translating…"
 msgstr ""
 
@@ -16539,7 +16668,7 @@ msgstr ""
 msgid "Try it"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:509
+#: src/screens/Settings/BetaFeaturesSettings.tsx:514
 msgid "Turn on the Atmosphere tab under Upstream previews to open it."
 msgstr ""
 
@@ -16798,8 +16927,8 @@ msgstr "Neo-mhùch"
 msgid "Unmute {0}"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:927
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:933
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:945
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:951
 #: src/view/com/profile/ProfileMenu.tsx:481
 #: src/view/com/profile/ProfileMenu.tsx:487
 msgid "Unmute account"
@@ -16818,8 +16947,8 @@ msgstr "Neo-mhùch an liosta"
 msgid "Unmute this group chat"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:819
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:822
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:837
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:840
 msgid "Unmute thread"
 msgstr "Neo-mhùch an snàithlean"
 
@@ -16844,8 +16973,8 @@ msgstr "Dì-phrìnich an t-inbhir"
 msgid "Unpin from home"
 msgstr "Dì-phrìnich on dachaigh"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:629
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:634
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:647
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:652
 msgid "Unpin from profile"
 msgstr "Dì-phrìnich on phròifil"
 
@@ -16981,12 +17110,12 @@ msgstr ""
 msgid "Updated"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:362
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:370
 msgctxt "toast"
 msgid "Updating quote attachment failed"
 msgstr "Cha b’ urrainn dhuinn ceangladh na luaidh ùrachadh"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:411
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:419
 msgctxt "toast"
 msgid "Updating reply visibility failed"
 msgstr "Cha b’ urrainn dhuinn faicsinneachd na freagairt ùrachadh"
@@ -17022,13 +17151,13 @@ msgstr "Luchdaich suas on leabhar-lann"
 msgid "Uploading GIF..."
 msgstr "A’ luchdadh suas an GIF…"
 
-#: src/lib/api/index.ts:337
-#: src/lib/api/index.ts:364
+#: src/lib/api/index.ts:341
+#: src/lib/api/index.ts:368
 msgid "Uploading images..."
 msgstr "A’ luchdadh suas nan dealbhan…"
 
-#: src/lib/api/index.ts:437
-#: src/lib/api/index.ts:461
+#: src/lib/api/index.ts:441
+#: src/lib/api/index.ts:465
 msgid "Uploading link thumbnail..."
 msgstr "A’ luchdadh suas dealbhag a’ cheangail…"
 
@@ -17036,7 +17165,7 @@ msgstr "A’ luchdadh suas dealbhag a’ cheangail…"
 msgid "Uploading video..."
 msgstr "A’ luchdadh suas a’ video…"
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:519
+#: src/screens/Settings/BetaFeaturesSettings.tsx:524
 msgid "Upstream previews"
 msgstr ""
 
@@ -17071,10 +17200,10 @@ msgstr "Cleachd na mholamaid-ne"
 msgid "Use rectangular buttons instead of pill-shaped"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:386
-#: src/screens/Settings/BetaFeaturesSettings.tsx:387
-#: src/screens/Settings/BetaFeaturesSettings.tsx:477
-#: src/screens/Settings/BetaFeaturesSettings.tsx:478
+#: src/screens/Settings/BetaFeaturesSettings.tsx:391
+#: src/screens/Settings/BetaFeaturesSettings.tsx:392
+#: src/screens/Settings/BetaFeaturesSettings.tsx:482
+#: src/screens/Settings/BetaFeaturesSettings.tsx:483
 msgid "Use sample data"
 msgstr ""
 
@@ -17090,7 +17219,7 @@ msgstr ""
 msgid "Use square buttons"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:316
+#: src/screens/Settings/BetaFeaturesSettings.tsx:321
 msgid "Use the legacy \"Find friends from contacts\" instead of \"Find and invite friends\"."
 msgstr ""
 
@@ -17217,7 +17346,7 @@ msgstr "Dh’fhàillig an dearbhadh, feuch ris a-rithist."
 msgid "Verification settings"
 msgstr "Roghainnean dearbhaidh"
 
-#: src/Navigation.tsx:272
+#: src/Navigation.tsx:273
 #: src/screens/Moderation/VerificationSettings.tsx:34
 msgid "Verification Settings"
 msgstr "Roghainnean dearbhaidh"
@@ -17331,7 +17460,7 @@ msgstr "Video"
 msgid "Video failed to process"
 msgstr "Cha b’ urrainn dhuinn a’ video a phròiseasadh"
 
-#: src/Navigation.tsx:681
+#: src/Navigation.tsx:689
 msgid "Video Feed"
 msgstr "Inbhir video"
 
@@ -17582,8 +17711,8 @@ msgstr "Seall am post"
 #: src/components/ProfileHoverCard/index.web.tsx:546
 #: src/screens/Atmosphere/components/AppCard/index.tsx:96
 #: src/view/com/posts/PostFeedErrorMessage.tsx:181
-#: src/view/com/util/PostMeta.tsx:93
-#: src/view/com/util/PostMeta.tsx:121
+#: src/view/com/util/PostMeta.tsx:96
+#: src/view/com/util/PostMeta.tsx:124
 msgid "View profile"
 msgstr "Seall a’ phròifil"
 
@@ -17752,6 +17881,10 @@ msgstr ""
 #: src/view/com/feeds/MissingFeed.tsx:147
 msgid "We could not find this list. It was probably deleted."
 msgstr "Cha d’fhuair sinn lorg air an liosta seo. Dh’fhaodte gun deach a sguabadh às."
+
+#: src/features/editPost/EditPostComposer.tsx:198
+msgid "We couldn’t confirm your edit went through. Refresh in a moment to check whether it saved."
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:344
 msgid "We couldn't find an account with that username. Please check that you've typed it correctly, or <0>set your hosting provider manually</0>."
@@ -18046,7 +18179,7 @@ msgstr ""
 msgid "What you reported"
 msgstr ""
 
-#: src/Navigation.tsx:402
+#: src/Navigation.tsx:410
 #: src/screens/Settings/AboutSettings.tsx:97
 #: src/screens/Settings/AboutSettings.tsx:101
 msgid "What's new"
@@ -18061,6 +18194,7 @@ msgstr ""
 msgid "what’s up"
 msgstr ""
 
+#: src/features/editPost/EditPostComposer.tsx:318
 #: src/lib/hooks/useUpdateWidgets.ts:70
 #: src/view/com/auth/SplashScreen.web.tsx:98
 #: src/view/com/composer/Composer.tsx:1683
@@ -18177,7 +18311,7 @@ msgstr ""
 msgid "Wide card"
 msgstr ""
 
-#: src/screens/Settings/BetaFeaturesSettings.tsx:551
+#: src/screens/Settings/BetaFeaturesSettings.tsx:556
 msgid "Witchsky"
 msgstr ""
 
@@ -18254,11 +18388,11 @@ msgstr "Tha, sguab an cunntas agam às"
 msgid "Yes, delete this Starter Pack"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1054
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1072
 msgid "Yes, detach"
 msgstr "Tha, dealaichibh seo"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1061
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1079
 msgid "Yes, hide"
 msgstr "Tha, falaichibh seo"
 
@@ -18713,11 +18847,11 @@ msgstr ""
 msgid "You will no longer receive notifications for {0}"
 msgstr "Chan fhaigh thu brathan mun ghnìomhachd aig {0} tuilleadh"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:261
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:269
 msgid "You will no longer receive notifications for this thread"
 msgstr "Chan fhaigh thu brathan mun t-snàithlean seo tuilleadh"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:252
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:260
 msgid "You will now receive notifications for this thread"
 msgstr "Gheibh thu brathan mun t-snàithlean seo a-nis"
 
@@ -19056,7 +19190,7 @@ msgid "Your hosting provider is detected automatically from the username you ent
 msgstr ""
 
 #: src/features/customNav/settingsCatalog.tsx:243
-#: src/Navigation.tsx:575
+#: src/Navigation.tsx:583
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
 #: src/screens/Settings/ContentAndMediaSettings.tsx:103
 #: src/screens/Settings/ContentAndMediaSettings.tsx:106
@@ -19097,6 +19231,10 @@ msgstr "Feumaidh co-dhiù 8 caractaran bhith san fhacal-faire agad."
 msgid "Your post"
 msgstr ""
 
+#: src/features/editPost/EditPostComposer.tsx:187
+msgid "Your post was edited"
+msgstr ""
+
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
 msgid "Your post was removed"
@@ -19110,8 +19248,12 @@ msgstr ""
 msgid "Your post was sent"
 msgstr "Chaidh am post agad a chur"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1014
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:1032
 msgid "Your post will be deleted and its text reopened in the composer. Images and videos won't be re-attached."
+msgstr ""
+
+#: src/features/editPost/EditPostComposer.tsx:402
+msgid "Your post will stay as it was."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1293
@@ -19147,7 +19289,7 @@ msgstr ""
 msgid "Your reply was sent"
 msgstr "Chaidh do fhreagairt a chur"
 
-#: src/Navigation.tsx:238
+#: src/Navigation.tsx:239
 #: src/screens/ModerationInbox/Report.tsx:113
 msgid "Your report"
 msgstr ""
