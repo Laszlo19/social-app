@@ -109,6 +109,7 @@ features. Plan and skipped items: [witchsky-features-plan.md](./witchsky-feature
 
 | Change | Source | Commits |
 |---|---|---|
+| **Edit posts** (upstream #12551, cherry-picked ahead of the next merge): edit a post once within five minutes, accounts a week or older; "Edited" label and edit history. Behind an Upstream preview toggle | Upstream #12551 | `b48430794` `be8278dff` |
 | **Public Likes tab** on other profiles, read from their public like records (`src/lib/api/feed/publicLikes.ts`) | Fork | `7f3943903` `7c77b7782` |
 | **Translator badge** on profiles of app translators (DID-keyed) | Fork | `bef0d2d49` `a5c509319` |
 | **Gallery fallback**: "update your app" card for 5+ image galleries (Beta toggle); restored after upstream deleted it | Fork | `033dd97ed` `8a456dfef` |
