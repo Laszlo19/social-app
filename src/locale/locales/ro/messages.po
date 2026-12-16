@@ -8,7 +8,7 @@ msgstr ""
 "Language: ro\n"
 "Project-Id-Version: tempp\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-12-08 11:15\n"
+"PO-Revision-Date: 2026-12-16 16:31\n"
 "Last-Translator: \n"
 "Language-Team: Romanian\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);\n"
@@ -113,12 +113,12 @@ msgstr "(postare citată)"
 #. placeholder {2}: option.text
 #: src/features/polls/PollCard.tsx:95
 msgid "{0, plural, one {{1}, {percentLabel}, # vote} other {{2}, {percentLabel}, # votes}}"
-msgstr ""
+msgstr "{0, plural, one {{1}, {percentLabel}, un vot} few {{2}, {percentLabel}, # voturi} other {{2}, {percentLabel}, # de voturi}}"
 
 #. placeholder {0}: poll.totalVotes
 #: src/features/polls/PollCard.tsx:165
 msgid "{0, plural, one {{formattedVotes} vote} other {{formattedVotes} votes}}"
-msgstr ""
+msgstr "{0, plural, one {{formattedVotes} vot} few {{formattedVotes} voturi} other {{formattedVotes} de voturi}}"
 
 #. placeholder {0}: labels.length
 #: src/components/moderation/LabelsOnMe.tsx:57
@@ -2799,7 +2799,7 @@ msgstr "Nuditate artistică sau non-erotică."
 #. Share menu item that turns the post into a picture to share or save
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:123
 msgid "As image"
-msgstr ""
+msgstr "Ca imagine"
 
 #. Post composer placeholder when a poll is attached
 #: src/view/com/composer/Composer.tsx:1711
@@ -5825,7 +5825,7 @@ msgstr "Editare postări"
 
 #: src/components/dialogs/nuxs/EditPostsAnnouncement.tsx:68
 msgid "Edit Posts"
-msgstr ""
+msgstr "Editare postări"
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
@@ -6935,7 +6935,7 @@ msgstr "Se finalizează"
 #: src/components/dialogs/nuxs/EditPostsAnnouncement.tsx:83
 msgctxt "edit posts announcement"
 msgid "Finally"
-msgstr ""
+msgstr "În sfârșit"
 
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:146
 msgid "Finally!"
@@ -7537,7 +7537,7 @@ msgstr "Începeți"
 
 #: src/features/appQrCard/index.tsx:203
 msgid "Get the Bluesky app"
-msgstr ""
+msgstr "Obțineți aplicația Bluesky"
 
 #: src/components/MediaPreview.tsx:188
 #: src/components/Post/Embed/VideoEmbed/GifPresentationControls.tsx:93
@@ -8511,7 +8511,7 @@ msgstr "Vă prezentăm conversațiile de grup"
 
 #: src/components/dialogs/nuxs/EditPostsAnnouncement.tsx:45
 msgid "Introducing post editing"
-msgstr ""
+msgstr "Vă prezentăm editarea postărilor"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:38
 msgid "Introducing saved posts AKA bookmarks"
@@ -13823,7 +13823,7 @@ msgstr "Scanare cod QR"
 
 #: src/features/appQrCard/index.tsx:210
 msgid "Scan with your phone camera to open this page on your phone"
-msgstr ""
+msgstr "Scanați cu camera telefonului pentru a deschide această pagină pe telefon"
 
 #. placeholder {0}: i18n.date(new Date(enforcement.expiresAt), { dateStyle: 'medium', timeStyle: 'short', })
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:132
@@ -16932,7 +16932,7 @@ msgstr "Tip:"
 
 #: src/components/dialogs/nuxs/EditPostsAnnouncement.tsx:71
 msgid "Typo? Second thoughts? Fix it without deleting and starting over."
-msgstr ""
+msgstr "O greșeală de scriere? V-ați răzgândit? Corectați fără a șterge și a o lua de la capăt."
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
 msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
@@ -19596,3 +19596,4 @@ msgstr "Numele de utilizator și parola dvs. vor fi partajate cu <0>{host}</0>. 
 #: src/components/verification/VerificationsDialog.tsx:67
 msgid "Your verifications"
 msgstr "Verificările dvs."
+
