@@ -20,7 +20,6 @@ export enum Nux {
   InviteFriendsAnnouncement = 'InviteFriendsAnnouncement',
   LocalizationHelpBanner = 'LocalizationHelpBanner',
   IosVersionSunset164 = 'IosVersionSunset164',
-  IPadBetaAnnouncement = 'IPadBetaAnnouncement',
   EditPostsAnnouncement = 'EditPostsAnnouncement',
 
   /*
@@ -105,10 +104,6 @@ export type AppNux = BaseNux<
       data: undefined
     }
   | {
-      id: Nux.IPadBetaAnnouncement
-      data: undefined
-    }
-  | {
       id: Nux.EditPostsAnnouncement
       data: undefined
     }
@@ -133,6 +128,5 @@ export const NuxSchemas: Record<Nux, zod.ZodObject<any> | undefined> = {
   [Nux.InviteFriendsAnnouncement]: undefined,
   [Nux.LocalizationHelpBanner]: undefined,
   [Nux.IosVersionSunset164]: undefined,
-  [Nux.IPadBetaAnnouncement]: undefined,
   [Nux.EditPostsAnnouncement]: undefined,
 }

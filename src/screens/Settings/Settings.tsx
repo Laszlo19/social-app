@@ -79,7 +79,7 @@ import {EditTimeUpPromptPreview} from '#/features/editPost/EditTimeUpPromptPrevi
 import {useActorStatus} from '#/features/liveNow'
 import {InviteFriendsDialog} from '#/features/inviteFriends'
 import {type app} from '#/lexicons'
-import {Nux, useResetNuxs} from '#/state/queries/nuxs'
+import {Nux, useClearNuxs, useResetNuxs} from '#/state/queries/nuxs'
 import {device, useStorage} from '#/storage'
 import {useActivitySubscriptionsNudged} from '#/storage/hooks/activity-subscriptions-nudged'
 
@@ -423,6 +423,7 @@ function DevOptions() {
   const navigation = useNavigation<NavigationProp>()
   const {mutate: deleteChatDeclarationRecord} = useDeleteActorDeclaration()
   const {mutate: resetNuxs} = useResetNuxs()
+  const {mutate: clearNuxs} = useClearNuxs()
   const {
     tryApplyUpdate,
     restoreDefaultChannel,
@@ -673,6 +674,17 @@ function DevOptions() {
               color="secondary"
               size="tiny">
               <ButtonText>Reset</ButtonText>
+            </Button>
+            <Button
+              onPress={() => {
+                clearNuxs([nuxId], {
+                  onSuccess: () => Toast.show(`Cleared ${nuxId}`),
+                })
+              }}
+              label={`Clear ${nuxId} from the account without showing it`}
+              color="secondary"
+              size="tiny">
+              <ButtonText>Clear</ButtonText>
             </Button>
           </View>
         ))}

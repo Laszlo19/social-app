@@ -23,3 +23,7 @@ export const useSaveNux = jest.fn(() => {
 export const useResetNuxs = jest.fn(() => {
   return {}
 })
+
+export const useClearNuxs = jest.fn(() => {
+  return {}
+})
