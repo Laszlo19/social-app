@@ -26,6 +26,10 @@ import {
 } from '#/components/dialogs/nuxs/externalTrigger'
 import {FindContactsAnnouncement} from '#/components/dialogs/nuxs/FindContactsAnnouncement'
 import {
+  EditPostsAnnouncement,
+  enabled as isEditPostsAnnouncementEnabled,
+} from '#/components/dialogs/nuxs/EditPostsAnnouncement'
+import {
   enabled as isGroupChatsAnnouncementEnabled,
   GroupChatsAnnouncement,
 } from '#/components/dialogs/nuxs/GroupChatsAnnouncement'
@@ -65,6 +69,10 @@ const queuedNuxs: {
   {
     id: Nux.IosVersionSunset164,
     enabled: isIosVersionSunsetAnnouncementEnabled,
+  },
+  {
+    id: Nux.EditPostsAnnouncement,
+    enabled: isEditPostsAnnouncementEnabled,
   },
   {
     id: Nux.GroupChatsAnnouncement,
@@ -257,6 +265,7 @@ function Inner({
         <InitialVerificationAnnouncement />
       )}
       {activeNux === Nux.LiveNowBetaDialog && <LiveNowBetaDialog />}
+      {activeNux === Nux.EditPostsAnnouncement && <EditPostsAnnouncement />}
       {activeNux === Nux.GroupChatsAnnouncement && <GroupChatsAnnouncement />}
       {/*
         Mounted unconditionally: it gates the announcement on `activeNux`

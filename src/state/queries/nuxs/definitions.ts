@@ -21,6 +21,7 @@ export enum Nux {
   LocalizationHelpBanner = 'LocalizationHelpBanner',
   IosVersionSunset164 = 'IosVersionSunset164',
   IPadBetaAnnouncement = 'IPadBetaAnnouncement',
+  EditPostsAnnouncement = 'EditPostsAnnouncement',
 
   /*
    * Blocking announcements. New IDs are required for each new announcement.
@@ -107,6 +108,10 @@ export type AppNux = BaseNux<
       id: Nux.IPadBetaAnnouncement
       data: undefined
     }
+  | {
+      id: Nux.EditPostsAnnouncement
+      data: undefined
+    }
 >
 
 export const NuxSchemas: Record<Nux, zod.ZodObject<any> | undefined> = {
@@ -129,4 +134,5 @@ export const NuxSchemas: Record<Nux, zod.ZodObject<any> | undefined> = {
   [Nux.LocalizationHelpBanner]: undefined,
   [Nux.IosVersionSunset164]: undefined,
   [Nux.IPadBetaAnnouncement]: undefined,
+  [Nux.EditPostsAnnouncement]: undefined,
 }
