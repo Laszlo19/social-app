@@ -6,7 +6,7 @@ where each one came from. For ideas that aren't built yet, see
 [fork-features.md](./fork-features.md).
 
 **Fork:** [Laszlo19/social-app](https://github.com/Laszlo19/social-app) ·
-**Current upstream base:** upstream `main` @ `2d7958871` (1.140.0 in development)
+**Current upstream base:** upstream `main` @ `97739cf96` (1.140.0 in development)
 
 ## Sources
 
@@ -122,7 +122,7 @@ toggle gates all fork sections, with the Witchsky master nested inside.
 | Change | Source | Commits |
 |---|---|---|
 | Fork toggles in Beta features (replaced the old Experimental features screen) | Fork, adapting upstream 1.128 | `033dd97ed` `234d6f8c7` |
-| **Upstream previews**: in-development upstream features off by default, each with a toggle (Keep your place in Following, Atmosphere tab, Share posts as images, Atmosphere cards in posts, Edit posts) | Fork | `95a2015a1` `b52e5cd38` `c68517420` |
+| **Upstream previews**: in-development upstream features off by default, each with a toggle (Keep your place in Following, Atmosphere tab, Share posts as images, Atmosphere cards in posts, Edit posts, Polls) | Fork | `95a2015a1` `b52e5cd38` `c68517420` |
 | **Moderation inbox sample data**: the real inbox, or generated reports and notices covering every status, action and appeal state, with a chosen standing banner; writes stay local (`moderation-inbox-test-data.ts`) | Fork | `50a45f78f` `c85748f8e` |
 | **Atmosphere sample data**: the Activity, Apps and "+# more" screens read built-in fixtures instead of the AppView; recommends, favorites and subscriptions stay local; feedback off. Update steps after upstream merges in `src/features/atmosphereSampleData/README.md` | Fork | `75cd2fa64` |
 | Find friends: new invite UI by default, legacy contacts opt-in | Fork | `394ea411b` `6e864df3e` |
@@ -176,6 +176,7 @@ have a plan in `docs/upgrade-<version>-plan.md`.
 | `main` @ `06f10a6b0` (post-1.138) | Branch `chore/upgrade-upstream-2026-11-24`. Feed feedback moved to `#/features/feedFeedback`; iPad beta announcement removed (also dropped from the fork's NUX list and Beta features page); new upstream beta features: post view counts, web list virtualization; more Atmosphere work (Apps, Discover feedback, metrics) |
 | 1.139.0 | Branch `chore/upgrade-1.139.0`. Atmosphere is now two tabs (Activity, Apps); the new share sheet shipped, so its preview toggle is gone; "Share as image" added as an Upstream preview |
 | `main` @ `2d7958871` (1.140.0 dev) | Branch `chore/upgrade-upstream-2026-12-07`. Atmosphere card and activity feed redesign (#12596; `GalleryCard` replaced by `PhotoCard`); publication recommendations from a new endpoint (#12608), wired into Atmosphere sample data; Atmosphere cards in posts (#12603) added as an Upstream preview; good standing and notification links in the moderation inbox; report success toast; share-as-image without the sky |
+| `main` @ `97739cf96` (1.140.0 dev) | Branch `chore/upgrade-upstream-2026-12-16`. Post editing follow-ups (Edit posts NUX, red final-10s countdown, metrics, edited posts in moderation inbox and embeds); polls in progress (card, results, composer attach; not published yet) added as an Upstream preview; account setting to hide post view counts; "Post with tag"/"Copy tag"; Germ DM in share sheet; Android post timestamp back next to the handle; nano-icons native symbols now generated at prebuild (untracked) |
 
 ---
 
