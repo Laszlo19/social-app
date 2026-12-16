@@ -231,6 +231,11 @@ export function BetaFeaturesSettingsScreen({}: Props) {
           label: l`Edit posts`,
           description: l`Adds “Edit post” to the menu on your own posts for five minutes after posting, once per post. Your account must be at least a week old. Edited posts show “Edited” and their earlier version.`,
         }
+      case Features.PollsEnable:
+        return {
+          label: l`Polls (unfinished)`,
+          description: l`Adds a poll button to the composer so you can try building a poll. Bluesky hasn’t finished polls yet: the poll is not published, only your post text is.`,
+        }
       case Features.PostAtmosphereEmbedEnable:
         return {
           label: l`Atmosphere cards in posts`,
