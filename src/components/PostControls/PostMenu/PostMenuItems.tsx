@@ -105,12 +105,6 @@ import {
 } from '#/features/editPost/EditPostMenuItem'
 import {useEditPostState} from '#/features/editPost/useEditPostState'
 import {
-  EditPostIcon,
-  EditPostMenuItemText,
-  useEditPostMenuItemLabel,
-} from '#/features/editPost/EditPostMenuItem'
-import {useEditPostState} from '#/features/editPost/useEditPostState'
-import {
   useFeedFeedbackContext,
   useFeedItemFeedback,
 } from '#/features/feedFeedback'
