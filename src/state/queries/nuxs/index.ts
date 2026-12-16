@@ -13,6 +13,22 @@ export {Nux} from '#/state/queries/nuxs/definitions'
 
 export const saveNuxMutationKey = ['saveNux'] as const
 
+/**
+ * Fork dev tool: NUXs whose record was removed with "Clear" in Developer
+ * options. Until the app restarts they read as completed, so removing the
+ * record doesn't make the NUX pop up in the current session.
+ */
+const clearedThisSession = new Set<string>()
+
+function withClearedNuxs(nuxs: AppNux[]): AppNux[] {
+  if (!clearedThisSession.size) return nuxs
+  const rest = nuxs.filter(nux => !clearedThisSession.has(nux.id))
+  const cleared = [...clearedThisSession].map(
+    id => ({id, completed: true, data: undefined}) as AppNux,
+  )
+  return [...rest, ...cleared]
+}
+
 export function useNuxs():
   | {
       nuxs: AppNux[]
@@ -30,16 +46,9 @@ export function useNuxs():
       ?.map(parseAppNux)
       ?.filter(Boolean) as AppNux[]
 
-    if (nuxs) {
-      return {
-        nuxs,
-        status,
-      }
-    } else {
-      return {
-        nuxs: [],
-        status,
-      }
+    return {
+      nuxs: withClearedNuxs(nuxs ?? []),
+      status,
     }
   }
 
@@ -122,8 +131,30 @@ export function useResetNuxs() {
   return useMutation({
     retry: 3,
     mutationFn: async (ids: string[]) => {
+      // A reset should behave normally again, even after a "Clear".
+      for (const id of ids) clearedThisSession.delete(id)
       await pdsClient.call(removeNuxs, ids)
       // triggers a refetch
+      await queryClient.invalidateQueries({
+        queryKey: preferencesQueryKey,
+      })
+    },
+  })
+}
+
+/**
+ * Fork dev tool: removes the NUX records from the account without showing
+ * them now. They come back on the next app start, like on a new device.
+ */
+export function useClearNuxs() {
+  const queryClient = useQueryClient()
+  const pdsClient = usePdsClient()
+
+  return useMutation({
+    retry: 3,
+    mutationFn: async (ids: string[]) => {
+      for (const id of ids) clearedThisSession.add(id)
+      await pdsClient.call(removeNuxs, ids)
       await queryClient.invalidateQueries({
         queryKey: preferencesQueryKey,
       })

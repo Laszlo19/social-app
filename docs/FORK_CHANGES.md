@@ -42,7 +42,7 @@ Commit hashes are on this fork's `main` unless noted.
 |---|---|---|
 | **`IS_INTERNAL` forced on** (`src/env/common.ts`) so Developer options, NUX triggers and internal settings work in release builds. Upstream "on for internal builds" shortcuts must not bypass fork toggles; see the Notifications fix below | Fork | `a83f59442` |
 | **Feature-gate stub** (`src/analytics/index.tsx`): every `:enable` flag on, every `:disable` flag off, except **Upstream previews** (below) | Fork | `deb2c423b` |
-| **NUX triggers** in Developer options can force-show any NUX, with a preview payload for platform-gated variants | Fork | `446393b27` `650d63e14` `9e60c760f` |
+| **NUX triggers** in Developer options can force-show any NUX, with a preview payload for platform-gated variants. A **Clear** button removes a NUX record from the account without showing it in the current session (it's treated as seen until restart). The unused `IPadBetaAnnouncement` ID is removed (upstream dropped its dialog in #12396) | Fork | `446393b27` `650d63e14` `9e60c760f` |
 | Contacts flow bypass and a typable phone shortcut for testing Find Contacts | Fork | `deb2c423b` `ea551cff0` |
 | Crash screen shows the full stack with a copy button | Fork | `a71b9a0c7` |
 
